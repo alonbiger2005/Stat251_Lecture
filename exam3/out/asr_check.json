@@ -1,0 +1,593 @@
+{
+ "model": "small.en",
+ "sampled_sentences": 85,
+ "words": 1306,
+ "word_errors": 16,
+ "wer": 0.0123,
+ "worst": [
+  {
+   "id": "c02p3s8",
+   "script": "B-one is the slope.",
+   "heard": "B1 is the slope.",
+   "wer": 0.4
+  },
+  {
+   "id": "c10p1s3",
+   "script": "Other cutoffs exist, but 0.5 is the one used in the class examples.",
+   "heard": "Other cut-offs exist, but 0.5 is the one used in the class examples.",
+   "wer": 0.133
+  },
+  {
+   "id": "c12p1s1",
+   "script": "Suppose the one-way ANOVA p-value was small and we rejected equal means.",
+   "heard": "Suppose the one-way ANOVA P value was small, and we rejected equal means.",
+   "wer": 0.125
+  },
+  {
+   "id": "c12p2s2",
+   "script": "Diff is the signed difference between two group means, in the order shown in the comparison.",
+   "heard": "DIF is the sign difference between two group means in the order shown in the comparison.",
+   "wer": 0.125
+  },
+  {
+   "id": "c02p1s2",
+   "script": "Reaction time is the response, sometimes called the outcome, or y.",
+   "heard": "Reaction time is the response, sometimes called the outcome or why.",
+   "wer": 0.091
+  },
+  {
+   "id": "c04p1s1",
+   "script": "R output can look intimidating, but most of the important words repeat.",
+   "heard": "Our output can look intimidating, but most of the important words repeat.",
+   "wer": 0.083
+  },
+  {
+   "id": "c13p8s4",
+   "script": "And an out-of-control signal means evidence of a nonrandom change to investigate; it does not automatically prove every resulting product is defective.",
+   "heard": "and an out-of-control signal means evidence of a non-random change to investigate.  It does not automatically prove every resulting product is defective.",
+   "wer": 0.083
+  },
+  {
+   "id": "c01p3s4",
+   "script": "We will still explain the numerical example so you see why ANOVA works, but your exam priority is interpreting the supplied R output.",
+   "heard": "We will still explain the numerical example so you see why ANOVA works, but your exam  priority is interpreting the supplied R output.",
+   "wer": 0.08
+  },
+  {
+   "id": "c08p5s5",
+   "script": "Look for the interaction term's p-value to judge whether evidence supports a population-level interaction.",
+   "heard": "Look for the interaction terms P value to judge, whether evidence supports a population  level interaction.",
+   "wer": 0.062
+  },
+  {
+   "id": "c14p8s1",
+   "script": "The best way to revise now is to hide the explanation, look at a piece of R output or a control chart, and talk through what each line means.",
+   "heard": "The best way to revise now is to hide the explanation.  Look at a piece of our output or a control chart  and talk through what each line means.",
+   "wer": 0.034
+  },
+  {
+   "id": "c01p1s1",
+   "script": "Welcome to your STAT 251 Exam 3 final-exam review.",
+   "heard": "Welcome to your STAT 2, 51 exam 3 final exam review.",
+   "wer": 0.0
+  },
+  {
+   "id": "c01p1s6",
+   "script": "The coach might compare three different training methods, or monitor reaction times week after week to see whether something has changed.",
+   "heard": "The coach might compare three different training methods  or monitor reaction times week after week  to see whether something has changed.",
+   "wer": 0.0
+  }
+ ],
+ "all": [
+  {
+   "id": "c01p1s1",
+   "script": "Welcome to your STAT 251 Exam 3 final-exam review.",
+   "heard": "Welcome to your STAT 2, 51 exam 3 final exam review.",
+   "wer": 0.0
+  },
+  {
+   "id": "c01p1s6",
+   "script": "The coach might compare three different training methods, or monitor reaction times week after week to see whether something has changed.",
+   "heard": "The coach might compare three different training methods  or monitor reaction times week after week  to see whether something has changed.",
+   "wer": 0.0
+  },
+  {
+   "id": "c01p2s4",
+   "script": "And when we watch a process over time to detect unusual changes, we use a control chart.",
+   "heard": "And when we watch a process over time to detect unusual changes, we use a control chart.",
+   "wer": 0.0
+  },
+  {
+   "id": "c01p3s4",
+   "script": "We will still explain the numerical example so you see why ANOVA works, but your exam priority is interpreting the supplied R output.",
+   "heard": "We will still explain the numerical example so you see why ANOVA works, but your exam  priority is interpreting the supplied R output.",
+   "wer": 0.08
+  },
+  {
+   "id": "c02p1s2",
+   "script": "Reaction time is the response, sometimes called the outcome, or y.",
+   "heard": "Reaction time is the response, sometimes called the outcome or why.",
+   "wer": 0.091
+  },
+  {
+   "id": "c02p2s2",
+   "script": "A multiple regression model uses two or more predictors.",
+   "heard": "A multiple regression model uses two or more predictors.",
+   "wer": 0.0
+  },
+  {
+   "id": "c02p3s3",
+   "script": "Maybe the dots tend downward as training hours rise.",
+   "heard": "Maybe the dots tend downward as training hours rise.",
+   "wer": 0.0
+  },
+  {
+   "id": "c02p3s8",
+   "script": "B-one is the slope.",
+   "heard": "B1 is the slope.",
+   "wer": 0.4
+  },
+  {
+   "id": "c02p4s5",
+   "script": "The intercept, 0.50 seconds, is the prediction at zero training hours.",
+   "heard": "The intercept, 0.50 seconds, is the prediction at zero training hours.",
+   "wer": 0.0
+  },
+  {
+   "id": "c02p5s3",
+   "script": "If the mother is fifty, the prediction is approximately fifty-one point five five years for the father.",
+   "heard": "If the mother is 50, the prediction is approximately 51.55 years for the father.",
+   "wer": 0.0
+  },
+  {
+   "id": "c02p6s2",
+   "script": "Both start at the same fitted value, but predicting an individual has more uncertainty.",
+   "heard": "Both start at the same fitted value, but predicting an individual has more uncertainty.",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p1s3",
+   "script": "The formula is actual minus predicted.",
+   "heard": "The formula is actual minus predicted.",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p2s1",
+   "script": "Why does R choose that particular line through the dots?",
+   "heard": "Why does R choose that particular line through the dots?",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p2s6",
+   "script": "The resulting number is the sum of squared errors, or SSE.",
+   "heard": "The resulting number is the Sum of Squared Errors, or SSE.",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p3s3",
+   "script": "That is the naïve model for a numerical response.",
+   "heard": "That is the naive model for a numerical response.",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p4s3",
+   "script": "If R-squared is 0.68, the model accounts for about 68 percent of the variation in the observed response values.",
+   "heard": "If R squared is 0.68, the model accounts for about 68% of the variation in the observed  response values.",
+   "wer": 0.0
+  },
+  {
+   "id": "c03p5s3",
+   "script": "R-squared cannot tell the direction because squaring removes the sign.",
+   "heard": "R-squared cannot tell the direction because squaring removes the sign.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p1s1",
+   "script": "R output can look intimidating, but most of the important words repeat.",
+   "heard": "Our output can look intimidating, but most of the important words repeat.",
+   "wer": 0.083
+  },
+  {
+   "id": "c04p1s6",
+   "script": "This is a test of whether that coefficient could plausibly be zero in the population.",
+   "heard": "This is a test of whether that coefficient could plausibly be zero in the population.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p3s1",
+   "script": "Now find the F-statistic near the bottom of the linear regression summary.",
+   "heard": "Now find the F-statistic near the bottom of the linear regression summary.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p4s2",
+   "script": "That says how much observed variation was accounted for by the fitted model.",
+   "heard": "That says how much observed variation was accounted for by the fitted model.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p5s1",
+   "script": "Think of a goalkeeper model that predicts save percentage from drills completed.",
+   "heard": "Think of a goalkeeper model that predicts save percentage from drills completed.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p6s2",
+   "script": "A good basic linear fit requires an approximately linear relationship, similar vertical spread of residuals as predictions change, and reasonably Normal residuals for the related inference.",
+   "heard": "A good basic linear fit requires an approximately linear relationship, similar vertical spread  of residuals as predictions change, and reasonably normal residuals for the related inference.",
+   "wer": 0.0
+  },
+  {
+   "id": "c04p6s7",
+   "script": "A small diagnostic p-value is a warning, not an instruction to automatically discard the model without looking.",
+   "heard": "A small diagnostic p-value is a warning, not an instruction to automatically discard the  model without looking.",
+   "wer": 0.0
+  },
+  {
+   "id": "c05p2s1",
+   "script": "What does the intercept mean?",
+   "heard": "What does the intercept mean?",
+   "wer": 0.0
+  },
+  {
+   "id": "c05p3s1",
+   "script": "Now suppose a student's high-school GPA is 4.0.",
+   "heard": "Now suppose a student's high school GPA is 4.0.",
+   "wer": 0.0
+  },
+  {
+   "id": "c05p3s6",
+   "script": "Now suppose that particular student actually earned a college GPA of 3.50.",
+   "heard": "Now suppose that particular student actually earned a college GPA of 3.50.",
+   "wer": 0.0
+  },
+  {
+   "id": "c05p4s2",
+   "script": "That means high-school GPA explains only about 14.14 percent of the observed variation in college GPA for this fitted example.",
+   "heard": "That means high school GPA explains only about 14.14% of the observed variation in college  GPA for this fitted example.",
+   "wer": 0.0
+  },
+  {
+   "id": "c05p5s1",
+   "script": "A subtle source detail: another lecture slide shows the different GPA fit, 2.2996 plus 0.2916 times high-school GPA.",
+   "heard": "a subtle source detail.  Another lecture slide shows the different GPA fit,  2.2996 plus 0.2916 times high school GPA.",
+   "wer": 0.0
+  },
+  {
+   "id": "c06p1s2",
+   "script": "But a goalkeeper's reaction time might depend on training hours, age, and sleep.",
+   "heard": "But a goalkeeper's reaction time might depend on training hours, age, and sleep.",
+   "wer": 0.0
+  },
+  {
+   "id": "c06p2s3",
+   "script": "The coefficient for training hours describes the predicted difference between players who differ by one training hour but have the same sleep amount.",
+   "heard": "The Coefficient for Training Hours describes the predicted difference between players who  differ by one training hour, but have the same sleep amount.",
+   "wer": 0.0
+  },
+  {
+   "id": "c06p3s4",
+   "script": "Holding high-school GPA fixed, one additional ACT point is associated with a 0.0236-point increase in predicted college GPA.",
+   "heard": "holding high school GPA fixed.  One additional ACT point is associated with a 0.0  two three six point increase in predicted college GPA.",
+   "wer": 0.0
+  },
+  {
+   "id": "c06p5s1",
+   "script": "A fitted model may have a very small overall F-test p-value, meaning the model as a whole carries useful information, while a particular predictor has a larger individual p-value.",
+   "heard": "A fitted model may have a very small overall F-test p-value, meaning the model as a whole  carries useful information, while a particular predictor has a larger individual p-value.",
+   "wer": 0.0
+  },
+  {
+   "id": "c06p6s3",
+   "script": "The lecture has an example with model R-squared around 24.38 percent but adjusted R-squared around 21.67 percent.",
+   "heard": "The lecture has an example with model R-squared around 24.38 percent, but adjusted R-squared  around 21.67 percent.",
+   "wer": 0.0
+  },
+  {
+   "id": "c07p1s3",
+   "script": "A formula cannot multiply the word “grass” by a number, so regression turns categories into indicator variables, also called dummy variables.",
+   "heard": "A formula cannot multiply the word grass by a number, so regression turns categories  into indicator variables, also called dummy variables.",
+   "wer": 0.0
+  },
+  {
+   "id": "c07p2s4",
+   "script": "When all indicator values are zero, you are describing that reference category.",
+   "heard": "When all indicator values are zero, you are describing that reference category.",
+   "wer": 0.0
+  },
+  {
+   "id": "c07p3s5",
+   "script": "Each extra review subtracts 0.3057 and each extra availability unit adds 0.18, holding the other predictors constant.",
+   "heard": "Each extra review subtracts 0.3057, and each extra availability unit adds 0.18, holding  the other predictors constant.",
+   "wer": 0.0
+  },
+  {
+   "id": "c07p4s5",
+   "script": "Turn the Manhattan indicator to one.",
+   "heard": "Turn the Manhattan indicator to 1.",
+   "wer": 0.0
+  },
+  {
+   "id": "c07p5s3",
+   "script": "It is not “the average shot speed on grass” unless the model has no other terms and you correctly include the intercept.",
+   "heard": "It is not the average shot speed on grass unless the model has no other terms and you  correctly include the intercept.",
+   "wer": 0.0
+  },
+  {
+   "id": "c08p1s3",
+   "script": "Perhaps every additional drill improves performance a lot for beginners but only slightly for experienced goalkeepers.",
+   "heard": "Perhaps every additional drill improves performance a lot for beginners, but only slightly for  experienced goalkeepers.",
+   "wer": 0.0
+  },
+  {
+   "id": "c08p2s3",
+   "script": "Suppose group is one for experienced players and zero for beginners.",
+   "heard": "Suppose Group is one for experienced players and zero for beginners.",
+   "wer": 0.0
+  },
+  {
+   "id": "c08p3s2",
+   "script": "For beginners, the slope is negative 0.02 seconds per hour.",
+   "heard": "For beginners, the slope is negative 0.02 seconds per hour.",
+   "wer": 0.0
+  },
+  {
+   "id": "c08p4s3",
+   "script": "If the actual salary is 3500, the residual is 33.327, positive because the observed salary exceeds the fitted value.",
+   "heard": "If the actual salary is 3500, the residual is 33.327, positive because the observed salary  exceeds the fitted value.",
+   "wer": 0.0
+  },
+  {
+   "id": "c08p5s5",
+   "script": "Look for the interaction term's p-value to judge whether evidence supports a population-level interaction.",
+   "heard": "Look for the interaction terms P value to judge, whether evidence supports a population  level interaction.",
+   "wer": 0.062
+  },
+  {
+   "id": "c09p1s5",
+   "script": "Logistic regression solves that problem.",
+   "heard": "Logistic regression solves that problem.",
+   "wer": 0.0
+  },
+  {
+   "id": "c09p2s5",
+   "script": "This makes the familiar S-shaped curve.",
+   "heard": "This makes the familiar S-shaped curve.",
+   "wer": 0.0
+  },
+  {
+   "id": "c09p3s3",
+   "script": "E to the zero equals one, and one divided by one plus one equals 0.5.",
+   "heard": "e to the 0 equals 1, and 1 divided by 1 plus 1 equals 0.5.",
+   "wer": 0.0
+  },
+  {
+   "id": "c09p4s2",
+   "script": "If the outcome has two factor levels, R typically models the probability of the last factor level.",
+   "heard": "If the outcome has two factor levels, R typically models the probability of the last factor  level.",
+   "wer": 0.0
+  },
+  {
+   "id": "c09p5s2",
+   "script": "If a coefficient is plus 0.5, do NOT say the probability increases by 50 percentage points per session.",
+   "heard": "If a coefficient is plus 0.5, do not say the probability increases by 50 percentage points  per session.",
+   "wer": 0.0
+  },
+  {
+   "id": "c09p6s2",
+   "script": "That is a historical dataset example, not proof of causal gender effects.",
+   "heard": "That is a historical dataset example, not proof of causal gender effects.",
+   "wer": 0.0
+  },
+  {
+   "id": "c10p1s3",
+   "script": "Other cutoffs exist, but 0.5 is the one used in the class examples.",
+   "heard": "Other cut-offs exist, but 0.5 is the one used in the class examples.",
+   "wer": 0.133
+  },
+  {
+   "id": "c10p2s5",
+   "script": "Add the correct diagonal counts and divide by the total number of observations.",
+   "heard": "Add the correct diagonal counts and divide by the total number of observations.",
+   "wer": 0.0
+  },
+  {
+   "id": "c10p3s3",
+   "script": "Accuracy is 66 divided by 93, approximately 70.97 percent.",
+   "heard": "Accuracy is 66 divided by 93, approximately 70.97 percent.",
+   "wer": 0.0
+  },
+  {
+   "id": "c10p4s2",
+   "script": "In a binary logistic classification exercise, accuracy asks “how often was the predicted category correct?”",
+   "heard": "In a binary logistic classification exercise,  accuracy asks how often was the predicted category correct.",
+   "wer": 0.0
+  },
+  {
+   "id": "c10p5s3",
+   "script": "So look at the confusion matrix itself and which group is being missed.",
+   "heard": "So look at the confusion matrix itself, and which group is being missed.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p1s3",
+   "script": "After the program, each goalkeeper has a numerical score for reaction time.",
+   "heard": "After the program, each goalkeeper has a numerical score for reaction time.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p2s2",
+   "script": "But with three or more factor levels, performing lots of separate tests becomes messy.",
+   "heard": "But with three or more factor levels, performing lots of separate tests becomes messy.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p3s1",
+   "script": "The key idea is comparing two kinds of variation.",
+   "heard": "The key idea is comparing two kinds of variation.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p3s6",
+   "script": "The F-statistic compares a mean-square between-group quantity, or MSG, with a mean-square within-group quantity, or MSE.",
+   "heard": "The F statistic compares a mean square between group quantity or MSG with a mean square within  group quantity or MSE.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p4s4",
+   "script": "Ratio B has 41, 40, and 42, with mean 41.",
+   "heard": "Ratio B has 41, 40, and 42, with mean 41.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p5s2",
+   "script": "Within groups, the squared deviations add to six, so MSE is one.",
+   "heard": "Within groups, the squared deviations add to 6, so MSE is 1.",
+   "wer": 0.0
+  },
+  {
+   "id": "c11p5s7",
+   "script": "There is overwhelming evidence that at least one water-cement ratio has a different mean strength.",
+   "heard": "There is overwhelming evidence that at least one water-cement ratio has a different mean  strength.",
+   "wer": 0.0
+  },
+  {
+   "id": "c12p1s1",
+   "script": "Suppose the one-way ANOVA p-value was small and we rejected equal means.",
+   "heard": "Suppose the one-way ANOVA P value was small, and we rejected equal means.",
+   "wer": 0.125
+  },
+  {
+   "id": "c12p2s2",
+   "script": "Diff is the signed difference between two group means, in the order shown in the comparison.",
+   "heard": "DIF is the sign difference between two group means in the order shown in the comparison.",
+   "wer": 0.125
+  },
+  {
+   "id": "c12p2s7",
+   "script": "The sign of the difference tells you which group has the higher mean, so pay attention to subtraction order.",
+   "heard": "The sign of the difference tells you which group has the higher mean, so pay attention  to subtraction order.",
+   "wer": 0.0
+  },
+  {
+   "id": "c12p3s5",
+   "script": "Does training method affect the mean outcome?",
+   "heard": "Does training method affect the mean outcome?",
+   "wer": 0.0
+  },
+  {
+   "id": "c12p4s3",
+   "script": "Maybe one program helps beginners a lot and experienced players only slightly.",
+   "heard": "Maybe one program helps beginners a lot and experienced players only slightly.",
+   "wer": 0.0
+  },
+  {
+   "id": "c12p5s3",
+   "script": "One significant p-value does not automatically make the others significant.",
+   "heard": "One significant p-value does not automatically make the others significant.",
+   "wer": 0.0
+  },
+  {
+   "id": "c12p6s4",
+   "script": "A term might be insignificant even while the whole model or one factor is significant.",
+   "heard": "A term might be insignificant, even while the whole model or one factor is significant.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p1s4",
+   "script": "Small fluctuations are normal.",
+   "heard": "Small fluctuations are normal.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p2s2",
+   "script": "A center line shows the expected process mean.",
+   "heard": "A center line shows the expected process mean.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p3s1",
+   "script": "Your professor expects you to recognize the four Western Electric rules from a chart.",
+   "heard": "Your professor expects you to recognize the four Western electric rules from a chart.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p3s6",
+   "script": "We are going to apply the rules to the observations IN TIME ORDER.",
+   "heard": "We are going to apply the rules to the observations in time order.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p5s2",
+   "script": "Suppose three consecutive daily values are 0.445, 0.415, and 0.451.",
+   "heard": "Suppose three consecutive daily values are 0.445, 0.415, and 0.451.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p6s2",
+   "script": "Imagine five values of 0.425, 0.429, 0.416, 0.431, and 0.427.",
+   "heard": "Imagine five values of 0.425, 0.429, 0.416, 0.431, and 0.427.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p7s3",
+   "script": "The pattern is suspicious because staying on one side for so long is unusual when the process is stable.",
+   "heard": "The pattern is suspicious because staying on one side  for so long is unusual when the process is stable.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p8s4",
+   "script": "And an out-of-control signal means evidence of a nonrandom change to investigate; it does not automatically prove every resulting product is defective.",
+   "heard": "and an out-of-control signal means evidence of a non-random change to investigate.  It does not automatically prove every resulting product is defective.",
+   "wer": 0.083
+  },
+  {
+   "id": "c13p9s5",
+   "script": "Then you draw mean plus or minus three estimated standard deviations for the outer control limits, as well as the one- and two-sigma reference zones.",
+   "heard": "then you draw mean plus or minus three estimated standard deviations for the outer control  limits, as well as the one and two sigma reference zones.",
+   "wer": 0.0
+  },
+  {
+   "id": "c13p10s5",
+   "script": "Are eight in a row on the same side of the center?",
+   "heard": "are eight in a row on the same side of the center.",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p2s2",
+   "script": "That is simple linear regression.",
+   "heard": "That is simple linear regression.",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p3s2",
+   "script": "That is multiple linear regression.",
+   "heard": "That is multiple linear regression.",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p4s1",
+   "script": "What if the response is whether a penalty was saved: yes or no?",
+   "heard": "What if the response is whether a penalty was saved, yes or no?",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p5s1",
+   "script": "What if the question compares average reaction time across three training groups?",
+   "heard": "What if the question compares average reaction time across three training groups?",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p6s1",
+   "script": "And if you see a timeline with a center line and one-, two-, and three-standard-deviation zones, it's process control.",
+   "heard": "And if you see a timeline with a center line and one, two, and three standard deviation  zones, it's process control.",
+   "wer": 0.0
+  },
+  {
+   "id": "c14p8s1",
+   "script": "The best way to revise now is to hide the explanation, look at a piece of R output or a control chart, and talk through what each line means.",
+   "heard": "The best way to revise now is to hide the explanation.  Look at a piece of our output or a control chart  and talk through what each line means.",
+   "wer": 0.034
+  }
+ ]
+}
