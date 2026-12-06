@@ -1,0 +1,8 @@
+node_modules/
+out/STAT251_Exam3_Complete_Explainer.mp4
+out/stills/
+out/chunks/
+public/audio/narration.wav
+public/audio/sentences/
+tools/.cache/
+.env

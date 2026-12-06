@@ -1,0 +1,4341 @@
+{
+ "durationSeconds": 2584.27,
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "The entire course unit in one idea",
+   "cardStart": 4,
+   "end": 127.33
+  },
+  {
+   "chapter": 2,
+   "title": "Response, predictors, and the basic regression line",
+   "cardStart": 127.33,
+   "end": 307.13
+  },
+  {
+   "chapter": 3,
+   "title": "Residuals, the least-squares line, and R-squared",
+   "cardStart": 307.13,
+   "end": 470.07
+  },
+  {
+   "chapter": 4,
+   "title": "Reading the R summary: significance versus useful prediction",
+   "cardStart": 470.07,
+   "end": 663.8
+  },
+  {
+   "chapter": 5,
+   "title": "Professor's final-exam GPA example, worked slowly",
+   "cardStart": 663.8,
+   "end": 840.47
+  },
+  {
+   "chapter": 6,
+   "title": "Multiple linear regression: holding everything else constant",
+   "cardStart": 840.47,
+   "end": 1031.67
+  },
+  {
+   "chapter": 7,
+   "title": "Categorical predictors and how to build an equation from R",
+   "cardStart": 1031.67,
+   "end": 1211.03
+  },
+  {
+   "chapter": 8,
+   "title": "Interactions: when two predictors work together",
+   "cardStart": 1211.03,
+   "end": 1396.07
+  },
+  {
+   "chapter": 9,
+   "title": "Logistic regression: from a formula to a probability",
+   "cardStart": 1396.07,
+   "end": 1595.8
+  },
+  {
+   "chapter": 10,
+   "title": "Confusion matrices, accuracy, and the naïve classifier",
+   "cardStart": 1595.8,
+   "end": 1746.17
+  },
+  {
+   "chapter": 11,
+   "title": "One-way ANOVA: are the group averages different?",
+   "cardStart": 1746.17,
+   "end": 1940.73
+  },
+  {
+   "chapter": 12,
+   "title": "Tukey comparisons and two-way ANOVA",
+   "cardStart": 1940.73,
+   "end": 2110.67
+  },
+  {
+   "chapter": 13,
+   "title": "Statistical process control and the Western Electric rules",
+   "cardStart": 2110.67,
+   "end": 2382.37
+  },
+  {
+   "chapter": 14,
+   "title": "Final-exam practice: identify the tool before touching a formula",
+   "cardStart": 2382.37,
+   "end": 2582.27
+  }
+ ],
+ "segments": [
+  {
+   "id": "c01p1s1",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s1.wav",
+   "audioStart": 5.77,
+   "audioEnd": 10.2,
+   "text": "Welcome to your STAT 251 Exam 3 final-exam review."
+  },
+  {
+   "id": "c01p1s2",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s2.wav",
+   "audioStart": 10.43,
+   "audioEnd": 13.5,
+   "text": "Imagine you have never taken a statistics class before."
+  },
+  {
+   "id": "c01p1s3",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s3.wav",
+   "audioStart": 13.73,
+   "audioEnd": 18.27,
+   "text": "You are a college soccer goalkeeper, and your coach keeps track of training results."
+  },
+  {
+   "id": "c01p1s4",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s4.wav",
+   "audioStart": 18.5,
+   "audioEnd": 22.13,
+   "text": "Some days the coach wants to predict how quickly you react to a shot."
+  },
+  {
+   "id": "c01p1s5",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s5.wav",
+   "audioStart": 22.37,
+   "audioEnd": 27.6,
+   "text": "Other days the coach wants to predict whether a player will save a penalty: yes or no."
+  },
+  {
+   "id": "c01p1s6",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s6.wav",
+   "audioStart": 27.83,
+   "audioEnd": 35.67,
+   "text": "The coach might compare three different training methods, or monitor reaction times week after week to see whether something has changed."
+  },
+  {
+   "id": "c01p1s7",
+   "chapter": 1,
+   "paragraph": 1,
+   "scene": "c01-intro",
+   "speechFile": "public/audio/sentences/c01p1s7.wav",
+   "audioStart": 35.9,
+   "audioEnd": 39.77,
+   "text": "Those four situations connect nearly everything on this exam."
+  },
+  {
+   "id": "c01p2s1",
+   "chapter": 1,
+   "paragraph": 2,
+   "scene": "c01-map",
+   "speechFile": "public/audio/sentences/c01p2s1.wav",
+   "audioStart": 40.4,
+   "audioEnd": 43.87,
+   "text": "When we predict a number, we usually use linear regression."
+  },
+  {
+   "id": "c01p2s2",
+   "chapter": 1,
+   "paragraph": 2,
+   "scene": "c01-map",
+   "speechFile": "public/audio/sentences/c01p2s2.wav",
+   "audioStart": 44.1,
+   "audioEnd": 50.17,
+   "text": "When we predict a yes-or-no category, we use logistic regression, which predicts a probability."
+  },
+  {
+   "id": "c01p2s3",
+   "chapter": 1,
+   "paragraph": 2,
+   "scene": "c01-map",
+   "speechFile": "public/audio/sentences/c01p2s3.wav",
+   "audioStart": 50.4,
+   "audioEnd": 58.13,
+   "text": "When we ask whether the average result differs across several training methods, we use an experimental-design approach called ANOVA."
+  },
+  {
+   "id": "c01p2s4",
+   "chapter": 1,
+   "paragraph": 2,
+   "scene": "c01-map",
+   "speechFile": "public/audio/sentences/c01p2s4.wav",
+   "audioStart": 58.37,
+   "audioEnd": 63.93,
+   "text": "And when we watch a process over time to detect unusual changes, we use a control chart."
+  },
+  {
+   "id": "c01p2s5",
+   "chapter": 1,
+   "paragraph": 2,
+   "scene": "c01-map",
+   "speechFile": "public/audio/sentences/c01p2s5.wav",
+   "audioStart": 64.17,
+   "audioEnd": 65.97,
+   "text": "This is the map for the whole video."
+  },
+  {
+   "id": "c01p3s1",
+   "chapter": 1,
+   "paragraph": 3,
+   "scene": "c01-priorities",
+   "speechFile": "public/audio/sentences/c01p3s1.wav",
+   "audioStart": 66.6,
+   "audioEnd": 72.97,
+   "text": "Your professor's study guide emphasizes explaining and interpreting results, not just doing arithmetic."
+  },
+  {
+   "id": "c01p3s2",
+   "chapter": 1,
+   "paragraph": 3,
+   "scene": "c01-priorities",
+   "speechFile": "public/audio/sentences/c01p3s2.wav",
+   "audioStart": 73.2,
+   "audioEnd": 86.83,
+   "text": "In particular, you need to read R output, construct an equation from fitted coefficients, interpret slopes and p-values, understand interactions, and identify the four Western Electric control-chart rules."
+  },
+  {
+   "id": "c01p3s3",
+   "chapter": 1,
+   "paragraph": 3,
+   "scene": "c01-priorities",
+   "speechFile": "public/audio/sentences/c01p3s3.wav",
+   "audioStart": 87.07,
+   "audioEnd": 92.7,
+   "text": "The professor also explicitly says you will not do one-way ANOVA calculations on the final."
+  },
+  {
+   "id": "c01p3s4",
+   "chapter": 1,
+   "paragraph": 3,
+   "scene": "c01-priorities",
+   "speechFile": "public/audio/sentences/c01p3s4.wav",
+   "audioStart": 92.97,
+   "audioEnd": 101.53,
+   "text": "We will still explain the numerical example so you see why ANOVA works, but your exam priority is interpreting the supplied R output."
+  },
+  {
+   "id": "c01p4s1",
+   "chapter": 1,
+   "paragraph": 4,
+   "scene": "c01-labels",
+   "speechFile": "public/audio/sentences/c01p4s1.wav",
+   "audioStart": 102.17,
+   "audioEnd": 107.23,
+   "text": "One more rule for our examples: I will sometimes use soccer to make the idea intuitive."
+  },
+  {
+   "id": "c01p4s2",
+   "chapter": 1,
+   "paragraph": 4,
+   "scene": "c01-labels",
+   "speechFile": "public/audio/sentences/c01p4s2.wav",
+   "audioStart": 107.47,
+   "audioEnd": 122.2,
+   "text": "Whenever I use your professor's own mother-and-father ages, GPA values, Airbnb review, salary, or concrete-strength examples, I will call them the professor or course-material examples and keep those numbers separate."
+  },
+  {
+   "id": "c01p4s3",
+   "chapter": 1,
+   "paragraph": 4,
+   "scene": "c01-labels",
+   "speechFile": "public/audio/sentences/c01p4s3.wav",
+   "audioStart": 122.43,
+   "audioEnd": 126.87,
+   "text": "Let's begin with the simplest question: what exactly are we trying to predict?"
+  },
+  {
+   "id": "c02p1s1",
+   "chapter": 2,
+   "paragraph": 1,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p1s1.wav",
+   "audioStart": 129.1,
+   "audioEnd": 135.27,
+   "text": "Suppose your coach wants to predict reaction time from the number of hours you spend on reflex training."
+  },
+  {
+   "id": "c02p1s2",
+   "chapter": 2,
+   "paragraph": 1,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p1s2.wav",
+   "audioStart": 135.5,
+   "audioEnd": 139.53,
+   "text": "Reaction time is the response, sometimes called the outcome, or y."
+  },
+  {
+   "id": "c02p1s3",
+   "chapter": 2,
+   "paragraph": 1,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p1s3.wav",
+   "audioStart": 139.77,
+   "audioEnd": 145,
+   "text": "Training hours is the predictor, sometimes called the explanatory variable, or x."
+  },
+  {
+   "id": "c02p1s4",
+   "chapter": 2,
+   "paragraph": 1,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p1s4.wav",
+   "audioStart": 145.23,
+   "audioEnd": 147.5,
+   "text": "The response is what we want to understand."
+  },
+  {
+   "id": "c02p1s5",
+   "chapter": 2,
+   "paragraph": 1,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p1s5.wav",
+   "audioStart": 147.73,
+   "audioEnd": 151.67,
+   "text": "The predictor is what we hope contains useful information about it."
+  },
+  {
+   "id": "c02p2s1",
+   "chapter": 2,
+   "paragraph": 2,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p2s1.wav",
+   "audioStart": 152.3,
+   "audioEnd": 155.17,
+   "text": "A simple regression model uses one predictor."
+  },
+  {
+   "id": "c02p2s2",
+   "chapter": 2,
+   "paragraph": 2,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p2s2.wav",
+   "audioStart": 155.4,
+   "audioEnd": 159.03,
+   "text": "A multiple regression model uses two or more predictors."
+  },
+  {
+   "id": "c02p2s3",
+   "chapter": 2,
+   "paragraph": 2,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p2s3.wav",
+   "audioStart": 159.27,
+   "audioEnd": 166.2,
+   "text": "Notice that simple versus multiple has nothing to do with how hard the math feels; it simply counts predictors."
+  },
+  {
+   "id": "c02p2s4",
+   "chapter": 2,
+   "paragraph": 2,
+   "scene": "c02-roles",
+   "speechFile": "public/audio/sentences/c02p2s4.wav",
+   "audioStart": 166.43,
+   "audioEnd": 171.07,
+   "text": "And numerical versus categorical describes the kind of thing we are predicting."
+  },
+  {
+   "id": "c02p3s1",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s1.wav",
+   "audioStart": 171.7,
+   "audioEnd": 173.07,
+   "text": "Let's draw a scatterplot."
+  },
+  {
+   "id": "c02p3s2",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s2.wav",
+   "audioStart": 173.3,
+   "audioEnd": 178.9,
+   "text": "Each dot represents one player: training hours horizontally and reaction time vertically."
+  },
+  {
+   "id": "c02p3s3",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s3.wav",
+   "audioStart": 179.13,
+   "audioEnd": 182.27,
+   "text": "Maybe the dots tend downward as training hours rise."
+  },
+  {
+   "id": "c02p3s4",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s4.wav",
+   "audioStart": 182.5,
+   "audioEnd": 184.93,
+   "text": "We could summarize that pattern with a straight line."
+  },
+  {
+   "id": "c02p3s5",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s5.wav",
+   "audioStart": 185.17,
+   "audioEnd": 191.87,
+   "text": "In simple linear regression, the fitted line has the form y-hat equals b-zero plus b-one times x."
+  },
+  {
+   "id": "c02p3s6",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s6.wav",
+   "audioStart": 192.1,
+   "audioEnd": 194.93,
+   "text": "The hat means predicted, not the actual measurement."
+  },
+  {
+   "id": "c02p3s7",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s7.wav",
+   "audioStart": 195.17,
+   "audioEnd": 199.43,
+   "text": "B-zero is the intercept, where the line crosses the vertical axis."
+  },
+  {
+   "id": "c02p3s8",
+   "chapter": 2,
+   "paragraph": 3,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p3s8.wav",
+   "audioStart": 199.67,
+   "audioEnd": 200.87,
+   "text": "B-one is the slope."
+  },
+  {
+   "id": "c02p4s1",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s1.wav",
+   "audioStart": 201.5,
+   "audioEnd": 204.1,
+   "text": "The slope is the important real-world story."
+  },
+  {
+   "id": "c02p4s2",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s2.wav",
+   "audioStart": 204.33,
+   "audioEnd": 215.23,
+   "text": "Suppose our made-up soccer model predicts reaction time in seconds as 0.50 minus 0.02 times the number of weekly training hours."
+  },
+  {
+   "id": "c02p4s3",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s3.wav",
+   "audioStart": 215.47,
+   "audioEnd": 221,
+   "text": "For each extra hour, the predicted reaction time drops by 0.02 seconds."
+  },
+  {
+   "id": "c02p4s4",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s4.wav",
+   "audioStart": 221.23,
+   "audioEnd": 223.4,
+   "text": "That is two hundredths of a second faster."
+  },
+  {
+   "id": "c02p4s5",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s5.wav",
+   "audioStart": 223.63,
+   "audioEnd": 229.27,
+   "text": "The intercept, 0.50 seconds, is the prediction at zero training hours."
+  },
+  {
+   "id": "c02p4s6",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s6.wav",
+   "audioStart": 229.5,
+   "audioEnd": 235.23,
+   "text": "The intercept is mathematically defined even when zero is not a realistic situation."
+  },
+  {
+   "id": "c02p4s7",
+   "chapter": 2,
+   "paragraph": 4,
+   "scene": "c02-line",
+   "speechFile": "public/audio/sentences/c02p4s7.wav",
+   "audioStart": 235.47,
+   "audioEnd": 238.77,
+   "text": "That is why the interpretation needs context and units."
+  },
+  {
+   "id": "c02p5s1",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s1.wav",
+   "audioStart": 239.4,
+   "audioEnd": 242.3,
+   "text": "Now use your professor's actual lecture example."
+  },
+  {
+   "id": "c02p5s2",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s2.wav",
+   "audioStart": 242.53,
+   "audioEnd": 252.67,
+   "text": "The fitted equation predicts the father's age from the mother's age: seven point three six six nine plus zero point eight eight three seven times the mother's age."
+  },
+  {
+   "id": "c02p5s3",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s3.wav",
+   "audioStart": 252.9,
+   "audioEnd": 258.83,
+   "text": "If the mother is fifty, the prediction is approximately fifty-one point five five years for the father."
+  },
+  {
+   "id": "c02p5s4",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s4.wav",
+   "audioStart": 260.27,
+   "audioEnd": 266.3,
+   "text": "If the mother is forty, the fitted mean prediction is approximately forty-two point seven one years."
+  },
+  {
+   "id": "c02p5s5",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s5.wav",
+   "audioStart": 267.77,
+   "audioEnd": 275.27,
+   "text": "A one-year difference in mothers' ages corresponds to about 0.884 years in the predicted fathers' ages."
+  },
+  {
+   "id": "c02p5s6",
+   "chapter": 2,
+   "paragraph": 5,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p5s6.wav",
+   "audioStart": 275.5,
+   "audioEnd": 281.23,
+   "text": "This is an association, not evidence that one parent's age causes the other parent's age."
+  },
+  {
+   "id": "c02p6s1",
+   "chapter": 2,
+   "paragraph": 6,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p6s1.wav",
+   "audioStart": 281.87,
+   "audioEnd": 291.13,
+   "text": "In the lecture, the professor also distinguishes predicting one particular father from predicting the mean age of all fathers whose children's mothers are forty."
+  },
+  {
+   "id": "c02p6s2",
+   "chapter": 2,
+   "paragraph": 6,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p6s2.wav",
+   "audioStart": 291.37,
+   "audioEnd": 296.5,
+   "text": "Both start at the same fitted value, but predicting an individual has more uncertainty."
+  },
+  {
+   "id": "c02p6s3",
+   "chapter": 2,
+   "paragraph": 6,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p6s3.wav",
+   "audioStart": 296.73,
+   "audioEnd": 301.17,
+   "text": "The distinction is prediction interval versus confidence interval for the mean."
+  },
+  {
+   "id": "c02p6s4",
+   "chapter": 2,
+   "paragraph": 6,
+   "scene": "c02-parents",
+   "speechFile": "public/audio/sentences/c02p6s4.wav",
+   "audioStart": 301.4,
+   "audioEnd": 306.67,
+   "text": "For this final, understand that concept even if no interval arithmetic is requested."
+  },
+  {
+   "id": "c03p1s1",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s1.wav",
+   "audioStart": 308.9,
+   "audioEnd": 311.43,
+   "text": "A prediction will almost never be perfect."
+  },
+  {
+   "id": "c03p1s2",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s2.wav",
+   "audioStart": 311.67,
+   "audioEnd": 316.93,
+   "text": "The distance between the actual y-value and the predicted y-value is called a residual."
+  },
+  {
+   "id": "c03p1s3",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s3.wav",
+   "audioStart": 317.17,
+   "audioEnd": 319.63,
+   "text": "The formula is actual minus predicted."
+  },
+  {
+   "id": "c03p1s4",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s4.wav",
+   "audioStart": 319.87,
+   "audioEnd": 330.6,
+   "text": "If a goalkeeper really reacts in 0.42 seconds but the line predicts 0.40, the residual is positive 0.02 seconds."
+  },
+  {
+   "id": "c03p1s5",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s5.wav",
+   "audioStart": 330.83,
+   "audioEnd": 334.4,
+   "text": "Positive means the observed point sits above the fitted line."
+  },
+  {
+   "id": "c03p1s6",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s6.wav",
+   "audioStart": 334.63,
+   "audioEnd": 336.33,
+   "text": "Negative means it sits below."
+  },
+  {
+   "id": "c03p1s7",
+   "chapter": 3,
+   "paragraph": 1,
+   "scene": "c03-residual",
+   "speechFile": "public/audio/sentences/c03p1s7.wav",
+   "audioStart": 336.57,
+   "audioEnd": 338.23,
+   "text": "Don't reverse the subtraction."
+  },
+  {
+   "id": "c03p2s1",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s1.wav",
+   "audioStart": 338.87,
+   "audioEnd": 341.77,
+   "text": "Why does R choose that particular line through the dots?"
+  },
+  {
+   "id": "c03p2s2",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s2.wav",
+   "audioStart": 342,
+   "audioEnd": 344.63,
+   "text": "Every possible line makes prediction errors."
+  },
+  {
+   "id": "c03p2s3",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s3.wav",
+   "audioStart": 344.87,
+   "audioEnd": 347.47,
+   "text": "We want a line with errors that are generally small."
+  },
+  {
+   "id": "c03p2s4",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s4.wav",
+   "audioStart": 347.73,
+   "audioEnd": 352.33,
+   "text": "But if we simply add residuals, positive and negative values can cancel."
+  },
+  {
+   "id": "c03p2s5",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s5.wav",
+   "audioStart": 352.57,
+   "audioEnd": 355.37,
+   "text": "Instead, square each residual and add the squares."
+  },
+  {
+   "id": "c03p2s6",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s6.wav",
+   "audioStart": 355.63,
+   "audioEnd": 359.3,
+   "text": "The resulting number is the sum of squared errors, or SSE."
+  },
+  {
+   "id": "c03p2s7",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s7.wav",
+   "audioStart": 359.53,
+   "audioEnd": 365.3,
+   "text": "The least-squares line chooses the intercept and slope that make SSE as small as possible."
+  },
+  {
+   "id": "c03p2s8",
+   "chapter": 3,
+   "paragraph": 2,
+   "scene": "c03-sse",
+   "speechFile": "public/audio/sentences/c03p2s8.wav",
+   "audioStart": 365.53,
+   "audioEnd": 368.97,
+   "text": "A large miss counts especially heavily because it gets squared."
+  },
+  {
+   "id": "c03p3s1",
+   "chapter": 3,
+   "paragraph": 3,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p3s1.wav",
+   "audioStart": 369.6,
+   "audioEnd": 372.8,
+   "text": "What would happen if we refused to look at training hours at all?"
+  },
+  {
+   "id": "c03p3s2",
+   "chapter": 3,
+   "paragraph": 3,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p3s2.wav",
+   "audioStart": 373.07,
+   "audioEnd": 377.03,
+   "text": "We'd predict the same number for everyone: the average reaction time."
+  },
+  {
+   "id": "c03p3s3",
+   "chapter": 3,
+   "paragraph": 3,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p3s3.wav",
+   "audioStart": 377.27,
+   "audioEnd": 380.3,
+   "text": "That is the naïve model for a numerical response."
+  },
+  {
+   "id": "c03p3s4",
+   "chapter": 3,
+   "paragraph": 3,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p3s4.wav",
+   "audioStart": 380.53,
+   "audioEnd": 382.2,
+   "text": "It doesn't use any predictors."
+  },
+  {
+   "id": "c03p3s5",
+   "chapter": 3,
+   "paragraph": 3,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p3s5.wav",
+   "audioStart": 382.43,
+   "audioEnd": 391.3,
+   "text": "The proper comparison is therefore: how much variation remains with our fitted line versus how much variation exists around the overall mean?"
+  },
+  {
+   "id": "c03p4s1",
+   "chapter": 3,
+   "paragraph": 4,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p4s1.wav",
+   "audioStart": 391.93,
+   "audioEnd": 393.27,
+   "text": "That leads to R-squared."
+  },
+  {
+   "id": "c03p4s2",
+   "chapter": 3,
+   "paragraph": 4,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p4s2.wav",
+   "audioStart": 393.5,
+   "audioEnd": 401,
+   "text": "We take one minus the regression model's SSE divided by the total squared variation around the sample mean."
+  },
+  {
+   "id": "c03p4s3",
+   "chapter": 3,
+   "paragraph": 4,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p4s3.wav",
+   "audioStart": 401.23,
+   "audioEnd": 409.53,
+   "text": "If R-squared is 0.68, the model accounts for about 68 percent of the variation in the observed response values."
+  },
+  {
+   "id": "c03p4s4",
+   "chapter": 3,
+   "paragraph": 4,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p4s4.wav",
+   "audioStart": 409.8,
+   "audioEnd": 413.87,
+   "text": "The remaining variation has not been explained by that fitted model."
+  },
+  {
+   "id": "c03p4s5",
+   "chapter": 3,
+   "paragraph": 4,
+   "scene": "c03-naive",
+   "speechFile": "public/audio/sentences/c03p4s5.wav",
+   "audioStart": 414.1,
+   "audioEnd": 420.5,
+   "text": "R-squared does not mean 68 percent of predictions are correct, and it does not prove a causal relationship."
+  },
+  {
+   "id": "c03p5s1",
+   "chapter": 3,
+   "paragraph": 5,
+   "scene": "c03-r",
+   "speechFile": "public/audio/sentences/c03p5s1.wav",
+   "audioStart": 421.13,
+   "audioEnd": 427.37,
+   "text": "In simple linear regression with an intercept, R-squared equals the correlation coefficient r squared."
+  },
+  {
+   "id": "c03p5s2",
+   "chapter": 3,
+   "paragraph": 5,
+   "scene": "c03-r",
+   "speechFile": "public/audio/sentences/c03p5s2.wav",
+   "audioStart": 427.6,
+   "audioEnd": 433.53,
+   "text": "R describes direction and strength of the linear association, and it can be positive or negative."
+  },
+  {
+   "id": "c03p5s3",
+   "chapter": 3,
+   "paragraph": 5,
+   "scene": "c03-r",
+   "speechFile": "public/audio/sentences/c03p5s3.wav",
+   "audioStart": 433.77,
+   "audioEnd": 437.73,
+   "text": "R-squared cannot tell the direction because squaring removes the sign."
+  },
+  {
+   "id": "c03p5s4",
+   "chapter": 3,
+   "paragraph": 5,
+   "scene": "c03-r",
+   "speechFile": "public/audio/sentences/c03p5s4.wav",
+   "audioStart": 437.97,
+   "audioEnd": 441.33,
+   "text": "To recover the direction, inspect the slope or r itself."
+  },
+  {
+   "id": "c03p6s1",
+   "chapter": 3,
+   "paragraph": 6,
+   "scene": "c03-prof",
+   "speechFile": "public/audio/sentences/c03p6s1.wav",
+   "audioStart": 441.97,
+   "audioEnd": 450.2,
+   "text": "Your professor's parent-age model has R-squared about 0.6859 and positive r about 0.828."
+  },
+  {
+   "id": "c03p6s2",
+   "chapter": 3,
+   "paragraph": 6,
+   "scene": "c03-prof",
+   "speechFile": "public/audio/sentences/c03p6s2.wav",
+   "audioStart": 450.43,
+   "audioEnd": 461.17,
+   "text": "That means roughly 68.59 percent of the variation in fathers' ages is accounted for by the linear association with mothers' ages in those data."
+  },
+  {
+   "id": "c03p6s3",
+   "chapter": 3,
+   "paragraph": 6,
+   "scene": "c03-prof",
+   "speechFile": "public/audio/sentences/c03p6s3.wav",
+   "audioStart": 461.4,
+   "audioEnd": 469.6,
+   "text": "It does not mean the remaining 31.41 percent is all random chance; it simply wasn't accounted for by this predictor."
+  },
+  {
+   "id": "c04p1s1",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s1.wav",
+   "audioStart": 471.83,
+   "audioEnd": 476.13,
+   "text": "R output can look intimidating, but most of the important words repeat."
+  },
+  {
+   "id": "c04p1s2",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s2.wav",
+   "audioStart": 476.4,
+   "audioEnd": 477.9,
+   "text": "Find the Coefficients section."
+  },
+  {
+   "id": "c04p1s3",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s3.wav",
+   "audioStart": 478.13,
+   "audioEnd": 481.57,
+   "text": "The Estimate column tells you the fitted intercept and slopes."
+  },
+  {
+   "id": "c04p1s4",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s4.wav",
+   "audioStart": 481.8,
+   "audioEnd": 486.13,
+   "text": "Std. Error measures how uncertain each estimated coefficient is."
+  },
+  {
+   "id": "c04p1s5",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s5.wav",
+   "audioStart": 486.37,
+   "audioEnd": 495.8,
+   "text": "The t value compares an estimate with its own standard error, and Pr(>|t|) gives the corresponding two-sided p-value."
+  },
+  {
+   "id": "c04p1s6",
+   "chapter": 4,
+   "paragraph": 1,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p1s6.wav",
+   "audioStart": 496.03,
+   "audioEnd": 501.03,
+   "text": "This is a test of whether that coefficient could plausibly be zero in the population."
+  },
+  {
+   "id": "c04p2s1",
+   "chapter": 4,
+   "paragraph": 2,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p2s1.wav",
+   "audioStart": 501.67,
+   "audioEnd": 508.9,
+   "text": "For a slope, the familiar hypotheses are: H-zero, the true slope is zero; H-a, the true slope is not zero."
+  },
+  {
+   "id": "c04p2s2",
+   "chapter": 4,
+   "paragraph": 2,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p2s2.wav",
+   "audioStart": 509.13,
+   "audioEnd": 515.97,
+   "text": "If the slope p-value is very small compared with the given significance level alpha, reject a zero slope."
+  },
+  {
+   "id": "c04p2s3",
+   "chapter": 4,
+   "paragraph": 2,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p2s3.wav",
+   "audioStart": 516.2,
+   "audioEnd": 521.77,
+   "text": "You have evidence of a relationship after accounting for the other predictors included in the model."
+  },
+  {
+   "id": "c04p2s4",
+   "chapter": 4,
+   "paragraph": 2,
+   "scene": "c04-coef",
+   "speechFile": "public/audio/sentences/c04p2s4.wav",
+   "audioStart": 522,
+   "audioEnd": 527.87,
+   "text": "That does not automatically mean strong prediction, important practical impact, or causation."
+  },
+  {
+   "id": "c04p3s1",
+   "chapter": 4,
+   "paragraph": 3,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p3s1.wav",
+   "audioStart": 528.5,
+   "audioEnd": 533.1,
+   "text": "Now find the F-statistic near the bottom of the linear regression summary."
+  },
+  {
+   "id": "c04p3s2",
+   "chapter": 4,
+   "paragraph": 3,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p3s2.wav",
+   "audioStart": 533.33,
+   "audioEnd": 542.8,
+   "text": "Its overall p-value asks whether the model, considered as a whole, provides statistically significant improvement over the naïve mean-only model."
+  },
+  {
+   "id": "c04p3s3",
+   "chapter": 4,
+   "paragraph": 3,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p3s3.wav",
+   "audioStart": 543.03,
+   "audioEnd": 547.9,
+   "text": "In simple regression, model significance and slope significance are closely linked."
+  },
+  {
+   "id": "c04p3s4",
+   "chapter": 4,
+   "paragraph": 3,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p3s4.wav",
+   "audioStart": 548.13,
+   "audioEnd": 554.07,
+   "text": "With several predictors, the whole model can be significant even when some individual predictors are not."
+  },
+  {
+   "id": "c04p4s1",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s1.wav",
+   "audioStart": 554.7,
+   "audioEnd": 556.6,
+   "text": "Also find Multiple R-squared."
+  },
+  {
+   "id": "c04p4s2",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s2.wav",
+   "audioStart": 556.83,
+   "audioEnd": 561.67,
+   "text": "That says how much observed variation was accounted for by the fitted model."
+  },
+  {
+   "id": "c04p4s3",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s3.wav",
+   "audioStart": 561.9,
+   "audioEnd": 563.8,
+   "text": "And find Residual standard error."
+  },
+  {
+   "id": "c04p4s4",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s4.wav",
+   "audioStart": 564.03,
+   "audioEnd": 568.53,
+   "text": "That describes typical prediction misses in the response variable's units."
+  },
+  {
+   "id": "c04p4s5",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s5.wav",
+   "audioStart": 568.77,
+   "audioEnd": 572.57,
+   "text": "It is not the same thing as the Std. Error next to a coefficient."
+  },
+  {
+   "id": "c04p4s6",
+   "chapter": 4,
+   "paragraph": 4,
+   "scene": "c04-model",
+   "speechFile": "public/audio/sentences/c04p4s6.wav",
+   "audioStart": 572.8,
+   "audioEnd": 580.77,
+   "text": "One describes the size of prediction residuals; the other describes uncertainty about an estimated slope or intercept."
+  },
+  {
+   "id": "c04p5s1",
+   "chapter": 4,
+   "paragraph": 5,
+   "scene": "c04-pvsr2",
+   "speechFile": "public/audio/sentences/c04p5s1.wav",
+   "audioStart": 581.4,
+   "audioEnd": 585.7,
+   "text": "Think of a goalkeeper model that predicts save percentage from drills completed."
+  },
+  {
+   "id": "c04p5s2",
+   "chapter": 4,
+   "paragraph": 5,
+   "scene": "c04-pvsr2",
+   "speechFile": "public/audio/sentences/c04p5s2.wav",
+   "audioStart": 585.93,
+   "audioEnd": 593.53,
+   "text": "A p-value could be tiny because the sample is huge, even if R-squared is low and predictions are not very accurate."
+  },
+  {
+   "id": "c04p5s3",
+   "chapter": 4,
+   "paragraph": 5,
+   "scene": "c04-pvsr2",
+   "speechFile": "public/audio/sentences/c04p5s3.wav",
+   "audioStart": 593.77,
+   "audioEnd": 599.7,
+   "text": "Conversely, a model can be informative but have uncertain coefficients if the sample is small."
+  },
+  {
+   "id": "c04p5s4",
+   "chapter": 4,
+   "paragraph": 5,
+   "scene": "c04-pvsr2",
+   "speechFile": "public/audio/sentences/c04p5s4.wav",
+   "audioStart": 599.93,
+   "audioEnd": 604.43,
+   "text": "Read the p-value and R-squared together, not as substitutes for one another."
+  },
+  {
+   "id": "c04p6s1",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s1.wav",
+   "audioStart": 605.07,
+   "audioEnd": 608.5,
+   "text": "The professor's lecture also introduces diagnostics."
+  },
+  {
+   "id": "c04p6s2",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s2.wav",
+   "audioStart": 608.73,
+   "audioEnd": 621.2,
+   "text": "A good basic linear fit requires an approximately linear relationship, similar vertical spread of residuals as predictions change, and reasonably Normal residuals for the related inference."
+  },
+  {
+   "id": "c04p6s3",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s3.wav",
+   "audioStart": 621.43,
+   "audioEnd": 624.67,
+   "text": "Similar vertical spread is called homoscedasticity."
+  },
+  {
+   "id": "c04p6s4",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s4.wav",
+   "audioStart": 624.9,
+   "audioEnd": 630.87,
+   "text": "A funnel shape suggests changing spread; a curved residual pattern suggests missing curvature."
+  },
+  {
+   "id": "c04p6s5",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s5.wav",
+   "audioStart": 631.1,
+   "audioEnd": 636.43,
+   "text": "A Normal Q-Q plot checks whether residuals roughly follow a Normal distribution."
+  },
+  {
+   "id": "c04p6s6",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s6.wav",
+   "audioStart": 636.67,
+   "audioEnd": 655.87,
+   "text": "The lecture's check_regression() example showed a linearity p-value around 0.475, equal-spread p around 0.0676, and Normality p around 0.0181: the last one flags a possible Normality issue to inspect visually."
+  },
+  {
+   "id": "c04p6s7",
+   "chapter": 4,
+   "paragraph": 6,
+   "scene": "c04-diag",
+   "speechFile": "public/audio/sentences/c04p6s7.wav",
+   "audioStart": 656.1,
+   "audioEnd": 663.33,
+   "text": "A small diagnostic p-value is a warning, not an instruction to automatically discard the model without looking."
+  },
+  {
+   "id": "c05p1s1",
+   "chapter": 5,
+   "paragraph": 1,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p1s1.wav",
+   "audioStart": 665.57,
+   "audioEnd": 671.8,
+   "text": "Here is a very high-priority worked example because it appears in the professor's Exam 3 study guide."
+  },
+  {
+   "id": "c05p1s2",
+   "chapter": 5,
+   "paragraph": 1,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p1s2.wav",
+   "audioStart": 672.03,
+   "audioEnd": 682.43,
+   "text": "The fitted equation is: predicted college GPA equals 1.53399 plus 0.46841 times high-school GPA."
+  },
+  {
+   "id": "c05p1s3",
+   "chapter": 5,
+   "paragraph": 1,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p1s3.wav",
+   "audioStart": 682.67,
+   "audioEnd": 684.5,
+   "text": "Think of the formula as a machine."
+  },
+  {
+   "id": "c05p1s4",
+   "chapter": 5,
+   "paragraph": 1,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p1s4.wav",
+   "audioStart": 684.73,
+   "audioEnd": 689.77,
+   "text": "You feed in the high-school GPA and it produces a predicted college GPA."
+  },
+  {
+   "id": "c05p2s1",
+   "chapter": 5,
+   "paragraph": 2,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p2s1.wav",
+   "audioStart": 690.4,
+   "audioEnd": 691.77,
+   "text": "What does the intercept mean?"
+  },
+  {
+   "id": "c05p2s2",
+   "chapter": 5,
+   "paragraph": 2,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p2s2.wav",
+   "audioStart": 692,
+   "audioEnd": 699.53,
+   "text": "If a student's high-school GPA were zero, the fitted line would predict college GPA 1.53399."
+  },
+  {
+   "id": "c05p2s3",
+   "chapter": 5,
+   "paragraph": 2,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p2s3.wav",
+   "audioStart": 699.77,
+   "audioEnd": 705.47,
+   "text": "That is the mathematical interpretation; it may not represent a useful real student."
+  },
+  {
+   "id": "c05p2s4",
+   "chapter": 5,
+   "paragraph": 2,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p2s4.wav",
+   "audioStart": 705.7,
+   "audioEnd": 706.93,
+   "text": "What does the slope mean?"
+  },
+  {
+   "id": "c05p2s5",
+   "chapter": 5,
+   "paragraph": 2,
+   "scene": "c05-machine",
+   "speechFile": "public/audio/sentences/c05p2s5.wav",
+   "audioStart": 707.17,
+   "audioEnd": 720.8,
+   "text": "Comparing two students whose high-school GPA differs by one point, the student with the higher high-school GPA is predicted to have a college GPA approximately 0.46841 points higher."
+  },
+  {
+   "id": "c05p3s1",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s1.wav",
+   "audioStart": 721.43,
+   "audioEnd": 725.03,
+   "text": "Now suppose a student's high-school GPA is 4.0."
+  },
+  {
+   "id": "c05p3s2",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s2.wav",
+   "audioStart": 725.27,
+   "audioEnd": 728.37,
+   "text": "Multiply 0.46841 by four."
+  },
+  {
+   "id": "c05p3s3",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s3.wav",
+   "audioStart": 728.6,
+   "audioEnd": 730.9,
+   "text": "You get 1.87364."
+  },
+  {
+   "id": "c05p3s4",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s4.wav",
+   "audioStart": 731.13,
+   "audioEnd": 733.3,
+   "text": "Add 1.53399."
+  },
+  {
+   "id": "c05p3s5",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s5.wav",
+   "audioStart": 733.53,
+   "audioEnd": 737.87,
+   "text": "The predicted college GPA is 3.40763."
+  },
+  {
+   "id": "c05p3s6",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s6.wav",
+   "audioStart": 739.3,
+   "audioEnd": 745.2,
+   "text": "Now suppose that particular student actually earned a college GPA of 3.50."
+  },
+  {
+   "id": "c05p3s7",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s7.wav",
+   "audioStart": 745.43,
+   "audioEnd": 756.4,
+   "text": "The residual is actual minus predicted: 3.50 minus 3.40763, which is positive 0.09237."
+  },
+  {
+   "id": "c05p3s8",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s8.wav",
+   "audioStart": 757.83,
+   "audioEnd": 764.17,
+   "text": "This student finished about 0.092 college-GPA points above the model's prediction."
+  },
+  {
+   "id": "c05p3s9",
+   "chapter": 5,
+   "paragraph": 3,
+   "scene": "c05-predict",
+   "speechFile": "public/audio/sentences/c05p3s9.wav",
+   "audioStart": 764.4,
+   "audioEnd": 770.9,
+   "text": "You could be asked for the prediction, the residual, or simply whether that residual is positive or negative."
+  },
+  {
+   "id": "c05p4s1",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s1.wav",
+   "audioStart": 771.53,
+   "audioEnd": 776,
+   "text": "The same professor guide says R-squared is 0.1414."
+  },
+  {
+   "id": "c05p4s2",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s2.wav",
+   "audioStart": 776.23,
+   "audioEnd": 786.27,
+   "text": "That means high-school GPA explains only about 14.14 percent of the observed variation in college GPA for this fitted example."
+  },
+  {
+   "id": "c05p4s3",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s3.wav",
+   "audioStart": 786.5,
+   "audioEnd": 794.6,
+   "text": "The naïve model ignores high-school GPA and always guesses 3.271, the overall mean college GPA."
+  },
+  {
+   "id": "c05p4s4",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s4.wav",
+   "audioStart": 794.83,
+   "audioEnd": 801.17,
+   "text": "The standard deviation around that naïve guess is approximately 0.4476."
+  },
+  {
+   "id": "c05p4s5",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s5.wav",
+   "audioStart": 801.4,
+   "audioEnd": 808,
+   "text": "The fitted regression's typical prediction error, or RMSE, is about 0.4151."
+  },
+  {
+   "id": "c05p4s6",
+   "chapter": 5,
+   "paragraph": 4,
+   "scene": "c05-r2",
+   "speechFile": "public/audio/sentences/c05p4s6.wav",
+   "audioStart": 808.23,
+   "audioEnd": 813.5,
+   "text": "The fitted model helps, but only a little; that matches the relatively low R-squared."
+  },
+  {
+   "id": "c05p5s1",
+   "chapter": 5,
+   "paragraph": 5,
+   "scene": "c05-warning",
+   "speechFile": "public/audio/sentences/c05p5s1.wav",
+   "audioStart": 814.13,
+   "audioEnd": 825,
+   "text": "A subtle source detail: another lecture slide shows the different GPA fit, 2.2996 plus 0.2916 times high-school GPA."
+  },
+  {
+   "id": "c05p5s2",
+   "chapter": 5,
+   "paragraph": 5,
+   "scene": "c05-warning",
+   "speechFile": "public/audio/sentences/c05p5s2.wav",
+   "audioStart": 825.23,
+   "audioEnd": 831.17,
+   "text": "Do not combine that slide's intercept or slope with the numbers in the Exam 3 R-work example."
+  },
+  {
+   "id": "c05p5s3",
+   "chapter": 5,
+   "paragraph": 5,
+   "scene": "c05-warning",
+   "speechFile": "public/audio/sentences/c05p5s3.wav",
+   "audioStart": 831.4,
+   "audioEnd": 835.37,
+   "text": "Fitted equations change when datasets or modeling choices change."
+  },
+  {
+   "id": "c05p5s4",
+   "chapter": 5,
+   "paragraph": 5,
+   "scene": "c05-warning",
+   "speechFile": "public/audio/sentences/c05p5s4.wav",
+   "audioStart": 835.6,
+   "audioEnd": 840,
+   "text": "On the exam, always use the output supplied in that particular question."
+  },
+  {
+   "id": "c06p1s1",
+   "chapter": 6,
+   "paragraph": 1,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p1s1.wav",
+   "audioStart": 842.23,
+   "audioEnd": 844.5,
+   "text": "So far, we used just one predictor."
+  },
+  {
+   "id": "c06p1s2",
+   "chapter": 6,
+   "paragraph": 1,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p1s2.wav",
+   "audioStart": 844.73,
+   "audioEnd": 849.37,
+   "text": "But a goalkeeper's reaction time might depend on training hours, age, and sleep."
+  },
+  {
+   "id": "c06p1s3",
+   "chapter": 6,
+   "paragraph": 1,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p1s3.wav",
+   "audioStart": 849.6,
+   "audioEnd": 853.83,
+   "text": "With multiple linear regression we can use several predictors at once."
+  },
+  {
+   "id": "c06p1s4",
+   "chapter": 6,
+   "paragraph": 1,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p1s4.wav",
+   "audioStart": 854.07,
+   "audioEnd": 862.87,
+   "text": "The equation remains a sum: an intercept, plus a coefficient times predictor one, plus a coefficient times predictor two, and so on."
+  },
+  {
+   "id": "c06p2s1",
+   "chapter": 6,
+   "paragraph": 2,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p2s1.wav",
+   "audioStart": 863.5,
+   "audioEnd": 874.27,
+   "text": "Here comes probably the most important sentence in the multiple-regression part of the final: interpret each coefficient while holding the other included predictors constant."
+  },
+  {
+   "id": "c06p2s2",
+   "chapter": 6,
+   "paragraph": 2,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p2s2.wav",
+   "audioStart": 874.5,
+   "audioEnd": 879.7,
+   "text": "Suppose a model predicts a player's sprint time using training hours and sleep hours."
+  },
+  {
+   "id": "c06p2s3",
+   "chapter": 6,
+   "paragraph": 2,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p2s3.wav",
+   "audioStart": 879.93,
+   "audioEnd": 888.67,
+   "text": "The coefficient for training hours describes the predicted difference between players who differ by one training hour but have the same sleep amount."
+  },
+  {
+   "id": "c06p2s4",
+   "chapter": 6,
+   "paragraph": 2,
+   "scene": "c06-sliders",
+   "speechFile": "public/audio/sentences/c06p2s4.wav",
+   "audioStart": 888.9,
+   "audioEnd": 892.9,
+   "text": "If you forget that comparison, your interpretation is incomplete."
+  },
+  {
+   "id": "c06p3s1",
+   "chapter": 6,
+   "paragraph": 3,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p3s1.wav",
+   "audioStart": 893.53,
+   "audioEnd": 900.43,
+   "text": "Your professor's lecture gives a college GPA equation using both high-school GPA and ACT score."
+  },
+  {
+   "id": "c06p3s2",
+   "chapter": 6,
+   "paragraph": 3,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p3s2.wav",
+   "audioStart": 900.67,
+   "audioEnd": 913.9,
+   "text": "The fitted equation is predicted college GPA equals 1.1128 plus 0.4155 times high-school GPA plus 0.0236 times ACT."
+  },
+  {
+   "id": "c06p3s3",
+   "chapter": 6,
+   "paragraph": 3,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p3s3.wav",
+   "audioStart": 914.13,
+   "audioEnd": 925.63,
+   "text": "Holding ACT fixed, a one-point increase in high-school GPA is associated with a 0.4155-point increase in predicted college GPA."
+  },
+  {
+   "id": "c06p3s4",
+   "chapter": 6,
+   "paragraph": 3,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p3s4.wav",
+   "audioStart": 925.87,
+   "audioEnd": 937.03,
+   "text": "Holding high-school GPA fixed, one additional ACT point is associated with a 0.0236-point increase in predicted college GPA."
+  },
+  {
+   "id": "c06p4s1",
+   "chapter": 6,
+   "paragraph": 4,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p4s1.wav",
+   "audioStart": 937.67,
+   "audioEnd": 940.07,
+   "text": "Let's predict a particular student's outcome."
+  },
+  {
+   "id": "c06p4s2",
+   "chapter": 6,
+   "paragraph": 4,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p4s2.wav",
+   "audioStart": 940.3,
+   "audioEnd": 954.97,
+   "text": "If the high-school GPA is four and ACT is 28, plug in both values: 1.1128 plus 0.4155 times four plus 0.0236 times 28."
+  },
+  {
+   "id": "c06p4s3",
+   "chapter": 6,
+   "paragraph": 4,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p4s3.wav",
+   "audioStart": 955.2,
+   "audioEnd": 957.7,
+   "text": "The result is 3.4356."
+  },
+  {
+   "id": "c06p4s4",
+   "chapter": 6,
+   "paragraph": 4,
+   "scene": "c06-gpa",
+   "speechFile": "public/audio/sentences/c06p4s4.wav",
+   "audioStart": 959.13,
+   "audioEnd": 965.53,
+   "text": "Both predictors are accounted for in the prediction, so the question is no longer about a simple one-to-one slope."
+  },
+  {
+   "id": "c06p5s1",
+   "chapter": 6,
+   "paragraph": 5,
+   "scene": "c06-ftest",
+   "speechFile": "public/audio/sentences/c06p5s1.wav",
+   "audioStart": 966.17,
+   "audioEnd": 978.13,
+   "text": "A fitted model may have a very small overall F-test p-value, meaning the model as a whole carries useful information, while a particular predictor has a larger individual p-value."
+  },
+  {
+   "id": "c06p5s2",
+   "chapter": 6,
+   "paragraph": 5,
+   "scene": "c06-ftest",
+   "speechFile": "public/audio/sentences/c06p5s2.wav",
+   "audioStart": 978.37,
+   "audioEnd": 985.23,
+   "text": "The individual predictor test asks whether that variable adds information on top of the others already in the model."
+  },
+  {
+   "id": "c06p5s3",
+   "chapter": 6,
+   "paragraph": 5,
+   "scene": "c06-ftest",
+   "speechFile": "public/audio/sentences/c06p5s3.wav",
+   "audioStart": 985.47,
+   "audioEnd": 993.9,
+   "text": "Because predictor variables can overlap or be correlated, the significance of a coefficient depends on which other variables are present."
+  },
+  {
+   "id": "c06p6s1",
+   "chapter": 6,
+   "paragraph": 6,
+   "scene": "c06-adjr2",
+   "speechFile": "public/audio/sentences/c06p6s1.wav",
+   "audioStart": 994.53,
+   "audioEnd": 1006.2,
+   "text": "R-squared will never drop simply because you add another predictor to ordinary least-squares regression with the same observations, even if the predictor adds almost nothing useful."
+  },
+  {
+   "id": "c06p6s2",
+   "chapter": 6,
+   "paragraph": 6,
+   "scene": "c06-adjr2",
+   "speechFile": "public/audio/sentences/c06p6s2.wav",
+   "audioStart": 1006.43,
+   "audioEnd": 1009.43,
+   "text": "Adjusted R-squared penalizes extra predictors."
+  },
+  {
+   "id": "c06p6s3",
+   "chapter": 6,
+   "paragraph": 6,
+   "scene": "c06-adjr2",
+   "speechFile": "public/audio/sentences/c06p6s3.wav",
+   "audioStart": 1009.7,
+   "audioEnd": 1018.93,
+   "text": "The lecture has an example with model R-squared around 24.38 percent but adjusted R-squared around 21.67 percent."
+  },
+  {
+   "id": "c06p6s4",
+   "chapter": 6,
+   "paragraph": 6,
+   "scene": "c06-adjr2",
+   "speechFile": "public/audio/sentences/c06p6s4.wav",
+   "audioStart": 1019.17,
+   "audioEnd": 1025.23,
+   "text": "So when comparing models of different complexity, don't cheer every tiny increase in raw R-squared."
+  },
+  {
+   "id": "c06p6s5",
+   "chapter": 6,
+   "paragraph": 6,
+   "scene": "c06-adjr2",
+   "speechFile": "public/audio/sentences/c06p6s5.wav",
+   "audioStart": 1025.47,
+   "audioEnd": 1031.2,
+   "text": "Also check adjusted R-squared, clarity, assumptions, and the question you are trying to answer."
+  },
+  {
+   "id": "c07p1s1",
+   "chapter": 7,
+   "paragraph": 1,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p1s1.wav",
+   "audioStart": 1033.43,
+   "audioEnd": 1035.87,
+   "text": "Now imagine one predictor isn't a number."
+  },
+  {
+   "id": "c07p1s2",
+   "chapter": 7,
+   "paragraph": 1,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p1s2.wav",
+   "audioStart": 1036.1,
+   "audioEnd": 1039.77,
+   "text": "Maybe a player trains on artificial turf or natural grass."
+  },
+  {
+   "id": "c07p1s3",
+   "chapter": 7,
+   "paragraph": 1,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p1s3.wav",
+   "audioStart": 1040,
+   "audioEnd": 1049.2,
+   "text": "A formula cannot multiply the word “grass” by a number, so regression turns categories into indicator variables, also called dummy variables."
+  },
+  {
+   "id": "c07p1s4",
+   "chapter": 7,
+   "paragraph": 1,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p1s4.wav",
+   "audioStart": 1049.43,
+   "audioEnd": 1056.23,
+   "text": "An indicator is zero or one: zero for the reference category and one for the category being compared."
+  },
+  {
+   "id": "c07p2s1",
+   "chapter": 7,
+   "paragraph": 2,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p2s1.wav",
+   "audioStart": 1056.87,
+   "audioEnd": 1063.13,
+   "text": "For a categorical predictor with k distinct levels, R generally uses k minus one indicators."
+  },
+  {
+   "id": "c07p2s2",
+   "chapter": 7,
+   "paragraph": 2,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p2s2.wav",
+   "audioStart": 1063.37,
+   "audioEnd": 1065.87,
+   "text": "The missing level is the reference category."
+  },
+  {
+   "id": "c07p2s3",
+   "chapter": 7,
+   "paragraph": 2,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p2s3.wav",
+   "audioStart": 1066.1,
+   "audioEnd": 1074.8,
+   "text": "By default with standard factor treatment coding, it's usually the alphabetically first level, unless the factor levels were explicitly changed."
+  },
+  {
+   "id": "c07p2s4",
+   "chapter": 7,
+   "paragraph": 2,
+   "scene": "c07-dummy",
+   "speechFile": "public/audio/sentences/c07p2s4.wav",
+   "audioStart": 1075.03,
+   "audioEnd": 1079.83,
+   "text": "When all indicator values are zero, you are describing that reference category."
+  },
+  {
+   "id": "c07p3s1",
+   "chapter": 7,
+   "paragraph": 3,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p3s1.wav",
+   "audioStart": 1080.47,
+   "audioEnd": 1085.43,
+   "text": "Let's use an important numerical example from the supplied Final Review R file."
+  },
+  {
+   "id": "c07p3s2",
+   "chapter": 7,
+   "paragraph": 3,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p3s2.wav",
+   "audioStart": 1085.67,
+   "audioEnd": 1091.9,
+   "text": "It gives a fitted Airbnb price equation with an intercept of 139.63."
+  },
+  {
+   "id": "c07p3s3",
+   "chapter": 7,
+   "paragraph": 3,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p3s3.wav",
+   "audioStart": 1092.13,
+   "audioEnd": 1107.67,
+   "text": "Compared with the Bronx reference neighborhood, a Brooklyn listing receives an added 32.84 in predicted price, Manhattan adds 87.45, Queens adds 13.23, and Staten Island adds 7.88."
+  },
+  {
+   "id": "c07p3s4",
+   "chapter": 7,
+   "paragraph": 3,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p3s4.wav",
+   "audioStart": 1107.9,
+   "audioEnd": 1118.6,
+   "text": "Compared with the reference room type, an entire home, a private room subtracts 110.80, and a shared room subtracts 143.89."
+  },
+  {
+   "id": "c07p3s5",
+   "chapter": 7,
+   "paragraph": 3,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p3s5.wav",
+   "audioStart": 1118.83,
+   "audioEnd": 1129.5,
+   "text": "Each extra review subtracts 0.3057 and each extra availability unit adds 0.18, holding the other predictors constant."
+  },
+  {
+   "id": "c07p4s1",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s1.wav",
+   "audioStart": 1130.13,
+   "audioEnd": 1133.63,
+   "text": "How do we predict the price of an entire-home listing in the Bronx?"
+  },
+  {
+   "id": "c07p4s2",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s2.wav",
+   "audioStart": 1133.87,
+   "audioEnd": 1139.3,
+   "text": "Set every neighborhood indicator to zero and every alternative room-type indicator to zero."
+  },
+  {
+   "id": "c07p4s3",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s3.wav",
+   "audioStart": 1139.53,
+   "audioEnd": 1150.87,
+   "text": "The equation becomes 139.63 minus 0.3057 times the number of reviews plus 0.18 times availability."
+  },
+  {
+   "id": "c07p4s4",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s4.wav",
+   "audioStart": 1151.1,
+   "audioEnd": 1154.87,
+   "text": "How about an otherwise identical Manhattan entire-home listing?"
+  },
+  {
+   "id": "c07p4s5",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s5.wav",
+   "audioStart": 1155.1,
+   "audioEnd": 1157.07,
+   "text": "Turn the Manhattan indicator to one."
+  },
+  {
+   "id": "c07p4s6",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s6.wav",
+   "audioStart": 1157.3,
+   "audioEnd": 1159,
+   "text": "Add 87.45."
+  },
+  {
+   "id": "c07p4s7",
+   "chapter": 7,
+   "paragraph": 4,
+   "scene": "c07-airbnb",
+   "speechFile": "public/audio/sentences/c07p4s7.wav",
+   "audioStart": 1160.43,
+   "audioEnd": 1165.47,
+   "text": "That is what your professor means by going from R output to an actual equation."
+  },
+  {
+   "id": "c07p5s1",
+   "chapter": 7,
+   "paragraph": 5,
+   "scene": "c07-routine",
+   "speechFile": "public/audio/sentences/c07p5s1.wav",
+   "audioStart": 1166.1,
+   "audioEnd": 1171.43,
+   "text": "For a new soccer analogy, suppose a model predicts shot speed with one indicator for turf."
+  },
+  {
+   "id": "c07p5s2",
+   "chapter": 7,
+   "paragraph": 5,
+   "scene": "c07-routine",
+   "speechFile": "public/audio/sentences/c07p5s2.wav",
+   "audioStart": 1171.67,
+   "audioEnd": 1182.4,
+   "text": "If turf equals one for natural grass, its coefficient is the predicted difference between natural grass and the artificial-turf reference, holding all other predictors fixed."
+  },
+  {
+   "id": "c07p5s3",
+   "chapter": 7,
+   "paragraph": 5,
+   "scene": "c07-routine",
+   "speechFile": "public/audio/sentences/c07p5s3.wav",
+   "audioStart": 1182.63,
+   "audioEnd": 1189.8,
+   "text": "It is not “the average shot speed on grass” unless the model has no other terms and you correctly include the intercept."
+  },
+  {
+   "id": "c07p6s1",
+   "chapter": 7,
+   "paragraph": 6,
+   "scene": "c07-routine",
+   "speechFile": "public/audio/sentences/c07p6s1.wav",
+   "audioStart": 1190.43,
+   "audioEnd": 1204.67,
+   "text": "Exam routine: read the reference level; write the equation with all coefficients; replace each category by the right zero-or-one values; multiply; add; and finally interpret the prediction in the units of y."
+  },
+  {
+   "id": "c07p6s2",
+   "chapter": 7,
+   "paragraph": 6,
+   "scene": "c07-routine",
+   "speechFile": "public/audio/sentences/c07p6s2.wav",
+   "audioStart": 1204.9,
+   "audioEnd": 1210.57,
+   "text": "Do not add two mutually exclusive category indicators for the same single observation."
+  },
+  {
+   "id": "c08p1s1",
+   "chapter": 8,
+   "paragraph": 1,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p1s1.wav",
+   "audioStart": 1212.8,
+   "audioEnd": 1218.33,
+   "text": "An interaction means the effect of one predictor changes depending on another predictor."
+  },
+  {
+   "id": "c08p1s2",
+   "chapter": 8,
+   "paragraph": 1,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p1s2.wav",
+   "audioStart": 1218.57,
+   "audioEnd": 1220.37,
+   "text": "Imagine reaction-time training."
+  },
+  {
+   "id": "c08p1s3",
+   "chapter": 8,
+   "paragraph": 1,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p1s3.wav",
+   "audioStart": 1220.6,
+   "audioEnd": 1228.1,
+   "text": "Perhaps every additional drill improves performance a lot for beginners but only slightly for experienced goalkeepers."
+  },
+  {
+   "id": "c08p1s4",
+   "chapter": 8,
+   "paragraph": 1,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p1s4.wav",
+   "audioStart": 1228.33,
+   "audioEnd": 1231.87,
+   "text": "In that situation, one universal slope is misleading."
+  },
+  {
+   "id": "c08p1s5",
+   "chapter": 8,
+   "paragraph": 1,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p1s5.wav",
+   "audioStart": 1232.1,
+   "audioEnd": 1235.07,
+   "text": "We want separate slopes depending on experience level."
+  },
+  {
+   "id": "c08p2s1",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s1.wav",
+   "audioStart": 1235.7,
+   "audioEnd": 1239.63,
+   "text": "In R formulas, x + group includes additive main effects."
+  },
+  {
+   "id": "c08p2s2",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s2.wav",
+   "audioStart": 1239.87,
+   "audioEnd": 1243.83,
+   "text": "Writing x * group includes the main effects and their interaction."
+  },
+  {
+   "id": "c08p2s3",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s3.wav",
+   "audioStart": 1244.07,
+   "audioEnd": 1248.3,
+   "text": "Suppose group is one for experienced players and zero for beginners."
+  },
+  {
+   "id": "c08p2s4",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s4.wav",
+   "audioStart": 1248.53,
+   "audioEnd": 1258.33,
+   "text": "The model is an intercept, plus the drill slope times training hours, plus a group adjustment, plus the interaction coefficient times training hours times group."
+  },
+  {
+   "id": "c08p2s5",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s5.wav",
+   "audioStart": 1258.57,
+   "audioEnd": 1262.33,
+   "text": "For beginners, group equals zero: both group terms disappear."
+  },
+  {
+   "id": "c08p2s6",
+   "chapter": 8,
+   "paragraph": 2,
+   "scene": "c08-concept",
+   "speechFile": "public/audio/sentences/c08p2s6.wav",
+   "audioStart": 1262.57,
+   "audioEnd": 1271.83,
+   "text": "For experienced players, group equals one: the intercept shifts by the group coefficient and the training slope changes by the interaction coefficient."
+  },
+  {
+   "id": "c08p3s1",
+   "chapter": 8,
+   "paragraph": 3,
+   "scene": "c08-soccer",
+   "speechFile": "public/audio/sentences/c08p3s1.wav",
+   "audioStart": 1272.47,
+   "audioEnd": 1290.8,
+   "text": "Here's a made-up soccer model: predicted reaction time equals 0.50 minus 0.02 times training hours, plus 0.04 times the experienced-player indicator, plus 0.015 times training hours times that indicator."
+  },
+  {
+   "id": "c08p3s2",
+   "chapter": 8,
+   "paragraph": 3,
+   "scene": "c08-soccer",
+   "speechFile": "public/audio/sentences/c08p3s2.wav",
+   "audioStart": 1291.03,
+   "audioEnd": 1295.63,
+   "text": "For beginners, the slope is negative 0.02 seconds per hour."
+  },
+  {
+   "id": "c08p3s3",
+   "chapter": 8,
+   "paragraph": 3,
+   "scene": "c08-soccer",
+   "speechFile": "public/audio/sentences/c08p3s3.wav",
+   "audioStart": 1295.87,
+   "audioEnd": 1309.97,
+   "text": "For experienced players, the slope is negative 0.005 seconds per hour, because negative 0.02 plus 0.015 equals negative 0.005."
+  },
+  {
+   "id": "c08p3s4",
+   "chapter": 8,
+   "paragraph": 3,
+   "scene": "c08-soccer",
+   "speechFile": "public/audio/sentences/c08p3s4.wav",
+   "audioStart": 1310.2,
+   "audioEnd": 1312.93,
+   "text": "Both improve with training, but at different rates."
+  },
+  {
+   "id": "c08p4s1",
+   "chapter": 8,
+   "paragraph": 4,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p4s1.wav",
+   "audioStart": 1313.57,
+   "audioEnd": 1335.77,
+   "text": "Your supplied Final Review R file gives a real course-file salary equation: predicted salary equals 2841.525, plus 149.52 times education, plus 38.234 times experience, minus 6.175 times education times experience."
+  },
+  {
+   "id": "c08p4s2",
+   "chapter": 8,
+   "paragraph": 4,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p4s2.wav",
+   "audioStart": 1336,
+   "audioEnd": 1343.87,
+   "text": "For four units of education and two units of experience, it predicts 3466.673."
+  },
+  {
+   "id": "c08p4s3",
+   "chapter": 8,
+   "paragraph": 4,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p4s3.wav",
+   "audioStart": 1345.3,
+   "audioEnd": 1355.73,
+   "text": "If the actual salary is 3500, the residual is 33.327, positive because the observed salary exceeds the fitted value."
+  },
+  {
+   "id": "c08p5s1",
+   "chapter": 8,
+   "paragraph": 5,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p5s1.wav",
+   "audioStart": 1357.57,
+   "audioEnd": 1367.2,
+   "text": "In an interaction model, you cannot say the education coefficient 149.52 is the same effect at every experience level."
+  },
+  {
+   "id": "c08p5s2",
+   "chapter": 8,
+   "paragraph": 5,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p5s2.wav",
+   "audioStart": 1367.43,
+   "audioEnd": 1374.7,
+   "text": "Its marginal slope is 149.52 minus 6.175 times experience."
+  },
+  {
+   "id": "c08p5s3",
+   "chapter": 8,
+   "paragraph": 5,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p5s3.wav",
+   "audioStart": 1374.93,
+   "audioEnd": 1379.63,
+   "text": "That is the core interpretation: one predictor's effect depends on the other."
+  },
+  {
+   "id": "c08p5s4",
+   "chapter": 8,
+   "paragraph": 5,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p5s4.wav",
+   "audioStart": 1379.87,
+   "audioEnd": 1388.9,
+   "text": "In an interaction plot, parallel lines suggest little or no interaction; lines that separate, converge, or cross show how slopes can differ."
+  },
+  {
+   "id": "c08p5s5",
+   "chapter": 8,
+   "paragraph": 5,
+   "scene": "c08-salary",
+   "speechFile": "public/audio/sentences/c08p5s5.wav",
+   "audioStart": 1389.13,
+   "audioEnd": 1395.6,
+   "text": "Look for the interaction term's p-value to judge whether evidence supports a population-level interaction."
+  },
+  {
+   "id": "c09p1s1",
+   "chapter": 9,
+   "paragraph": 1,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p1s1.wav",
+   "audioStart": 1397.83,
+   "audioEnd": 1403.37,
+   "text": "Linear regression predicts numerical values like time, age, price, and GPA."
+  },
+  {
+   "id": "c09p1s2",
+   "chapter": 9,
+   "paragraph": 1,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p1s2.wav",
+   "audioStart": 1403.6,
+   "audioEnd": 1407.5,
+   "text": "But imagine you want to predict whether a goalkeeper saves a penalty."
+  },
+  {
+   "id": "c09p1s3",
+   "chapter": 9,
+   "paragraph": 1,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p1s3.wav",
+   "audioStart": 1407.73,
+   "audioEnd": 1409.67,
+   "text": "“Save” and “no save” are categories."
+  },
+  {
+   "id": "c09p1s4",
+   "chapter": 9,
+   "paragraph": 1,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p1s4.wav",
+   "audioStart": 1409.9,
+   "audioEnd": 1417.67,
+   "text": "A regular straight line could predict negative 20 percent or 130 percent, which makes no sense for a probability."
+  },
+  {
+   "id": "c09p1s5",
+   "chapter": 9,
+   "paragraph": 1,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p1s5.wav",
+   "audioStart": 1417.9,
+   "audioEnd": 1420.53,
+   "text": "Logistic regression solves that problem."
+  },
+  {
+   "id": "c09p2s1",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s1.wav",
+   "audioStart": 1421.17,
+   "audioEnd": 1428.77,
+   "text": "Logistic regression begins with a linear expression called eta: an intercept plus coefficients times predictors."
+  },
+  {
+   "id": "c09p2s2",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s2.wav",
+   "audioStart": 1429,
+   "audioEnd": 1431.6,
+   "text": "But that expression is not yet a probability."
+  },
+  {
+   "id": "c09p2s3",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s3.wav",
+   "audioStart": 1431.83,
+   "audioEnd": 1433.43,
+   "text": "Eta describes log odds."
+  },
+  {
+   "id": "c09p2s4",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s4.wav",
+   "audioStart": 1433.67,
+   "audioEnd": 1442.33,
+   "text": "To get a probability between zero and one, apply the logistic transformation: e to the eta, divided by one plus e to the eta."
+  },
+  {
+   "id": "c09p2s5",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s5.wav",
+   "audioStart": 1442.57,
+   "audioEnd": 1444.63,
+   "text": "This makes the familiar S-shaped curve."
+  },
+  {
+   "id": "c09p2s6",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s6.wav",
+   "audioStart": 1444.87,
+   "audioEnd": 1455.83,
+   "text": "For a single predictor, a positive coefficient means the predicted probability of the modeled category rises as x rises; a negative coefficient means it falls."
+  },
+  {
+   "id": "c09p2s7",
+   "chapter": 9,
+   "paragraph": 2,
+   "scene": "c09-why",
+   "speechFile": "public/audio/sentences/c09p2s7.wav",
+   "audioStart": 1456.07,
+   "audioEnd": 1461.07,
+   "text": "In multiple logistic regression, that statement holds with the other predictors fixed."
+  },
+  {
+   "id": "c09p3s1",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s1.wav",
+   "audioStart": 1461.7,
+   "audioEnd": 1470.67,
+   "text": "For an invented, easy soccer example, suppose eta equals negative two plus 0.5 times the number of additional training sessions."
+  },
+  {
+   "id": "c09p3s2",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s2.wav",
+   "audioStart": 1470.9,
+   "audioEnd": 1473.17,
+   "text": "With four sessions, eta equals zero."
+  },
+  {
+   "id": "c09p3s3",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s3.wav",
+   "audioStart": 1473.4,
+   "audioEnd": 1478.93,
+   "text": "E to the zero equals one, and one divided by one plus one equals 0.5."
+  },
+  {
+   "id": "c09p3s4",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s4.wav",
+   "audioStart": 1479.17,
+   "audioEnd": 1484.17,
+   "text": "Therefore, four sessions corresponds to a modeled 50 percent save probability."
+  },
+  {
+   "id": "c09p3s5",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s5.wav",
+   "audioStart": 1485.6,
+   "audioEnd": 1493.17,
+   "text": "At six sessions, eta equals one, giving approximately 0.731, or 73.1 percent."
+  },
+  {
+   "id": "c09p3s6",
+   "chapter": 9,
+   "paragraph": 3,
+   "scene": "c09-soccer",
+   "speechFile": "public/audio/sentences/c09p3s6.wav",
+   "audioStart": 1494.6,
+   "audioEnd": 1498.7,
+   "text": "This is purely an illustration, not a claim about real goalkeepers."
+  },
+  {
+   "id": "c09p4s1",
+   "chapter": 9,
+   "paragraph": 4,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p4s1.wav",
+   "audioStart": 1499.33,
+   "audioEnd": 1504.7,
+   "text": "The R code for this kind of model uses glm with family = binomial."
+  },
+  {
+   "id": "c09p4s2",
+   "chapter": 9,
+   "paragraph": 4,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p4s2.wav",
+   "audioStart": 1504.93,
+   "audioEnd": 1510.87,
+   "text": "If the outcome has two factor levels, R typically models the probability of the last factor level."
+  },
+  {
+   "id": "c09p4s3",
+   "chapter": 9,
+   "paragraph": 4,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p4s3.wav",
+   "audioStart": 1511.1,
+   "audioEnd": 1519.4,
+   "text": "For the default alphabetical ordering that often means the alphabetically last category, but factor levels can be explicitly reordered."
+  },
+  {
+   "id": "c09p4s4",
+   "chapter": 9,
+   "paragraph": 4,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p4s4.wav",
+   "audioStart": 1519.63,
+   "audioEnd": 1522.53,
+   "text": "Always check which outcome the model calls a success."
+  },
+  {
+   "id": "c09p4s5",
+   "chapter": 9,
+   "paragraph": 4,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p4s5.wav",
+   "audioStart": 1522.8,
+   "audioEnd": 1533.7,
+   "text": "If the model gives the probability of a save as 0.73, the probability of no save is simply one minus 0.73, or 0.27."
+  },
+  {
+   "id": "c09p5s1",
+   "chapter": 9,
+   "paragraph": 5,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p5s1.wav",
+   "audioStart": 1534.33,
+   "audioEnd": 1537.53,
+   "text": "The coefficients are in log-odds, not percentage points."
+  },
+  {
+   "id": "c09p5s2",
+   "chapter": 9,
+   "paragraph": 5,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p5s2.wav",
+   "audioStart": 1537.8,
+   "audioEnd": 1545.1,
+   "text": "If a coefficient is plus 0.5, do NOT say the probability increases by 50 percentage points per session."
+  },
+  {
+   "id": "c09p5s3",
+   "chapter": 9,
+   "paragraph": 5,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p5s3.wav",
+   "audioStart": 1545.33,
+   "audioEnd": 1552.3,
+   "text": "What you can say without further calculation is that the modeled probability moves upward as that predictor rises."
+  },
+  {
+   "id": "c09p5s4",
+   "chapter": 9,
+   "paragraph": 5,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p5s4.wav",
+   "audioStart": 1552.53,
+   "audioEnd": 1557.23,
+   "text": "If you need exact probability change, plug each case into the logistic function."
+  },
+  {
+   "id": "c09p5s5",
+   "chapter": 9,
+   "paragraph": 5,
+   "scene": "c09-glm",
+   "speechFile": "public/audio/sentences/c09p5s5.wav",
+   "audioStart": 1557.47,
+   "audioEnd": 1568.77,
+   "text": "You can also exponentiate a coefficient to obtain its odds multiplier for a one-unit predictor increase; that is a ratio of odds, not a simple difference in probabilities."
+  },
+  {
+   "id": "c09p6s1",
+   "chapter": 9,
+   "paragraph": 6,
+   "scene": "c09-history",
+   "speechFile": "public/audio/sentences/c09p6s1.wav",
+   "audioStart": 1569.4,
+   "audioEnd": 1578.77,
+   "text": "In the professor's salary-and-gender lectures, the class applies logistic regression to infer gender categories from employee characteristics."
+  },
+  {
+   "id": "c09p6s2",
+   "chapter": 9,
+   "paragraph": 6,
+   "scene": "c09-history",
+   "speechFile": "public/audio/sentences/c09p6s2.wav",
+   "audioStart": 1579,
+   "audioEnd": 1583.67,
+   "text": "That is a historical dataset example, not proof of causal gender effects."
+  },
+  {
+   "id": "c09p6s3",
+   "chapter": 9,
+   "paragraph": 6,
+   "scene": "c09-history",
+   "speechFile": "public/audio/sentences/c09p6s3.wav",
+   "audioStart": 1583.9,
+   "audioEnd": 1590.93,
+   "text": "We care about how to read the coefficients, identify the target factor level, and calculate a modeled probability."
+  },
+  {
+   "id": "c09p6s4",
+   "chapter": 9,
+   "paragraph": 6,
+   "scene": "c09-history",
+   "speechFile": "public/audio/sentences/c09p6s4.wav",
+   "audioStart": 1591.17,
+   "audioEnd": 1595.33,
+   "text": "This same idea also appears in the supplied Final Review R code."
+  },
+  {
+   "id": "c10p1s1",
+   "chapter": 10,
+   "paragraph": 1,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p1s1.wav",
+   "audioStart": 1597.57,
+   "audioEnd": 1602.37,
+   "text": "Once we have a predicted probability, how do we turn it into a predicted category?"
+  },
+  {
+   "id": "c10p1s2",
+   "chapter": 10,
+   "paragraph": 1,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p1s2.wav",
+   "audioStart": 1602.6,
+   "audioEnd": 1612.33,
+   "text": "A common rule is: if the predicted probability of the target level is at least 0.5, predict that target; otherwise predict the other category."
+  },
+  {
+   "id": "c10p1s3",
+   "chapter": 10,
+   "paragraph": 1,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p1s3.wav",
+   "audioStart": 1612.57,
+   "audioEnd": 1617.7,
+   "text": "Other cutoffs exist, but 0.5 is the one used in the class examples."
+  },
+  {
+   "id": "c10p2s1",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s1.wav",
+   "audioStart": 1618.33,
+   "audioEnd": 1623.13,
+   "text": "A confusion matrix compares the actual category with the predicted category."
+  },
+  {
+   "id": "c10p2s2",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s2.wav",
+   "audioStart": 1623.37,
+   "audioEnd": 1629.57,
+   "text": "Imagine a grid: actual save or miss along the rows, predicted save or miss along the columns."
+  },
+  {
+   "id": "c10p2s3",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s3.wav",
+   "audioStart": 1629.8,
+   "audioEnd": 1634.7,
+   "text": "The diagonal cells count correct predictions, because predicted and actual match."
+  },
+  {
+   "id": "c10p2s4",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s4.wav",
+   "audioStart": 1634.93,
+   "audioEnd": 1637.1,
+   "text": "The off-diagonal cells count mistakes."
+  },
+  {
+   "id": "c10p2s5",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s5.wav",
+   "audioStart": 1637.33,
+   "audioEnd": 1642.13,
+   "text": "Add the correct diagonal counts and divide by the total number of observations."
+  },
+  {
+   "id": "c10p2s6",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s6.wav",
+   "audioStart": 1642.37,
+   "audioEnd": 1643.63,
+   "text": "That gives accuracy."
+  },
+  {
+   "id": "c10p2s7",
+   "chapter": 10,
+   "paragraph": 2,
+   "scene": "c10-matrix",
+   "speechFile": "public/audio/sentences/c10p2s7.wav",
+   "audioStart": 1643.87,
+   "audioEnd": 1650.8,
+   "text": "The misclassification rate is one minus accuracy, because every prediction is either correct or incorrect."
+  },
+  {
+   "id": "c10p3s1",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s1.wav",
+   "audioStart": 1651.43,
+   "audioEnd": 1655.23,
+   "text": "Let's use actual counts from the supplied Final Review R file."
+  },
+  {
+   "id": "c10p3s2",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s2.wav",
+   "audioStart": 1655.47,
+   "audioEnd": 1665,
+   "text": "In its salary-and-gender logistic example, the model gets 51 plus 15, or 66, out of 93 classifications correct."
+  },
+  {
+   "id": "c10p3s3",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s3.wav",
+   "audioStart": 1665.23,
+   "audioEnd": 1671.27,
+   "text": "Accuracy is 66 divided by 93, approximately 70.97 percent."
+  },
+  {
+   "id": "c10p3s4",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s4.wav",
+   "audioStart": 1672.7,
+   "audioEnd": 1679.63,
+   "text": "Misclassification is 27 divided by 93, approximately 29.03 percent."
+  },
+  {
+   "id": "c10p3s5",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s5.wav",
+   "audioStart": 1679.87,
+   "audioEnd": 1689.53,
+   "text": "The naïve classifier, which always guesses the most frequent category, gets 61 out of 93 right, or about 65.59 percent."
+  },
+  {
+   "id": "c10p3s6",
+   "chapter": 10,
+   "paragraph": 3,
+   "scene": "c10-course",
+   "speechFile": "public/audio/sentences/c10p3s6.wav",
+   "audioStart": 1689.77,
+   "audioEnd": 1695.87,
+   "text": "So the fitted logistic model improves on the majority-class guess in that particular dataset."
+  },
+  {
+   "id": "c10p4s1",
+   "chapter": 10,
+   "paragraph": 4,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p4s1.wav",
+   "audioStart": 1696.5,
+   "audioEnd": 1698.17,
+   "text": "Do not mix this with R-squared."
+  },
+  {
+   "id": "c10p4s2",
+   "chapter": 10,
+   "paragraph": 4,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p4s2.wav",
+   "audioStart": 1698.4,
+   "audioEnd": 1705.7,
+   "text": "In a binary logistic classification exercise, accuracy asks “how often was the predicted category correct?”"
+  },
+  {
+   "id": "c10p4s3",
+   "chapter": 10,
+   "paragraph": 4,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p4s3.wav",
+   "audioStart": 1705.93,
+   "audioEnd": 1713.83,
+   "text": "R-squared in ordinary linear regression asks “how much observed numerical variation does the fitted model account for?”"
+  },
+  {
+   "id": "c10p4s4",
+   "chapter": 10,
+   "paragraph": 4,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p4s4.wav",
+   "audioStart": 1714.07,
+   "audioEnd": 1716.13,
+   "text": "Different questions, different measurements."
+  },
+  {
+   "id": "c10p5s1",
+   "chapter": 10,
+   "paragraph": 5,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p5s1.wav",
+   "audioStart": 1716.77,
+   "audioEnd": 1719.83,
+   "text": "Accuracy can be misleading when one class is rare."
+  },
+  {
+   "id": "c10p5s2",
+   "chapter": 10,
+   "paragraph": 5,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p5s2.wav",
+   "audioStart": 1720.07,
+   "audioEnd": 1730.2,
+   "text": "If 95 out of 100 penalties are misses and you always predict a miss, you get 95 percent accuracy while detecting zero actual saves."
+  },
+  {
+   "id": "c10p5s3",
+   "chapter": 10,
+   "paragraph": 5,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p5s3.wav",
+   "audioStart": 1730.43,
+   "audioEnd": 1734.43,
+   "text": "So look at the confusion matrix itself and which group is being missed."
+  },
+  {
+   "id": "c10p5s4",
+   "chapter": 10,
+   "paragraph": 5,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p5s4.wav",
+   "audioStart": 1734.67,
+   "audioEnd": 1743.27,
+   "text": "Your professor's study guide asks you to know accuracy and misclassification rate, plus how to identify the other category's probability."
+  },
+  {
+   "id": "c10p5s5",
+   "chapter": 10,
+   "paragraph": 5,
+   "scene": "c10-traps",
+   "speechFile": "public/audio/sentences/c10p5s5.wav",
+   "audioStart": 1743.5,
+   "audioEnd": 1745.7,
+   "text": "Make those two calculations automatic."
+  },
+  {
+   "id": "c11p1s1",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s1.wav",
+   "audioStart": 1747.93,
+   "audioEnd": 1755.37,
+   "text": "Now we leave prediction for a moment and ask whether different experimental treatments produce different numerical outcomes."
+  },
+  {
+   "id": "c11p1s2",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s2.wav",
+   "audioStart": 1755.6,
+   "audioEnd": 1764.97,
+   "text": "Suppose a soccer coach randomly assigns goalkeepers to three training approaches: rebound board, close-range shots, and light-reactivity drills."
+  },
+  {
+   "id": "c11p1s3",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s3.wav",
+   "audioStart": 1765.2,
+   "audioEnd": 1769.57,
+   "text": "After the program, each goalkeeper has a numerical score for reaction time."
+  },
+  {
+   "id": "c11p1s4",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s4.wav",
+   "audioStart": 1769.8,
+   "audioEnd": 1771.33,
+   "text": "The factor is training method."
+  },
+  {
+   "id": "c11p1s5",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s5.wav",
+   "audioStart": 1771.57,
+   "audioEnd": 1773.5,
+   "text": "Its levels are the three methods."
+  },
+  {
+   "id": "c11p1s6",
+   "chapter": 11,
+   "paragraph": 1,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p1s6.wav",
+   "audioStart": 1773.73,
+   "audioEnd": 1775.43,
+   "text": "The response is reaction time."
+  },
+  {
+   "id": "c11p2s1",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s1.wav",
+   "audioStart": 1776.07,
+   "audioEnd": 1780.27,
+   "text": "If there were only two independent groups, a two-mean test might be an option."
+  },
+  {
+   "id": "c11p2s2",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s2.wav",
+   "audioStart": 1780.53,
+   "audioEnd": 1785.37,
+   "text": "But with three or more factor levels, performing lots of separate tests becomes messy."
+  },
+  {
+   "id": "c11p2s3",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s3.wav",
+   "audioStart": 1785.6,
+   "audioEnd": 1793.03,
+   "text": "One-way ANOVA, or analysis of variance, asks whether all the population means can reasonably be treated as equal."
+  },
+  {
+   "id": "c11p2s4",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s4.wav",
+   "audioStart": 1793.27,
+   "audioEnd": 1795.4,
+   "text": "H-zero says all group means are equal."
+  },
+  {
+   "id": "c11p2s5",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s5.wav",
+   "audioStart": 1795.63,
+   "audioEnd": 1797.43,
+   "text": "H-a says at least one differs."
+  },
+  {
+   "id": "c11p2s6",
+   "chapter": 11,
+   "paragraph": 2,
+   "scene": "c11-design",
+   "speechFile": "public/audio/sentences/c11p2s6.wav",
+   "audioStart": 1797.67,
+   "audioEnd": 1801.7,
+   "text": "Notice what it does not say: it does not claim that every pair differs."
+  },
+  {
+   "id": "c11p3s1",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s1.wav",
+   "audioStart": 1802.33,
+   "audioEnd": 1805.23,
+   "text": "The key idea is comparing two kinds of variation."
+  },
+  {
+   "id": "c11p3s2",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s2.wav",
+   "audioStart": 1805.47,
+   "audioEnd": 1807.57,
+   "text": "First, how far apart are the group means?"
+  },
+  {
+   "id": "c11p3s3",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s3.wav",
+   "audioStart": 1807.8,
+   "audioEnd": 1809.8,
+   "text": "Call that variation between groups."
+  },
+  {
+   "id": "c11p3s4",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s4.wav",
+   "audioStart": 1810.03,
+   "audioEnd": 1814.67,
+   "text": "Second, how much do individual observations vary within their own groups?"
+  },
+  {
+   "id": "c11p3s5",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s5.wav",
+   "audioStart": 1814.9,
+   "audioEnd": 1821.13,
+   "text": "If the group means are far apart while each group is tightly clustered, that is evidence that the factor matters."
+  },
+  {
+   "id": "c11p3s6",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s6.wav",
+   "audioStart": 1821.37,
+   "audioEnd": 1829.5,
+   "text": "The F-statistic compares a mean-square between-group quantity, or MSG, with a mean-square within-group quantity, or MSE."
+  },
+  {
+   "id": "c11p3s7",
+   "chapter": 11,
+   "paragraph": 3,
+   "scene": "c11-variation",
+   "speechFile": "public/audio/sentences/c11p3s7.wav",
+   "audioStart": 1829.73,
+   "audioEnd": 1835.33,
+   "text": "A big ratio F gives a small upper-tail p-value and evidence against equal means."
+  },
+  {
+   "id": "c11p4s1",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s1.wav",
+   "audioStart": 1835.97,
+   "audioEnd": 1844.63,
+   "text": "Let's work through the professor's own concrete-strength example, because it makes this intuitive even if your final does not require the calculations."
+  },
+  {
+   "id": "c11p4s2",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s2.wav",
+   "audioStart": 1844.87,
+   "audioEnd": 1847.17,
+   "text": "Three water-cement ratios are tested."
+  },
+  {
+   "id": "c11p4s3",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s3.wav",
+   "audioStart": 1847.4,
+   "audioEnd": 1852.77,
+   "text": "Ratio A has measured strengths 48, 50, and 49, with mean 49."
+  },
+  {
+   "id": "c11p4s4",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s4.wav",
+   "audioStart": 1853.03,
+   "audioEnd": 1857.03,
+   "text": "Ratio B has 41, 40, and 42, with mean 41."
+  },
+  {
+   "id": "c11p4s5",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s5.wav",
+   "audioStart": 1857.27,
+   "audioEnd": 1861.8,
+   "text": "Ratio C has 32, 34, and 33, with mean 33."
+  },
+  {
+   "id": "c11p4s6",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s6.wav",
+   "audioStart": 1862.03,
+   "audioEnd": 1870.43,
+   "text": "Each group changes by only about one unit around its mean, but the group means 49, 41, and 33 are far apart."
+  },
+  {
+   "id": "c11p4s7",
+   "chapter": 11,
+   "paragraph": 4,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p4s7.wav",
+   "audioStart": 1870.67,
+   "audioEnd": 1872.17,
+   "text": "The grand mean is 41."
+  },
+  {
+   "id": "c11p5s1",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s1.wav",
+   "audioStart": 1872.8,
+   "audioEnd": 1882.3,
+   "text": "The lecture computes between-group sum of squares, SSG, as 384, and mean square between groups, MSG, as 192."
+  },
+  {
+   "id": "c11p5s2",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s2.wav",
+   "audioStart": 1882.53,
+   "audioEnd": 1886.97,
+   "text": "Within groups, the squared deviations add to six, so MSE is one."
+  },
+  {
+   "id": "c11p5s3",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s3.wav",
+   "audioStart": 1887.2,
+   "audioEnd": 1892,
+   "text": "F equals 192 divided by one, or 192."
+  },
+  {
+   "id": "c11p5s4",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s4.wav",
+   "audioStart": 1893.43,
+   "audioEnd": 1896.53,
+   "text": "That is enormous, with degrees of freedom two and six."
+  },
+  {
+   "id": "c11p5s5",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s5.wav",
+   "audioStart": 1896.77,
+   "audioEnd": 1902.93,
+   "text": "The lecture's upper-tail p-value is about 0.00000364."
+  },
+  {
+   "id": "c11p5s6",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s6.wav",
+   "audioStart": 1903.17,
+   "audioEnd": 1907.23,
+   "text": "At the usual five-percent significance level, reject equal means."
+  },
+  {
+   "id": "c11p5s7",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s7.wav",
+   "audioStart": 1907.47,
+   "audioEnd": 1913.2,
+   "text": "There is overwhelming evidence that at least one water-cement ratio has a different mean strength."
+  },
+  {
+   "id": "c11p5s8",
+   "chapter": 11,
+   "paragraph": 5,
+   "scene": "c11-concrete",
+   "speechFile": "public/audio/sentences/c11p5s8.wav",
+   "audioStart": 1913.43,
+   "audioEnd": 1917.57,
+   "text": "The ANOVA result alone does not tell us exactly which pair differs."
+  },
+  {
+   "id": "c11p6s1",
+   "chapter": 11,
+   "paragraph": 6,
+   "scene": "c11-output",
+   "speechFile": "public/audio/sentences/c11p6s1.wav",
+   "audioStart": 1918.2,
+   "audioEnd": 1925.7,
+   "text": "For the final exam, the professor's guide says one-way ANOVA arithmetic is not required; you will receive R output."
+  },
+  {
+   "id": "c11p6s2",
+   "chapter": 11,
+   "paragraph": 6,
+   "scene": "c11-output",
+   "speechFile": "public/audio/sentences/c11p6s2.wav",
+   "audioStart": 1925.97,
+   "audioEnd": 1936.53,
+   "text": "You need to locate the factor row, F-statistic, and its Pr(>F) p-value, compare the p-value to alpha, and express the conclusion in context."
+  },
+  {
+   "id": "c11p6s3",
+   "chapter": 11,
+   "paragraph": 6,
+   "scene": "c11-output",
+   "speechFile": "public/audio/sentences/c11p6s3.wav",
+   "audioStart": 1936.77,
+   "audioEnd": 1940.27,
+   "text": "The numerical example is for understanding the test's logic."
+  },
+  {
+   "id": "c12p1s1",
+   "chapter": 12,
+   "paragraph": 1,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p1s1.wav",
+   "audioStart": 1942.5,
+   "audioEnd": 1947.4,
+   "text": "Suppose the one-way ANOVA p-value was small and we rejected equal means."
+  },
+  {
+   "id": "c12p1s2",
+   "chapter": 12,
+   "paragraph": 1,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p1s2.wav",
+   "audioStart": 1947.63,
+   "audioEnd": 1949.53,
+   "text": "Which specific training methods differ?"
+  },
+  {
+   "id": "c12p1s3",
+   "chapter": 12,
+   "paragraph": 1,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p1s3.wav",
+   "audioStart": 1949.77,
+   "audioEnd": 1951.67,
+   "text": "ANOVA by itself won't answer that."
+  },
+  {
+   "id": "c12p1s4",
+   "chapter": 12,
+   "paragraph": 1,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p1s4.wav",
+   "audioStart": 1951.9,
+   "audioEnd": 1961.7,
+   "text": "Tukey's Honest Significant Difference, often called Tukey HSD, compares pairs of groups while adjusting for the fact that many comparisons are being made."
+  },
+  {
+   "id": "c12p2s1",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s1.wav",
+   "audioStart": 1962.33,
+   "audioEnd": 1967.13,
+   "text": "In the Tukey output, look for diff, lwr, upr, and p adj."
+  },
+  {
+   "id": "c12p2s2",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s2.wav",
+   "audioStart": 1967.37,
+   "audioEnd": 1972.53,
+   "text": "Diff is the signed difference between two group means, in the order shown in the comparison."
+  },
+  {
+   "id": "c12p2s3",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s3.wav",
+   "audioStart": 1972.77,
+   "audioEnd": 1977.77,
+   "text": "Lower and upper values are the endpoints of a confidence interval for that difference."
+  },
+  {
+   "id": "c12p2s4",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s4.wav",
+   "audioStart": 1978,
+   "audioEnd": 1981.5,
+   "text": "P adjusted is the multiplicity-adjusted p-value."
+  },
+  {
+   "id": "c12p2s5",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s5.wav",
+   "audioStart": 1981.73,
+   "audioEnd": 1986.4,
+   "text": "If the adjusted p-value is below alpha, that pair is significantly different."
+  },
+  {
+   "id": "c12p2s6",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s6.wav",
+   "audioStart": 1986.63,
+   "audioEnd": 1995.17,
+   "text": "Equivalently for the usual corresponding interval, if the confidence interval does not include zero, that pair is statistically distinguishable."
+  },
+  {
+   "id": "c12p2s7",
+   "chapter": 12,
+   "paragraph": 2,
+   "scene": "c12-tukey",
+   "speechFile": "public/audio/sentences/c12p2s7.wav",
+   "audioStart": 1995.4,
+   "audioEnd": 2001.23,
+   "text": "The sign of the difference tells you which group has the higher mean, so pay attention to subtraction order."
+  },
+  {
+   "id": "c12p3s1",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s1.wav",
+   "audioStart": 2001.87,
+   "audioEnd": 2003.3,
+   "text": "Now add a second factor."
+  },
+  {
+   "id": "c12p3s2",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s2.wav",
+   "audioStart": 2003.53,
+   "audioEnd": 2009.27,
+   "text": "What if we examine goalkeeper training method AND whether the players are beginners or experienced?"
+  },
+  {
+   "id": "c12p3s3",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s3.wav",
+   "audioStart": 2009.53,
+   "audioEnd": 2015.97,
+   "text": "These are two categorical predictors, so we use a two-way ANOVA, also called a factorial design."
+  },
+  {
+   "id": "c12p3s4",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s4.wav",
+   "audioStart": 2016.2,
+   "audioEnd": 2017.83,
+   "text": "There are three different questions."
+  },
+  {
+   "id": "c12p3s5",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s5.wav",
+   "audioStart": 2018.07,
+   "audioEnd": 2020.4,
+   "text": "Does training method affect the mean outcome?"
+  },
+  {
+   "id": "c12p3s6",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s6.wav",
+   "audioStart": 2020.63,
+   "audioEnd": 2023.1,
+   "text": "Does experience group affect the mean outcome?"
+  },
+  {
+   "id": "c12p3s7",
+   "chapter": 12,
+   "paragraph": 3,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p3s7.wav",
+   "audioStart": 2023.33,
+   "audioEnd": 2027.03,
+   "text": "And does the effect of training method DEPEND on experience group?"
+  },
+  {
+   "id": "c12p4s1",
+   "chapter": 12,
+   "paragraph": 4,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p4s1.wav",
+   "audioStart": 2027.67,
+   "audioEnd": 2029.77,
+   "text": "That third question is the interaction."
+  },
+  {
+   "id": "c12p4s2",
+   "chapter": 12,
+   "paragraph": 4,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p4s2.wav",
+   "audioStart": 2030,
+   "audioEnd": 2033.27,
+   "text": "It's the same principle we learned with regression slopes."
+  },
+  {
+   "id": "c12p4s3",
+   "chapter": 12,
+   "paragraph": 4,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p4s3.wav",
+   "audioStart": 2033.5,
+   "audioEnd": 2038.63,
+   "text": "Maybe one program helps beginners a lot and experienced players only slightly."
+  },
+  {
+   "id": "c12p4s4",
+   "chapter": 12,
+   "paragraph": 4,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p4s4.wav",
+   "audioStart": 2038.87,
+   "audioEnd": 2042.37,
+   "text": "The lines on an interaction plot will no longer be parallel."
+  },
+  {
+   "id": "c12p4s5",
+   "chapter": 12,
+   "paragraph": 4,
+   "scene": "c12-twoway",
+   "speechFile": "public/audio/sentences/c12p4s5.wav",
+   "audioStart": 2042.6,
+   "audioEnd": 2051.37,
+   "text": "Parallel lines suggest a stable difference between groups, while strongly diverging, converging, or crossing lines suggest interaction."
+  },
+  {
+   "id": "c12p5s1",
+   "chapter": 12,
+   "paragraph": 5,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p5s1.wav",
+   "audioStart": 2052,
+   "audioEnd": 2061.4,
+   "text": "Your professor's Module 8 slides discuss factors such as gender and year in school, and the review mentions college GPA, birth order, and loans."
+  },
+  {
+   "id": "c12p5s2",
+   "chapter": 12,
+   "paragraph": 5,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p5s2.wav",
+   "audioStart": 2061.67,
+   "audioEnd": 2069.03,
+   "text": "Their point is the same: read the ANOVA output separately for the first factor, the second factor, and the interaction."
+  },
+  {
+   "id": "c12p5s3",
+   "chapter": 12,
+   "paragraph": 5,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p5s3.wav",
+   "audioStart": 2069.27,
+   "audioEnd": 2074.13,
+   "text": "One significant p-value does not automatically make the others significant."
+  },
+  {
+   "id": "c12p5s4",
+   "chapter": 12,
+   "paragraph": 5,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p5s4.wav",
+   "audioStart": 2074.37,
+   "audioEnd": 2082.47,
+   "text": "If the interaction is significant, be cautious about saying one factor has an identical effect at all levels of the other factor."
+  },
+  {
+   "id": "c12p6s1",
+   "chapter": 12,
+   "paragraph": 6,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p6s1.wav",
+   "audioStart": 2083.1,
+   "audioEnd": 2088.8,
+   "text": "The course slides explicitly say detailed two-way ANOVA calculations are outside the scope."
+  },
+  {
+   "id": "c12p6s2",
+   "chapter": 12,
+   "paragraph": 6,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p6s2.wav",
+   "audioStart": 2089.03,
+   "audioEnd": 2095.43,
+   "text": "Expect to interpret R output, p-values, interactions, interaction plots, and Tukey results."
+  },
+  {
+   "id": "c12p6s3",
+   "chapter": 12,
+   "paragraph": 6,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p6s3.wav",
+   "audioStart": 2095.67,
+   "audioEnd": 2103.03,
+   "text": "When you see two factor names separated by a colon in R output, that colon usually denotes the interaction term."
+  },
+  {
+   "id": "c12p6s4",
+   "chapter": 12,
+   "paragraph": 6,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p6s4.wav",
+   "audioStart": 2103.27,
+   "audioEnd": 2108.6,
+   "text": "A term might be insignificant even while the whole model or one factor is significant."
+  },
+  {
+   "id": "c12p6s5",
+   "chapter": 12,
+   "paragraph": 6,
+   "scene": "c12-output",
+   "speechFile": "public/audio/sentences/c12p6s5.wav",
+   "audioStart": 2108.83,
+   "audioEnd": 2110.2,
+   "text": "Work one row at a time."
+  },
+  {
+   "id": "c13p1s1",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s1.wav",
+   "audioStart": 2112.43,
+   "audioEnd": 2115.7,
+   "text": "Our final major topic is not a one-time experiment."
+  },
+  {
+   "id": "c13p1s2",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s2.wav",
+   "audioStart": 2115.93,
+   "audioEnd": 2118.1,
+   "text": "It is a process monitored over time."
+  },
+  {
+   "id": "c13p1s3",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s3.wav",
+   "audioStart": 2118.33,
+   "audioEnd": 2123.53,
+   "text": "Suppose a goalkeeper academy measures average reaction time every training day."
+  },
+  {
+   "id": "c13p1s4",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s4.wav",
+   "audioStart": 2123.77,
+   "audioEnd": 2125.43,
+   "text": "Small fluctuations are normal."
+  },
+  {
+   "id": "c13p1s5",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s5.wav",
+   "audioStart": 2125.67,
+   "audioEnd": 2128.67,
+   "text": "Some days are slightly faster, others slightly slower."
+  },
+  {
+   "id": "c13p1s6",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s6.wav",
+   "audioStart": 2128.9,
+   "audioEnd": 2136.17,
+   "text": "But we want to know whether the process has shifted in a way that ordinary random fluctuation cannot easily explain."
+  },
+  {
+   "id": "c13p1s7",
+   "chapter": 13,
+   "paragraph": 1,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p1s7.wav",
+   "audioStart": 2136.4,
+   "audioEnd": 2138.93,
+   "text": "This is called statistical process control."
+  },
+  {
+   "id": "c13p2s1",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s1.wav",
+   "audioStart": 2139.57,
+   "audioEnd": 2142.07,
+   "text": "A control chart plots results in time order."
+  },
+  {
+   "id": "c13p2s2",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s2.wav",
+   "audioStart": 2142.3,
+   "audioEnd": 2145.37,
+   "text": "A center line shows the expected process mean."
+  },
+  {
+   "id": "c13p2s3",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s3.wav",
+   "audioStart": 2145.6,
+   "audioEnd": 2151.63,
+   "text": "We also draw bands one, two, and three process standard deviations above and below the center."
+  },
+  {
+   "id": "c13p2s4",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s4.wav",
+   "audioStart": 2151.87,
+   "audioEnd": 2156.37,
+   "text": "The outer three-sigma boundaries are called the upper and lower control limits."
+  },
+  {
+   "id": "c13p2s5",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s5.wav",
+   "audioStart": 2156.6,
+   "audioEnd": 2162.67,
+   "text": "These limits describe process behavior, not necessarily the product's required specifications."
+  },
+  {
+   "id": "c13p2s6",
+   "chapter": 13,
+   "paragraph": 2,
+   "scene": "c13-intro",
+   "speechFile": "public/audio/sentences/c13p2s6.wav",
+   "audioStart": 2162.9,
+   "audioEnd": 2171.47,
+   "text": "A point inside three sigma is not automatically evidence of control, because a long run of smaller shifts can also be suspicious."
+  },
+  {
+   "id": "c13p3s1",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s1.wav",
+   "audioStart": 2172.1,
+   "audioEnd": 2177.17,
+   "text": "Your professor expects you to recognize the four Western Electric rules from a chart."
+  },
+  {
+   "id": "c13p3s2",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s2.wav",
+   "audioStart": 2177.4,
+   "audioEnd": 2187.8,
+   "text": "Let's use a made-up soccer training process with center line 0.40 seconds and process standard deviation 0.02 seconds."
+  },
+  {
+   "id": "c13p3s3",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s3.wav",
+   "audioStart": 2188.03,
+   "audioEnd": 2192.2,
+   "text": "One-sigma boundaries are 0.38 and 0.42."
+  },
+  {
+   "id": "c13p3s4",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s4.wav",
+   "audioStart": 2192.43,
+   "audioEnd": 2196.8,
+   "text": "Two-sigma boundaries are 0.36 and 0.44."
+  },
+  {
+   "id": "c13p3s5",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s5.wav",
+   "audioStart": 2197.03,
+   "audioEnd": 2201.1,
+   "text": "Three-sigma limits are 0.34 and 0.46."
+  },
+  {
+   "id": "c13p3s6",
+   "chapter": 13,
+   "paragraph": 3,
+   "scene": "c13-setup",
+   "speechFile": "public/audio/sentences/c13p3s6.wav",
+   "audioStart": 2201.33,
+   "audioEnd": 2204.97,
+   "text": "We are going to apply the rules to the observations IN TIME ORDER."
+  },
+  {
+   "id": "c13p4s1",
+   "chapter": 13,
+   "paragraph": 4,
+   "scene": "c13-rule1",
+   "speechFile": "public/audio/sentences/c13p4s1.wav",
+   "audioStart": 2205.6,
+   "audioEnd": 2209.27,
+   "text": "Rule one: any single point is beyond a three-sigma limit."
+  },
+  {
+   "id": "c13p4s2",
+   "chapter": 13,
+   "paragraph": 4,
+   "scene": "c13-rule1",
+   "speechFile": "public/audio/sentences/c13p4s2.wav",
+   "audioStart": 2209.5,
+   "audioEnd": 2217.2,
+   "text": "For example, a 0.47-second reaction-time measurement is beyond the upper limit 0.46."
+  },
+  {
+   "id": "c13p4s3",
+   "chapter": 13,
+   "paragraph": 4,
+   "scene": "c13-rule1",
+   "speechFile": "public/audio/sentences/c13p4s3.wav",
+   "audioStart": 2217.43,
+   "audioEnd": 2218.53,
+   "text": "One point is enough."
+  },
+  {
+   "id": "c13p5s1",
+   "chapter": 13,
+   "paragraph": 5,
+   "scene": "c13-rule2",
+   "speechFile": "public/audio/sentences/c13p5s1.wav",
+   "audioStart": 2219.17,
+   "audioEnd": 2226.37,
+   "text": "Rule two: in any three consecutive observations, at least two are beyond two sigma on the SAME side of the center."
+  },
+  {
+   "id": "c13p5s2",
+   "chapter": 13,
+   "paragraph": 5,
+   "scene": "c13-rule2",
+   "speechFile": "public/audio/sentences/c13p5s2.wav",
+   "audioStart": 2226.6,
+   "audioEnd": 2235.17,
+   "text": "Suppose three consecutive daily values are 0.445, 0.415, and 0.451."
+  },
+  {
+   "id": "c13p5s3",
+   "chapter": 13,
+   "paragraph": 5,
+   "scene": "c13-rule2",
+   "speechFile": "public/audio/sentences/c13p5s3.wav",
+   "audioStart": 2235.4,
+   "audioEnd": 2240.53,
+   "text": "The first and third are both beyond 0.44, even though the middle point isn't."
+  },
+  {
+   "id": "c13p5s4",
+   "chapter": 13,
+   "paragraph": 5,
+   "scene": "c13-rule2",
+   "speechFile": "public/audio/sentences/c13p5s4.wav",
+   "audioStart": 2240.77,
+   "audioEnd": 2242.1,
+   "text": "That triggers rule two."
+  },
+  {
+   "id": "c13p5s5",
+   "chapter": 13,
+   "paragraph": 5,
+   "scene": "c13-rule2",
+   "speechFile": "public/audio/sentences/c13p5s5.wav",
+   "audioStart": 2242.33,
+   "audioEnd": 2246.97,
+   "text": "Two extreme points on opposite sides do not count as this same-side pattern."
+  },
+  {
+   "id": "c13p6s1",
+   "chapter": 13,
+   "paragraph": 6,
+   "scene": "c13-rule3",
+   "speechFile": "public/audio/sentences/c13p6s1.wav",
+   "audioStart": 2247.6,
+   "audioEnd": 2254.23,
+   "text": "Rule three: in any five consecutive observations, at least four are beyond one sigma on the SAME side."
+  },
+  {
+   "id": "c13p6s2",
+   "chapter": 13,
+   "paragraph": 6,
+   "scene": "c13-rule3",
+   "speechFile": "public/audio/sentences/c13p6s2.wav",
+   "audioStart": 2254.47,
+   "audioEnd": 2265.53,
+   "text": "Imagine five values of 0.425, 0.429, 0.416, 0.431, and 0.427."
+  },
+  {
+   "id": "c13p6s3",
+   "chapter": 13,
+   "paragraph": 6,
+   "scene": "c13-rule3",
+   "speechFile": "public/audio/sentences/c13p6s3.wav",
+   "audioStart": 2265.77,
+   "audioEnd": 2270.27,
+   "text": "Four of those five exceed the upper one-sigma line at 0.42."
+  },
+  {
+   "id": "c13p6s4",
+   "chapter": 13,
+   "paragraph": 6,
+   "scene": "c13-rule3",
+   "speechFile": "public/audio/sentences/c13p6s4.wav",
+   "audioStart": 2270.5,
+   "audioEnd": 2271.87,
+   "text": "That triggers rule three."
+  },
+  {
+   "id": "c13p7s1",
+   "chapter": 13,
+   "paragraph": 7,
+   "scene": "c13-rule4",
+   "speechFile": "public/audio/sentences/c13p7s1.wav",
+   "audioStart": 2272.5,
+   "audioEnd": 2277.63,
+   "text": "Rule four: eight consecutive observations all on the SAME side of the center line."
+  },
+  {
+   "id": "c13p7s2",
+   "chapter": 13,
+   "paragraph": 7,
+   "scene": "c13-rule4",
+   "speechFile": "public/audio/sentences/c13p7s2.wav",
+   "audioStart": 2277.87,
+   "audioEnd": 2283.8,
+   "text": "They might be just barely above 0.40, and not one may be outside the three-sigma limits."
+  },
+  {
+   "id": "c13p7s3",
+   "chapter": 13,
+   "paragraph": 7,
+   "scene": "c13-rule4",
+   "speechFile": "public/audio/sentences/c13p7s3.wav",
+   "audioStart": 2284.03,
+   "audioEnd": 2290.7,
+   "text": "The pattern is suspicious because staying on one side for so long is unusual when the process is stable."
+  },
+  {
+   "id": "c13p7s4",
+   "chapter": 13,
+   "paragraph": 7,
+   "scene": "c13-rule4",
+   "speechFile": "public/audio/sentences/c13p7s4.wav",
+   "audioStart": 2290.93,
+   "audioEnd": 2293.4,
+   "text": "The same idea works below the center line."
+  },
+  {
+   "id": "c13p8s1",
+   "chapter": 13,
+   "paragraph": 8,
+   "scene": "c13-order",
+   "speechFile": "public/audio/sentences/c13p8s1.wav",
+   "audioStart": 2294.03,
+   "audioEnd": 2296,
+   "text": "The order of observations matters."
+  },
+  {
+   "id": "c13p8s2",
+   "chapter": 13,
+   "paragraph": 8,
+   "scene": "c13-order",
+   "speechFile": "public/audio/sentences/c13p8s2.wav",
+   "audioStart": 2296.23,
+   "audioEnd": 2304.03,
+   "text": "These rules refer to consecutive windows in time, not just any two or four observations selected from the entire dataset."
+  },
+  {
+   "id": "c13p8s3",
+   "chapter": 13,
+   "paragraph": 8,
+   "scene": "c13-order",
+   "speechFile": "public/audio/sentences/c13p8s3.wav",
+   "audioStart": 2304.3,
+   "audioEnd": 2311.13,
+   "text": "Strictly beyond means a point exactly on the zone boundary does not satisfy that particular “beyond” rule."
+  },
+  {
+   "id": "c13p8s4",
+   "chapter": 13,
+   "paragraph": 8,
+   "scene": "c13-order",
+   "speechFile": "public/audio/sentences/c13p8s4.wav",
+   "audioStart": 2311.37,
+   "audioEnd": 2321.33,
+   "text": "And an out-of-control signal means evidence of a nonrandom change to investigate; it does not automatically prove every resulting product is defective."
+  },
+  {
+   "id": "c13p9s1",
+   "chapter": 13,
+   "paragraph": 9,
+   "scene": "c13-mr",
+   "speechFile": "public/audio/sentences/c13p9s1.wav",
+   "audioStart": 2321.97,
+   "audioEnd": 2323.73,
+   "text": "How are the control limits created?"
+  },
+  {
+   "id": "c13p9s2",
+   "chapter": 13,
+   "paragraph": 9,
+   "scene": "c13-mr",
+   "speechFile": "public/audio/sentences/c13p9s2.wav",
+   "audioStart": 2323.97,
+   "audioEnd": 2331.17,
+   "text": "The module estimates the process mean from all observations and estimates sigma from the average moving range."
+  },
+  {
+   "id": "c13p9s3",
+   "chapter": 13,
+   "paragraph": 9,
+   "scene": "c13-mr",
+   "speechFile": "public/audio/sentences/c13p9s3.wav",
+   "audioStart": 2331.4,
+   "audioEnd": 2336.97,
+   "text": "A moving range is the absolute difference between each observation and the previous one."
+  },
+  {
+   "id": "c13p9s4",
+   "chapter": 13,
+   "paragraph": 9,
+   "scene": "c13-mr",
+   "speechFile": "public/audio/sentences/c13p9s4.wav",
+   "audioStart": 2337.2,
+   "audioEnd": 2347.6,
+   "text": "The average moving range divided by 1.128 estimates the process standard deviation for the individual-observation chart used in class."
+  },
+  {
+   "id": "c13p9s5",
+   "chapter": 13,
+   "paragraph": 9,
+   "scene": "c13-mr",
+   "speechFile": "public/audio/sentences/c13p9s5.wav",
+   "audioStart": 2349.03,
+   "audioEnd": 2358.77,
+   "text": "Then you draw mean plus or minus three estimated standard deviations for the outer control limits, as well as the one- and two-sigma reference zones."
+  },
+  {
+   "id": "c13p10s1",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s1.wav",
+   "audioStart": 2359.4,
+   "audioEnd": 2364.23,
+   "text": "For the final, concentrate on inspecting a chart and naming the violated rule."
+  },
+  {
+   "id": "c13p10s2",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s2.wav",
+   "audioStart": 2364.47,
+   "audioEnd": 2369.93,
+   "text": "When you look at a graph, ask in this order: Is any single observation beyond three sigma?"
+  },
+  {
+   "id": "c13p10s3",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s3.wav",
+   "audioStart": 2370.17,
+   "audioEnd": 2373.43,
+   "text": "Are two out of any three on the same side beyond two sigma?"
+  },
+  {
+   "id": "c13p10s4",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s4.wav",
+   "audioStart": 2373.67,
+   "audioEnd": 2377,
+   "text": "Are four out of any five on the same side beyond one sigma?"
+  },
+  {
+   "id": "c13p10s5",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s5.wav",
+   "audioStart": 2377.23,
+   "audioEnd": 2379.7,
+   "text": "Are eight in a row on the same side of the center?"
+  },
+  {
+   "id": "c13p10s6",
+   "chapter": 13,
+   "paragraph": 10,
+   "scene": "c13-checklist",
+   "speechFile": "public/audio/sentences/c13p10s6.wav",
+   "audioStart": 2379.93,
+   "audioEnd": 2381.9,
+   "text": "That sequence should become automatic."
+  },
+  {
+   "id": "c14p1s1",
+   "chapter": 14,
+   "paragraph": 1,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p1s1.wav",
+   "audioStart": 2384.13,
+   "audioEnd": 2385.33,
+   "text": "We have covered a lot."
+  },
+  {
+   "id": "c14p1s2",
+   "chapter": 14,
+   "paragraph": 1,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p1s2.wav",
+   "audioStart": 2385.57,
+   "audioEnd": 2395.13,
+   "text": "Before you close this video, let's practice the most powerful exam habit: read the question and name the statistical method before you calculate anything."
+  },
+  {
+   "id": "c14p2s1",
+   "chapter": 14,
+   "paragraph": 2,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p2s1.wav",
+   "audioStart": 2395.77,
+   "audioEnd": 2401.6,
+   "text": "A question asks you to predict a student's numerical college GPA from high-school GPA."
+  },
+  {
+   "id": "c14p2s2",
+   "chapter": 14,
+   "paragraph": 2,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p2s2.wav",
+   "audioStart": 2401.83,
+   "audioEnd": 2403.6,
+   "text": "That is simple linear regression."
+  },
+  {
+   "id": "c14p2s3",
+   "chapter": 14,
+   "paragraph": 2,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p2s3.wav",
+   "audioStart": 2403.83,
+   "audioEnd": 2411.73,
+   "text": "You should be ready to read intercept and slope, calculate y-hat, and subtract prediction from observation to get the residual."
+  },
+  {
+   "id": "c14p2s4",
+   "chapter": 14,
+   "paragraph": 2,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p2s4.wav",
+   "audioStart": 2411.97,
+   "audioEnd": 2416.27,
+   "text": "If it asks what percent of the variation is accounted for, read R-squared."
+  },
+  {
+   "id": "c14p2s5",
+   "chapter": 14,
+   "paragraph": 2,
+   "scene": "c14-slr",
+   "speechFile": "public/audio/sentences/c14p2s5.wav",
+   "audioStart": 2416.5,
+   "audioEnd": 2422.23,
+   "text": "If it asks whether the slope differs from zero, find its t-test p-value in the coefficient table."
+  },
+  {
+   "id": "c14p3s1",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s1.wav",
+   "audioStart": 2422.87,
+   "audioEnd": 2427.77,
+   "text": "Now the question predicts price using number of reviews, location, and room type."
+  },
+  {
+   "id": "c14p3s2",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s2.wav",
+   "audioStart": 2428,
+   "audioEnd": 2430,
+   "text": "That is multiple linear regression."
+  },
+  {
+   "id": "c14p3s3",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s3.wav",
+   "audioStart": 2430.23,
+   "audioEnd": 2432.97,
+   "text": "Translate the R coefficients into an equation."
+  },
+  {
+   "id": "c14p3s4",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s4.wav",
+   "audioStart": 2433.23,
+   "audioEnd": 2437.77,
+   "text": "For a category, find the reference level and set indicators to zero or one."
+  },
+  {
+   "id": "c14p3s5",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s5.wav",
+   "audioStart": 2438,
+   "audioEnd": 2441.87,
+   "text": "For the number-of-reviews slope, say “holding the other predictors fixed.”"
+  },
+  {
+   "id": "c14p3s6",
+   "chapter": 14,
+   "paragraph": 3,
+   "scene": "c14-mlr",
+   "speechFile": "public/audio/sentences/c14p3s6.wav",
+   "audioStart": 2442.1,
+   "audioEnd": 2449.17,
+   "text": "If an interaction appears, calculate the appropriate slope for the specified group instead of using one universal slope."
+  },
+  {
+   "id": "c14p4s1",
+   "chapter": 14,
+   "paragraph": 4,
+   "scene": "c14-logistic",
+   "speechFile": "public/audio/sentences/c14p4s1.wav",
+   "audioStart": 2449.8,
+   "audioEnd": 2453.4,
+   "text": "What if the response is whether a penalty was saved: yes or no?"
+  },
+  {
+   "id": "c14p4s2",
+   "chapter": 14,
+   "paragraph": 4,
+   "scene": "c14-logistic",
+   "speechFile": "public/audio/sentences/c14p4s2.wav",
+   "audioStart": 2453.63,
+   "audioEnd": 2455.83,
+   "text": "That is binary logistic regression."
+  },
+  {
+   "id": "c14p4s3",
+   "chapter": 14,
+   "paragraph": 4,
+   "scene": "c14-logistic",
+   "speechFile": "public/audio/sentences/c14p4s3.wav",
+   "audioStart": 2456.07,
+   "audioEnd": 2468.8,
+   "text": "Find which factor level R is predicting, write eta from the coefficients, transform eta with the logistic function, and compare the resulting probability with 0.5 if asked to classify."
+  },
+  {
+   "id": "c14p4s4",
+   "chapter": 14,
+   "paragraph": 4,
+   "scene": "c14-logistic",
+   "speechFile": "public/audio/sentences/c14p4s4.wav",
+   "audioStart": 2469.03,
+   "audioEnd": 2472.9,
+   "text": "If the question asks for the opposite category, subtract from one."
+  },
+  {
+   "id": "c14p4s5",
+   "chapter": 14,
+   "paragraph": 4,
+   "scene": "c14-logistic",
+   "speechFile": "public/audio/sentences/c14p4s5.wav",
+   "audioStart": 2473.13,
+   "audioEnd": 2478.73,
+   "text": "If it asks for accuracy, read the diagonal of the confusion matrix and divide by the total."
+  },
+  {
+   "id": "c14p5s1",
+   "chapter": 14,
+   "paragraph": 5,
+   "scene": "c14-anova",
+   "speechFile": "public/audio/sentences/c14p5s1.wav",
+   "audioStart": 2479.37,
+   "audioEnd": 2483.73,
+   "text": "What if the question compares average reaction time across three training groups?"
+  },
+  {
+   "id": "c14p5s2",
+   "chapter": 14,
+   "paragraph": 5,
+   "scene": "c14-anova",
+   "speechFile": "public/audio/sentences/c14p5s2.wav",
+   "audioStart": 2483.97,
+   "audioEnd": 2485.03,
+   "text": "One-way ANOVA."
+  },
+  {
+   "id": "c14p5s3",
+   "chapter": 14,
+   "paragraph": 5,
+   "scene": "c14-anova",
+   "speechFile": "public/audio/sentences/c14p5s3.wav",
+   "audioStart": 2485.27,
+   "audioEnd": 2492.23,
+   "text": "You need to interpret the F statistic and its p-value, not perform all its sums of squares by hand on this final."
+  },
+  {
+   "id": "c14p5s4",
+   "chapter": 14,
+   "paragraph": 5,
+   "scene": "c14-anova",
+   "speechFile": "public/audio/sentences/c14p5s4.wav",
+   "audioStart": 2492.47,
+   "audioEnd": 2496.67,
+   "text": "If the question asks which two groups differ, turn to Tukey comparisons."
+  },
+  {
+   "id": "c14p5s5",
+   "chapter": 14,
+   "paragraph": 5,
+   "scene": "c14-anova",
+   "speechFile": "public/audio/sentences/c14p5s5.wav",
+   "audioStart": 2496.9,
+   "audioEnd": 2507.8,
+   "text": "If it adds a second factor and asks whether training behaves differently for beginners and experienced players, look at the two-way ANOVA interaction row and interaction plot."
+  },
+  {
+   "id": "c14p6s1",
+   "chapter": 14,
+   "paragraph": 6,
+   "scene": "c14-control",
+   "speechFile": "public/audio/sentences/c14p6s1.wav",
+   "audioStart": 2508.43,
+   "audioEnd": 2515.8,
+   "text": "And if you see a timeline with a center line and one-, two-, and three-standard-deviation zones, it's process control."
+  },
+  {
+   "id": "c14p6s2",
+   "chapter": 14,
+   "paragraph": 6,
+   "scene": "c14-control",
+   "speechFile": "public/audio/sentences/c14p6s2.wav",
+   "audioStart": 2516.03,
+   "audioEnd": 2518.93,
+   "text": "Go through the four Western Electric rules carefully."
+  },
+  {
+   "id": "c14p6s3",
+   "chapter": 14,
+   "paragraph": 6,
+   "scene": "c14-control",
+   "speechFile": "public/audio/sentences/c14p6s3.wav",
+   "audioStart": 2519.17,
+   "audioEnd": 2525.9,
+   "text": "Look for a single extreme point, a two-of-three pattern, a four-of-five pattern, or an eight-point same-side run."
+  },
+  {
+   "id": "c14p7s1",
+   "chapter": 14,
+   "paragraph": 7,
+   "scene": "c14-questions",
+   "speechFile": "public/audio/sentences/c14p7s1.wav",
+   "audioStart": 2526.53,
+   "audioEnd": 2545.53,
+   "text": "One final reminder from your professor's R review: a small p-value answers a significance question; R-squared answers an explained-variation question; a residual answers a single-observation prediction-error question; and logistic accuracy answers a classification question."
+  },
+  {
+   "id": "c14p7s2",
+   "chapter": 14,
+   "paragraph": 7,
+   "scene": "c14-questions",
+   "speechFile": "public/audio/sentences/c14p7s2.wav",
+   "audioStart": 2545.77,
+   "audioEnd": 2549.3,
+   "text": "Do not give the answer to one of those questions when asked another."
+  },
+  {
+   "id": "c14p8s1",
+   "chapter": 14,
+   "paragraph": 8,
+   "scene": "c14-close",
+   "speechFile": "public/audio/sentences/c14p8s1.wav",
+   "audioStart": 2549.93,
+   "audioEnd": 2558.33,
+   "text": "The best way to revise now is to hide the explanation, look at a piece of R output or a control chart, and talk through what each line means."
+  },
+  {
+   "id": "c14p8s2",
+   "chapter": 14,
+   "paragraph": 8,
+   "scene": "c14-close",
+   "speechFile": "public/audio/sentences/c14p8s2.wav",
+   "audioStart": 2558.57,
+   "audioEnd": 2560.7,
+   "text": "You don't have to sound like a statistician."
+  },
+  {
+   "id": "c14p8s3",
+   "chapter": 14,
+   "paragraph": 8,
+   "scene": "c14-close",
+   "speechFile": "public/audio/sentences/c14p8s3.wav",
+   "audioStart": 2560.93,
+   "audioEnd": 2570.5,
+   "text": "You just have to identify the response, identify the predictors, select the correct interpretation, and explain your conclusion in ordinary language."
+  },
+  {
+   "id": "c14p9s1",
+   "chapter": 14,
+   "paragraph": 9,
+   "scene": "c14-close",
+   "speechFile": "public/audio/sentences/c14p9s1.wav",
+   "audioStart": 2571.13,
+   "audioEnd": 2574.33,
+   "text": "This has been your STAT 251 Exam 3 review."
+  },
+  {
+   "id": "c14p9s2",
+   "chapter": 14,
+   "paragraph": 9,
+   "scene": "c14-close",
+   "speechFile": "public/audio/sentences/c14p9s2.wav",
+   "audioStart": 2574.57,
+   "audioEnd": 2581.8,
+   "text": "You now have a mental map for Module 7 and Module 8—and a system for working through the final, one question at a time."
+  }
+ ]
+}

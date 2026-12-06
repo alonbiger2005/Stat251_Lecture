@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "c01-intro",
+  "chapter": 1,
+  "paragraphs": [
+   "c01p1"
+  ],
+  "tag": "soccer",
+  "description": "Four-panel goalkeeper introduction: number, yes/no, group means, time series.",
+  "renderRange": [
+   5.6,
+   40.23
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 5.6,
+    "title": "A goalkeeper's training data"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 18.37,
+    "title": "Predict a number: reaction time"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 22.23,
+    "title": "Predict yes / no: save the penalty?"
+   },
+   {
+    "sentence": "p1.6",
+    "at": 27.7,
+    "title": "Compare methods · monitor over time"
+   },
+   {
+    "sentence": "p1.7",
+    "at": 35.77,
+    "title": "Four situations = the whole exam"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 34.63
+ },
+ {
+  "id": "c01-map",
+  "chapter": 1,
+  "paragraphs": [
+   "c01p2"
+  ],
+  "tag": "concept",
+  "description": "Decision map: numerical → linear; binary → logistic; groups → ANOVA; time → control chart.",
+  "renderRange": [
+   40.23,
+   66.43
+  ],
+  "beats": [
+   {
+    "sentence": "p2.1",
+    "at": 40.23,
+    "title": "The map for the whole video"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 43.97,
+    "title": null
+   },
+   {
+    "sentence": "p2.3",
+    "at": 50.27,
+    "title": null
+   },
+   {
+    "sentence": "p2.4",
+    "at": 58.23,
+    "title": null
+   },
+   {
+    "sentence": "p2.5",
+    "at": 64.03,
+    "title": null
+   }
+  ],
+  "math": [
+   {
+    "id": "c01m1",
+    "sourceLine": 23,
+    "appearsAt": 40.53,
+    "raw": "Numerical response → linear regression"
+   },
+   {
+    "id": "c01m2",
+    "sourceLine": 24,
+    "appearsAt": 44.23,
+    "raw": "Binary categorical response → logistic regression"
+   },
+   {
+    "id": "c01m3",
+    "sourceLine": 25,
+    "appearsAt": 50.53,
+    "raw": "Numerical response + categorical treatment groups → ANOVA"
+   },
+   {
+    "id": "c01m4",
+    "sourceLine": 26,
+    "appearsAt": 58.5,
+    "raw": "Observations ordered over time → control chart"
+   }
+  ],
+  "estimatedDurationSeconds": 26.2
+ },
+ {
+  "id": "c01-priorities",
+  "chapter": 1,
+  "paragraphs": [
+   "c01p3"
+  ],
+  "tag": "exam",
+  "description": "Study-guide priorities, including: no one-way ANOVA calculations on the final.",
+  "renderRange": [
+   66.43,
+   102
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 66.43,
+    "title": "What the professor's study guide emphasizes"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 73.07,
+    "title": null
+   },
+   {
+    "sentence": "p3.3",
+    "at": 86.93,
+    "title": null
+   },
+   {
+    "sentence": "p3.4",
+    "at": 92.83,
+    "title": null
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 35.57
+ },
+ {
+  "id": "c01-labels",
+  "chapter": 1,
+  "paragraphs": [
+   "c01p4"
+  ],
+  "tag": "concept",
+  "description": "Labeling convention: soccer analogies vs professor / course-material examples.",
+  "renderRange": [
+   102,
+   127.33
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 102,
+    "title": "How examples are labeled in this video"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 107.33,
+    "title": null
+   },
+   {
+    "sentence": "p4.3",
+    "at": 122.3,
+    "title": null
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 25.33
+ },
+ {
+  "id": "c02-roles",
+  "chapter": 2,
+  "paragraphs": [
+   "c02p1",
+   "c02p2"
+  ],
+  "tag": "soccer",
+  "description": "Response vs predictor; simple vs multiple regression.",
+  "renderRange": [
+   128.93,
+   171.53
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 128.93,
+    "title": "Response and predictor"
+   },
+   {
+    "sentence": "p1.2",
+    "at": 135.37,
+    "title": null
+   },
+   {
+    "sentence": "p1.3",
+    "at": 139.63,
+    "title": null
+   },
+   {
+    "sentence": "p2.1",
+    "at": 152.17,
+    "title": "Simple vs multiple: count the predictors"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 155.27,
+    "title": null
+   },
+   {
+    "sentence": "p2.4",
+    "at": 166.3,
+    "title": null
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 42.6
+ },
+ {
+  "id": "c02-line",
+  "chapter": 2,
+  "paragraphs": [
+   "c02p3",
+   "c02p4"
+  ],
+  "tag": "soccer",
+  "description": "Hypothetical scatter of training hours vs reaction time; fitted line, intercept, slope.",
+  "renderRange": [
+   171.53,
+   239.23
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 171.53,
+    "title": "Each dot = one goalkeeper (hypothetical)"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 179,
+    "title": "Dots tend downward"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 182.37,
+    "title": "Summarize with a straight line"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 185.03,
+    "title": "$\\hat y = b_0 + b_1x$ — the hat means predicted"
+   },
+   {
+    "sentence": "p3.7",
+    "at": 195.03,
+    "title": "$b_0$: intercept (crosses the vertical axis)"
+   },
+   {
+    "sentence": "p3.8",
+    "at": 199.53,
+    "title": "$b_1$: slope"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 204.2,
+    "title": "Made-up model: $\\hat y = 0.50 - 0.02x$"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 215.33,
+    "title": "+1 hour → 0.02 s faster"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 223.5,
+    "title": "Intercept 0.50 s = prediction at 0 hours"
+   },
+   {
+    "sentence": "p4.7",
+    "at": 235.33,
+    "title": "Interpret with context and units"
+   }
+  ],
+  "math": [
+   {
+    "id": "c02m1",
+    "sourceLine": 51,
+    "appearsAt": 185.3,
+    "raw": "`\\hat y=b_0+b_1x`"
+   },
+   {
+    "id": "c02m2",
+    "sourceLine": 52,
+    "appearsAt": 204.47,
+    "raw": "Soccer analogy (invented): `\\widehat{\\text{reaction time}}=0.50-0.02(\\text{training hours})`"
+   }
+  ],
+  "estimatedDurationSeconds": 67.7
+ },
+ {
+  "id": "c02-parents",
+  "chapter": 2,
+  "paragraphs": [
+   "c02p5",
+   "c02p6"
+  ],
+  "tag": "professor",
+  "description": "Professor's fitted line father age = 7.3669 + 0.8837 mother age; predictions at 50 and 40; individual vs mean prediction.",
+  "renderRange": [
+   239.23,
+   307.13
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 239.23,
+    "title": "Professor's lecture example"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 242.4,
+    "title": "$\\widehat{\\text{father}} = 7.3669 + 0.8837\\,(\\text{mother})$"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 252.77,
+    "title": "Mother 50 → predicted father ≈ 51.55"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 260.13,
+    "title": "Mother 40 → fitted mean ≈ 42.71"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 267.63,
+    "title": "+1 year (mother) ↔ +0.884 years (predicted father)"
+   },
+   {
+    "sentence": "p5.6",
+    "at": 275.37,
+    "title": "Association — not causation"
+   },
+   {
+    "sentence": "p6.1",
+    "at": 281.73,
+    "title": "One father vs the mean of all such fathers"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 291.23,
+    "title": "Same fitted value, different uncertainty"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 296.6,
+    "title": "Prediction interval vs confidence interval"
+   }
+  ],
+  "math": [
+   {
+    "id": "c02m3",
+    "sourceLine": 53,
+    "appearsAt": 242.67,
+    "raw": "Professor lecture: `\\widehat{\\text{father age}}=7.3669+0.8837(\\text{mother age})`"
+   },
+   {
+    "id": "c02m4",
+    "sourceLine": 54,
+    "appearsAt": 253.03,
+    "raw": "At age 50: `7.3669+0.8837(50)=51.5519`"
+   },
+   {
+    "id": "c02m5",
+    "sourceLine": 55,
+    "appearsAt": 260.4,
+    "raw": "At age 40: `7.3669+0.8837(40)=42.7149`"
+   }
+  ],
+  "estimatedDurationSeconds": 67.9
+ },
+ {
+  "id": "c03-residual",
+  "chapter": 3,
+  "paragraphs": [
+   "c03p1"
+  ],
+  "tag": "soccer",
+  "description": "Residual = actual − predicted; positive above the line, negative below.",
+  "renderRange": [
+   308.73,
+   338.7
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 308.73,
+    "title": "Predictions are almost never perfect"
+   },
+   {
+    "sentence": "p1.2",
+    "at": 311.53,
+    "title": "Residual = actual − predicted"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 319.73,
+    "title": "0.42 − 0.40 = +0.02 s"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 330.7,
+    "title": "Positive → point ABOVE the line"
+   },
+   {
+    "sentence": "p1.6",
+    "at": 334.5,
+    "title": "Negative → point BELOW the line"
+   },
+   {
+    "sentence": "p1.7",
+    "at": 336.43,
+    "title": "Never reverse the subtraction"
+   }
+  ],
+  "math": [
+   {
+    "id": "c03m1",
+    "sourceLine": 80,
+    "appearsAt": 317.3,
+    "raw": "`e_i=y_i-\\hat y_i`"
+   }
+  ],
+  "estimatedDurationSeconds": 29.97
+ },
+ {
+  "id": "c03-sse",
+  "chapter": 3,
+  "paragraphs": [
+   "c03p2"
+  ],
+  "tag": "soccer",
+  "description": "Residuals cancel when added; squaring gives SSE; least squares minimizes SSE.",
+  "renderRange": [
+   338.7,
+   369.43
+  ],
+  "beats": [
+   {
+    "sentence": "p2.1",
+    "at": 338.7,
+    "title": "Why this particular line?"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 347.6,
+    "title": "Adding residuals: + and − cancel"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 352.43,
+    "title": "Square each residual (always positive)"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 355.5,
+    "title": "Add the squares: SSE"
+   },
+   {
+    "sentence": "p2.7",
+    "at": 359.4,
+    "title": "Least squares: the line with the smallest SSE"
+   },
+   {
+    "sentence": "p2.8",
+    "at": 365.4,
+    "title": "Big misses count heavily"
+   }
+  ],
+  "math": [
+   {
+    "id": "c03m2",
+    "sourceLine": 81,
+    "appearsAt": 355.77,
+    "raw": "`\\mathrm{SSE}=\\sum_i(y_i-\\hat y_i)^2`"
+   }
+  ],
+  "estimatedDurationSeconds": 30.73
+ },
+ {
+  "id": "c03-naive",
+  "chapter": 3,
+  "paragraphs": [
+   "c03p3",
+   "c03p4"
+  ],
+  "tag": "soccer",
+  "description": "Naïve mean-only model morphs into the fitted line; R² = 1 − SSE/SST as an explained-share bar.",
+  "renderRange": [
+   369.43,
+   420.97
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 369.43,
+    "title": "Ignore training hours entirely?"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 372.93,
+    "title": "Naïve model: predict the mean for everyone"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 382.3,
+    "title": "Variation left by the line vs around the mean"
+   },
+   {
+    "sentence": "p4.1",
+    "at": 391.8,
+    "title": "R-squared"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 393.37,
+    "title": "$R^2 = 1 - \\mathrm{SSE}/\\mathrm{SST}$"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 401.1,
+    "title": "$R^2 = 0.68$ (example): 68% of variation accounted for"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 413.97,
+    "title": "Not “68% of predictions correct” · not causation"
+   }
+  ],
+  "math": [
+   {
+    "id": "c03m3",
+    "sourceLine": 82,
+    "appearsAt": 382.57,
+    "raw": "`\\mathrm{SST}=\\sum_i(y_i-\\bar y)^2`"
+   },
+   {
+    "id": "c03m4",
+    "sourceLine": 83,
+    "appearsAt": 393.63,
+    "raw": "`R^2=1-\\mathrm{SSE}/\\mathrm{SST}`"
+   }
+  ],
+  "estimatedDurationSeconds": 51.53
+ },
+ {
+  "id": "c03-r",
+  "chapter": 3,
+  "paragraphs": [
+   "c03p5"
+  ],
+  "tag": "concept",
+  "description": "R² = r² in simple regression; r has a sign, R² does not.",
+  "renderRange": [
+   420.97,
+   441.8
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 420.97,
+    "title": "Simple regression with intercept: $R^2 = r^2$"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 427.47,
+    "title": "$r$: direction and strength"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 433.63,
+    "title": "Squaring removes the sign"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 437.83,
+    "title": "Direction: read the slope or $r$"
+   }
+  ],
+  "math": [
+   {
+    "id": "c03m5",
+    "sourceLine": 84,
+    "appearsAt": 421.27,
+    "raw": "For simple linear regression with intercept: `R^2=r^2`, `b_1=r(s_y/s_x)`, `b_0=\\bar y-b_1\\bar x`"
+   }
+  ],
+  "estimatedDurationSeconds": 20.83
+ },
+ {
+  "id": "c03-prof",
+  "chapter": 3,
+  "paragraphs": [
+   "c03p6"
+  ],
+  "tag": "professor",
+  "description": "Professor's parent-age model: R² ≈ 0.6859, r ≈ +0.828.",
+  "renderRange": [
+   441.8,
+   470.07
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 441.8,
+    "title": "Professor's parent-age model"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 450.3,
+    "title": "68.59% of the variation in fathers' ages accounted for"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 461.27,
+    "title": "31.41% not accounted for by this predictor — not “all random chance”"
+   }
+  ],
+  "math": [
+   {
+    "id": "c03m6",
+    "sourceLine": 85,
+    "appearsAt": 442.1,
+    "raw": "Professor: `R^2=0.6859`, `r\\approx+0.828`"
+   }
+  ],
+  "estimatedDurationSeconds": 28.27
+ },
+ {
+  "id": "c04-coef",
+  "chapter": 4,
+  "paragraphs": [
+   "c04p1",
+   "c04p2"
+  ],
+  "tag": "concept",
+  "description": "Original R-summary-style panel (hypothetical soccer model): Estimate, Std. Error, t value, Pr(>|t|), slope test.",
+  "renderRange": [
+   471.67,
+   528.33
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 471.67,
+    "title": "Find the Coefficients section"
+   },
+   {
+    "sentence": "p1.3",
+    "at": 478,
+    "title": "Estimate = fitted intercept and slope"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 481.67,
+    "title": "Std. Error = uncertainty of that estimate"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 486.23,
+    "title": "t value = estimate ÷ its standard error"
+   },
+   {
+    "sentence": "p1.6",
+    "at": 495.9,
+    "title": "Pr(>|t|): two-sided p-value for “coefficient = 0”"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 501.53,
+    "title": "Slope test: $H_0: \\beta_1 = 0$ vs $H_a: \\beta_1 \\ne 0$"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 509,
+    "title": "Small p (vs α) → reject a zero slope"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 521.87,
+    "title": "Significant ≠ strong prediction ≠ causation"
+   }
+  ],
+  "math": [
+   {
+    "id": "c04m2",
+    "sourceLine": 111,
+    "appearsAt": 486.5,
+    "raw": "`t=b_1/SE(b_1)` (simple model slope; `df=n-2`)"
+   },
+   {
+    "id": "c04m1",
+    "sourceLine": 110,
+    "appearsAt": 501.8,
+    "raw": "`H_0:\\beta_1=0;\\quad H_a:\\beta_1\\ne0`"
+   }
+  ],
+  "estimatedDurationSeconds": 56.67
+ },
+ {
+  "id": "c04-model",
+  "chapter": 4,
+  "paragraphs": [
+   "c04p3",
+   "c04p4"
+  ],
+  "tag": "concept",
+  "description": "Overall F-test, Multiple R-squared, Residual standard error vs coefficient Std. Error.",
+  "renderRange": [
+   528.33,
+   581.23
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 528.33,
+    "title": "F-statistic: the whole model"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 533.2,
+    "title": "Overall p: better than the mean-only model?"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 548,
+    "title": "Several predictors: model can be significant while some predictors are not"
+   },
+   {
+    "sentence": "p4.1",
+    "at": 554.57,
+    "title": "Multiple R-squared"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 556.7,
+    "title": "share of observed variation accounted for"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 561.77,
+    "title": "Residual standard error"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 563.9,
+    "title": "typical prediction miss, in y's units"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 568.63,
+    "title": "RSE ≠ a coefficient's Std. Error"
+   },
+   {
+    "sentence": "p4.6",
+    "at": 572.67,
+    "title": "residual size vs coefficient uncertainty"
+   }
+  ],
+  "math": [
+   {
+    "id": "c04m4",
+    "sourceLine": 113,
+    "appearsAt": 554.83,
+    "raw": "R output callouts: `Estimate` · `Std. Error` · `Pr(>|t|)` · `Multiple R-squared` · `Residual standard error` · `F-statistic`"
+   },
+   {
+    "id": "c04m3",
+    "sourceLine": 112,
+    "appearsAt": 562.03,
+    "raw": "`\\mathrm{RSE}=\\sqrt{\\mathrm{SSE}/(n-p-1)}` (`p` = number of slope coefficients)"
+   }
+  ],
+  "estimatedDurationSeconds": 52.9
+ },
+ {
+  "id": "c04-pvsr2",
+  "chapter": 4,
+  "paragraphs": [
+   "c04p5"
+  ],
+  "tag": "soccer",
+  "description": "Huge-n weak relation (tiny p, low R²) vs small-n informative model with uncertain coefficients.",
+  "renderRange": [
+   581.23,
+   604.9
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 581.23,
+    "title": "Save % vs drills completed (hypothetical)"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 585.8,
+    "title": "Huge sample: tiny p-value, low R²"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 593.63,
+    "title": "Small sample: informative, but uncertain coefficients"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 599.8,
+    "title": "Read p-value AND R² together"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 23.67
+ },
+ {
+  "id": "c04-diag",
+  "chapter": 4,
+  "paragraphs": [
+   "c04p6"
+  ],
+  "tag": "professor",
+  "description": "Diagnostics: random band, curve, funnel, Normal Q-Q; lecture check_regression p-values 0.475 / 0.0676 / 0.0181.",
+  "renderRange": [
+   604.9,
+   663.8
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 604.9,
+    "title": "Residual diagnostics (lecture)"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 608.6,
+    "title": "Linear · similar spread · Normal residuals"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 621.3,
+    "title": "Similar vertical spread = homoscedasticity"
+   },
+   {
+    "sentence": "p6.4",
+    "at": 624.77,
+    "title": "Funnel = changing spread · curve = missing curvature"
+   },
+   {
+    "sentence": "p6.5",
+    "at": 630.97,
+    "title": "Normal Q-Q plot"
+   },
+   {
+    "sentence": "p6.6",
+    "at": 636.53,
+    "title": "Lecture check_regression() p-values"
+   },
+   {
+    "sentence": "p6.7",
+    "at": 655.97,
+    "title": "A small diagnostic p is a warning — look, don't auto-discard"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 58.9
+ },
+ {
+  "id": "c05-machine",
+  "chapter": 5,
+  "paragraphs": [
+   "c05p1",
+   "c05p2"
+  ],
+  "tag": "professor",
+  "description": "Study-guide GPA model as an equation machine; intercept and slope meaning.",
+  "renderRange": [
+   665.4,
+   721.27
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 665.4,
+    "title": "High-priority: the study-guide GPA example"
+   },
+   {
+    "sentence": "p1.2",
+    "at": 671.9,
+    "title": "Predicted college GPA from high-school GPA"
+   },
+   {
+    "sentence": "p1.3",
+    "at": 682.53,
+    "title": "The formula is a machine: HSGPA in → prediction out"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 690.27,
+    "title": "What does the intercept mean?"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 691.87,
+    "title": "HSGPA = 0 → 1.53399 (math only)"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 705.57,
+    "title": "What does the slope mean?"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 707.03,
+    "title": "+1 HSGPA point → +0.46841 predicted CGPA"
+   }
+  ],
+  "math": [
+   {
+    "id": "c05m1",
+    "sourceLine": 137,
+    "appearsAt": 672.17,
+    "raw": "Professor exam guide: `\\widehat{\\mathrm{CGPA}}=1.53399+0.46841(\\mathrm{HSGPA})`"
+   }
+  ],
+  "estimatedDurationSeconds": 55.87
+ },
+ {
+  "id": "c05-predict",
+  "chapter": 5,
+  "paragraphs": [
+   "c05p3"
+  ],
+  "tag": "professor",
+  "description": "HSGPA 4.0 → 3.40763; actual 3.50 → residual +0.09237 (above the line).",
+  "renderRange": [
+   721.27,
+   771.37
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 721.27,
+    "title": "Student with HSGPA 4.0"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 725.13,
+    "title": "Multiply the slope by 4"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 728.47,
+    "title": "0.46841 × 4 = 1.87364"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 731,
+    "title": "Add the intercept"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 733.4,
+    "title": "Prediction: 3.40763"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 739.17,
+    "title": "Actual college GPA: 3.50"
+   },
+   {
+    "sentence": "p3.7",
+    "at": 745.3,
+    "title": "Residual = actual − predicted = +0.09237"
+   },
+   {
+    "sentence": "p3.8",
+    "at": 757.7,
+    "title": "≈ 0.092 points ABOVE the prediction"
+   },
+   {
+    "sentence": "p3.9",
+    "at": 764.27,
+    "title": "Asked: prediction, residual, or its sign"
+   }
+  ],
+  "math": [
+   {
+    "id": "c05m2",
+    "sourceLine": 138,
+    "appearsAt": 733.67,
+    "raw": "`\\mathrm{HSGPA}=4.0\\Rightarrow\\hat y=1.53399+0.46841(4)=3.40763`"
+   },
+   {
+    "id": "c05m3",
+    "sourceLine": 139,
+    "appearsAt": 745.57,
+    "raw": "`y=3.50\\Rightarrow e=y-\\hat y=3.50-3.40763=+0.09237`"
+   }
+  ],
+  "estimatedDurationSeconds": 50.1
+ },
+ {
+  "id": "c05-r2",
+  "chapter": 5,
+  "paragraphs": [
+   "c05p4"
+  ],
+  "tag": "professor",
+  "description": "R² 0.1414; naïve mean 3.271 with SD 0.4476 vs fitted RMSE 0.4151.",
+  "renderRange": [
+   771.37,
+   813.97
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 771.37,
+    "title": "Study guide: $R^2 = 0.1414$"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 776.1,
+    "title": "HSGPA explains about 14.14% of the variation"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 786.37,
+    "title": "Naïve model: always guess 3.271"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 794.7,
+    "title": "Naïve typical error ≈ 0.4476"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 801.27,
+    "title": "Fitted RMSE ≈ 0.4151"
+   },
+   {
+    "sentence": "p4.6",
+    "at": 808.1,
+    "title": "Helps — but only a little (low R²)"
+   }
+  ],
+  "math": [
+   {
+    "id": "c05m4",
+    "sourceLine": 140,
+    "appearsAt": 771.67,
+    "raw": "`R^2=0.1414=14.14\\%`; naïve guess `\\bar y=3.271`"
+   },
+   {
+    "id": "c05m5",
+    "sourceLine": 141,
+    "appearsAt": 794.97,
+    "raw": "Naïve SD `\\approx0.4476`; fitted RMSE `\\approx0.4151`"
+   }
+  ],
+  "estimatedDurationSeconds": 42.6
+ },
+ {
+  "id": "c05-warning",
+  "chapter": 5,
+  "paragraphs": [
+   "c05p5"
+  ],
+  "tag": "professor",
+  "description": "Warning: a different lecture GPA fit (2.2996 + 0.2916 HSGPA) — do not mix.",
+  "renderRange": [
+   813.97,
+   840.47
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 813.97,
+    "title": "Different slide, different fitted model"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 825.1,
+    "title": "Do not mix intercepts and slopes"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 831.27,
+    "title": "Fitted equations change with the data"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 835.47,
+    "title": "Use the output given in THAT question"
+   }
+  ],
+  "math": [
+   {
+    "id": "c05m6",
+    "sourceLine": 142,
+    "appearsAt": 814.27,
+    "raw": "Different lecture fit (do not mix): `\\widehat{\\mathrm{GPA}}=2.2996+0.2916(\\mathrm{HSGPA})`"
+   }
+  ],
+  "estimatedDurationSeconds": 26.5
+ },
+ {
+  "id": "c06-sliders",
+  "chapter": 6,
+  "paragraphs": [
+   "c06p1",
+   "c06p2"
+  ],
+  "tag": "soccer",
+  "description": "Multiple predictors; freezing two sliders while one changes illustrates 'holding constant'.",
+  "renderRange": [
+   842.07,
+   893.37
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 842.07,
+    "title": "More than one predictor"
+   },
+   {
+    "sentence": "p1.2",
+    "at": 844.6,
+    "title": "Reaction time ← training, sleep, age"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 853.93,
+    "title": "Still a sum: intercept + coefficient × predictor + …"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 863.37,
+    "title": "Interpret each coefficient HOLDING the others constant"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 874.37,
+    "title": "Sprint time ← training hours + sleep hours"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 879.8,
+    "title": "+1 training hour, SAME sleep"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 888.77,
+    "title": "Forget the comparison → incomplete interpretation"
+   }
+  ],
+  "math": [
+   {
+    "id": "c06m1",
+    "sourceLine": 167,
+    "appearsAt": 854.2,
+    "raw": "`\\hat y=b_0+b_1x_1+b_2x_2+\\cdots+b_px_p`"
+   }
+  ],
+  "estimatedDurationSeconds": 51.3
+ },
+ {
+  "id": "c06-gpa",
+  "chapter": 6,
+  "paragraphs": [
+   "c06p3",
+   "c06p4"
+  ],
+  "tag": "professor",
+  "description": "Lecture multiple GPA model; holding-constant interpretations; HSGPA 4 / ACT 28 → 3.4356.",
+  "renderRange": [
+   893.37,
+   966
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 893.37,
+    "title": "Professor's lecture: HSGPA and ACT"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 900.53,
+    "title": "Fitted multiple regression"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 914,
+    "title": "Holding ACT fixed: +1 HSGPA → +0.4155"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 925.73,
+    "title": "Holding HSGPA fixed: +1 ACT → +0.0236"
+   },
+   {
+    "sentence": "p4.1",
+    "at": 937.53,
+    "title": "Predict one student"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 940.17,
+    "title": "HSGPA 4, ACT 28: plug in both"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 955.07,
+    "title": "= 3.4356"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 959,
+    "title": "Both predictors enter the prediction"
+   }
+  ],
+  "math": [
+   {
+    "id": "c06m2",
+    "sourceLine": 168,
+    "appearsAt": 900.8,
+    "raw": "Professor: `\\widehat{\\mathrm{GPA}}=1.1128+0.4155(\\mathrm{HSGPA})+0.0236(\\mathrm{ACT})`"
+   },
+   {
+    "id": "c06m3",
+    "sourceLine": 169,
+    "appearsAt": 955.33,
+    "raw": "`\\mathrm{HSGPA}=4,\\;\\mathrm{ACT}=28\\Rightarrow\\hat y=1.1128+1.6620+0.6608=3.4356`"
+   }
+  ],
+  "estimatedDurationSeconds": 72.63
+ },
+ {
+  "id": "c06-ftest",
+  "chapter": 6,
+  "paragraphs": [
+   "c06p5"
+  ],
+  "tag": "soccer",
+  "description": "Overall F p-value small while one predictor's individual p is large (hypothetical R output).",
+  "renderRange": [
+   966,
+   994.37
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 966,
+    "title": "Whole model significant, one predictor not"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 978.23,
+    "title": "Individual test: adds info ON TOP of the others?"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 985.33,
+    "title": "Correlated predictors overlap → significance depends on what else is in the model"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 28.37
+ },
+ {
+  "id": "c06-adjr2",
+  "chapter": 6,
+  "paragraphs": [
+   "c06p6"
+  ],
+  "tag": "professor",
+  "description": "R² never drops when adding predictors; adjusted R² penalizes; lecture 24.38% vs 21.67%.",
+  "renderRange": [
+   994.37,
+   1031.67
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 994.37,
+    "title": "Raw R² never drops when you add a predictor"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 1006.3,
+    "title": "Adjusted R² penalizes extra predictors"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 1009.57,
+    "title": "Lecture: $R^2 \\approx 24.38\\%$ vs adjusted $\\approx 21.67\\%$"
+   },
+   {
+    "sentence": "p6.4",
+    "at": 1019.03,
+    "title": "Don't cheer every tiny R² increase"
+   },
+   {
+    "sentence": "p6.5",
+    "at": 1025.33,
+    "title": "Also check adjusted R², clarity, assumptions, the question"
+   }
+  ],
+  "math": [
+   {
+    "id": "c06m4",
+    "sourceLine": 170,
+    "appearsAt": 1009.83,
+    "raw": "`R^2_{\\mathrm{full}}\\approx0.2438`, `R^2_{\\mathrm{adjusted}}\\approx0.2167` (lecture's more complex example)"
+   }
+  ],
+  "estimatedDurationSeconds": 37.3
+ },
+ {
+  "id": "c07-dummy",
+  "chapter": 7,
+  "paragraphs": [
+   "c07p1",
+   "c07p2"
+  ],
+  "tag": "concept",
+  "description": "Indicator (dummy) variables; k levels → k−1 indicators; reference category.",
+  "renderRange": [
+   1033.27,
+   1080.3
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 1033.27,
+    "title": "A categorical predictor: turf or grass"
+   },
+   {
+    "sentence": "p1.3",
+    "at": 1039.87,
+    "title": "Categories → indicator (dummy) variables"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 1049.3,
+    "title": "0 = reference · 1 = category compared"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 1056.73,
+    "title": "k levels → k − 1 indicators"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 1063.23,
+    "title": "The missing level = reference category"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 1074.9,
+    "title": "All indicators 0 → the reference"
+   }
+  ],
+  "math": [
+   {
+    "id": "c07m1",
+    "sourceLine": 195,
+    "appearsAt": 1049.57,
+    "raw": "`D=\\begin{cases}1&\\text{category of interest}\\\\0&\\text{reference}\\end{cases}`"
+   },
+   {
+    "id": "c07m2",
+    "sourceLine": 196,
+    "appearsAt": 1057,
+    "raw": "`k\\text{ levels}\\Rightarrow k-1\\text{ indicators}`"
+   }
+  ],
+  "estimatedDurationSeconds": 47.03
+ },
+ {
+  "id": "c07-airbnb",
+  "chapter": 7,
+  "paragraphs": [
+   "c07p3",
+   "c07p4"
+  ],
+  "tag": "review",
+  "description": "Course R-review Airbnb price model: Bronx entire home reference; toggle Manhattan +87.45.",
+  "renderRange": [
+   1080.3,
+   1165.93
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 1080.3,
+    "title": "Course R review (historical fitted model — not live prices)"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 1085.53,
+    "title": "Intercept 139.63"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 1092,
+    "title": "Neighborhoods vs Bronx (reference)"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 1107.77,
+    "title": "Room types vs entire home (reference)"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 1118.7,
+    "title": "Reviews −0.3057 · availability +0.18 (others held)"
+   },
+   {
+    "sentence": "p4.1",
+    "at": 1130,
+    "title": "Bronx, entire home?"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 1133.73,
+    "title": "All indicators = 0"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 1139.4,
+    "title": "$\\widehat{\\text{price}} = 139.63 - 0.3057R + 0.18A$"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 1150.97,
+    "title": "Same listing in Manhattan?"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 1154.97,
+    "title": "Manhattan indicator → 1"
+   },
+   {
+    "sentence": "p4.6",
+    "at": 1157.17,
+    "title": "139.63 + 87.45 = 227.08"
+   },
+   {
+    "sentence": "p4.7",
+    "at": 1160.3,
+    "title": "From R output to an equation"
+   }
+  ],
+  "math": [
+   {
+    "id": "c07m3",
+    "sourceLine": 197,
+    "appearsAt": 1085.8,
+    "raw": "Course R-review fitted price formula: `\\widehat{\\mathrm{price}}=139.63+32.84B+87.45M+13.23Q+7.88S-110.8P-143.89H-0.3057R+0.18A`"
+   },
+   {
+    "id": "c07m6",
+    "sourceLine": 200,
+    "appearsAt": 1118.97,
+    "raw": "Legend: `B/M/Q/S` = neighborhood indicators; `P/H` = private/shared room; `R` = reviews; `A` = availability."
+   },
+   {
+    "id": "c07m4",
+    "sourceLine": 198,
+    "appearsAt": 1139.67,
+    "raw": "Bronx entire home: `B=M=Q=S=P=H=0\\Rightarrow\\widehat{\\mathrm{price}}=139.63-0.3057R+0.18A`"
+   },
+   {
+    "id": "c07m5",
+    "sourceLine": 199,
+    "appearsAt": 1157.43,
+    "raw": "Manhattan entire home: `M=1;\\;B=Q=S=P=H=0\\Rightarrow\\widehat{\\mathrm{price}}=227.08-0.3057R+0.18A`"
+   }
+  ],
+  "estimatedDurationSeconds": 85.63
+ },
+ {
+  "id": "c07-routine",
+  "chapter": 7,
+  "paragraphs": [
+   "c07p5",
+   "c07p6"
+  ],
+  "tag": "exam",
+  "description": "Soccer turf coefficient interpretation; exam routine for categorical equations.",
+  "renderRange": [
+   1165.93,
+   1211.03
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 1165.93,
+    "title": "Turf indicator (invented model)"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 1171.53,
+    "title": "Coefficient = grass vs turf difference, others fixed"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 1182.5,
+    "title": "Not “the average shot speed on grass”"
+   },
+   {
+    "sentence": "p6.1",
+    "at": 1190.3,
+    "title": "Exam routine"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 1204.77,
+    "title": "Never add two mutually exclusive indicators for one observation"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 45.1
+ },
+ {
+  "id": "c08-concept",
+  "chapter": 8,
+  "paragraphs": [
+   "c08p1",
+   "c08p2"
+  ],
+  "tag": "soccer",
+  "description": "Interaction concept; x + group (parallel) vs x * group (different slopes); D = 0/1 cases.",
+  "renderRange": [
+   1212.63,
+   1272.3
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 1212.63,
+    "title": "Interaction: one effect depends on another predictor"
+   },
+   {
+    "sentence": "p1.3",
+    "at": 1220.47,
+    "title": "Beginners improve a lot, experienced players a little"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 1231.97,
+    "title": "Separate slopes by experience"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 1235.57,
+    "title": "x + group → additive: parallel lines"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 1239.73,
+    "title": "x * group → main effects + interaction"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 1248.4,
+    "title": "Intercept + slope·x + group + interaction·x·group"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 1258.43,
+    "title": "Beginners (D = 0): group terms vanish"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 1262.43,
+    "title": "Experienced (D = 1): intercept AND slope change"
+   }
+  ],
+  "math": [
+   {
+    "id": "c08m1",
+    "sourceLine": 223,
+    "appearsAt": 1248.67,
+    "raw": "With `D\\in\\{0,1\\}`: `\\hat y=b_0+b_1x+b_2D+b_3(xD)`"
+   },
+   {
+    "id": "c08m2",
+    "sourceLine": 224,
+    "appearsAt": 1258.7,
+    "raw": "`D=0:\\hat y=b_0+b_1x`; `D=1:\\hat y=(b_0+b_2)+(b_1+b_3)x`"
+   }
+  ],
+  "estimatedDurationSeconds": 59.67
+ },
+ {
+  "id": "c08-soccer",
+  "chapter": 8,
+  "paragraphs": [
+   "c08p3"
+  ],
+  "tag": "soccer",
+  "description": "Made-up interaction model: beginner slope −0.02, experienced slope −0.005.",
+  "renderRange": [
+   1272.3,
+   1313.4
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 1272.3,
+    "title": "Made-up model with an interaction"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 1290.9,
+    "title": "Beginners: slope −0.02 s per hour"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 1295.73,
+    "title": "Experienced: −0.02 + 0.015 = −0.005 s per hour"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 1310.07,
+    "title": "Both improve — at different rates"
+   }
+  ],
+  "math": [
+   {
+    "id": "c08m3",
+    "sourceLine": 225,
+    "appearsAt": 1272.6,
+    "raw": "Soccer analogy (invented): `\\widehat{RT}=0.50-0.02h+0.04D+0.015hD`"
+   },
+   {
+    "id": "c08m4",
+    "sourceLine": 226,
+    "appearsAt": 1296,
+    "raw": "`b_{h\\mid D=0}=-0.02`; `b_{h\\mid D=1}=-0.02+0.015=-0.005`"
+   }
+  ],
+  "estimatedDurationSeconds": 41.1
+ },
+ {
+  "id": "c08-salary",
+  "chapter": 8,
+  "paragraphs": [
+   "c08p4",
+   "c08p5"
+  ],
+  "tag": "review",
+  "description": "Course R-review salary interaction model: E=4, X=2 → 3466.673; residual +33.327; marginal slope 149.52 − 6.175X.",
+  "renderRange": [
+   1313.4,
+   1396.07
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 1313.4,
+    "title": "Course R review: salary with an interaction"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 1335.87,
+    "title": "E = 4, X = 2 → 3466.673"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 1345.17,
+    "title": "Actual 3500 → residual +33.327"
+   },
+   {
+    "sentence": "p5.1",
+    "at": 1357.43,
+    "title": "No single “education effect”"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 1367.3,
+    "title": "Education slope = 149.52 − 6.175 × experience"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 1379.73,
+    "title": "Nonparallel lines = slopes differ"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 1389,
+    "title": "Judge the population interaction by its p-value"
+   }
+  ],
+  "math": [
+   {
+    "id": "c08m5",
+    "sourceLine": 227,
+    "appearsAt": 1313.7,
+    "raw": "Supplied R review: `\\widehat{\\mathrm{Salary}}=2841.525+149.52E+38.234X-6.175EX`"
+   },
+   {
+    "id": "c08m6",
+    "sourceLine": 228,
+    "appearsAt": 1345.43,
+    "raw": "`E=4,X=2:\\hat y=3466.673`; `e=3500-3466.673=+33.327`"
+   }
+  ],
+  "estimatedDurationSeconds": 82.67
+ },
+ {
+  "id": "c09-why",
+  "chapter": 9,
+  "paragraphs": [
+   "c09p1",
+   "c09p2"
+  ],
+  "tag": "concept",
+  "description": "Straight line escapes 0–1; logistic transform of eta gives a bounded S-curve.",
+  "renderRange": [
+   1397.67,
+   1461.53
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 1397.67,
+    "title": "Save or no save: a category"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 1409.77,
+    "title": "A straight line can give −20% or 130%"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 1417.77,
+    "title": "Logistic regression fixes that"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 1421.03,
+    "title": "Start with a linear expression: eta (η)"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 1431.7,
+    "title": "η is on the log-odds scale"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 1433.53,
+    "title": "Transform: $p = e^{\\eta}/(1+e^{\\eta})$"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 1442.43,
+    "title": "The S-shaped curve stays between 0 and 1"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 1444.73,
+    "title": "Positive coefficient → probability rises with x (others fixed)"
+   }
+  ],
+  "math": [
+   {
+    "id": "c09m1",
+    "sourceLine": 253,
+    "appearsAt": 1421.3,
+    "raw": "`\\eta=b_0+b_1x_1+\\cdots+b_px_p`"
+   },
+   {
+    "id": "c09m2",
+    "sourceLine": 254,
+    "appearsAt": 1433.8,
+    "raw": "`p=P(Y=\\mathrm{target}\\mid x)=\\frac{e^\\eta}{1+e^\\eta}=\\frac1{1+e^{-\\eta}}`"
+   }
+  ],
+  "estimatedDurationSeconds": 63.87
+ },
+ {
+  "id": "c09-soccer",
+  "chapter": 9,
+  "paragraphs": [
+   "c09p3"
+  ],
+  "tag": "soccer",
+  "description": "Invented eta = −2 + 0.5h: h=4 → 0.5; h=6 → 0.731.",
+  "renderRange": [
+   1461.53,
+   1499.17
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 1461.53,
+    "title": "Invented: $\\eta = -2 + 0.5h$"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 1470.77,
+    "title": "h = 4: η = 0 → p = 0.5"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 1479.03,
+    "title": "50% modeled save probability"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 1485.47,
+    "title": "h = 6: η = 1 → p ≈ 0.731"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 1494.47,
+    "title": "Illustration only — not real goalkeepers"
+   }
+  ],
+  "math": [
+   {
+    "id": "c09m4",
+    "sourceLine": 256,
+    "appearsAt": 1471.03,
+    "raw": "Invented soccer: `\\eta=-2+0.5h`; at `h=4`, `\\eta=0\\Rightarrow p=0.5`; at `h=6`, `\\eta=1\\Rightarrow p\\approx0.7311`"
+   }
+  ],
+  "estimatedDurationSeconds": 37.63
+ },
+ {
+  "id": "c09-glm",
+  "chapter": 9,
+  "paragraphs": [
+   "c09p4",
+   "c09p5"
+  ],
+  "tag": "soccer",
+  "description": "glm(..., family = binomial); which level is modeled; 1 − p; log-odds, not percentage points; odds ratio.",
+  "renderRange": [
+   1499.17,
+   1569.23
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 1499.17,
+    "title": "Fitting it in R"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 1504.8,
+    "title": "R models the LAST factor level"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 1519.5,
+    "title": "Check which outcome is the “success”"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 1522.67,
+    "title": "P(no save) = 1 − 0.73 = 0.27"
+   },
+   {
+    "sentence": "p5.1",
+    "at": 1534.2,
+    "title": "Coefficients are log-odds"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 1537.67,
+    "title": "+0.5 ≠ +50 percentage points"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 1545.2,
+    "title": "Sign gives direction; plug in for exact probabilities"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 1557.33,
+    "title": "$e^{b_1}$ = odds multiplier (ratio of odds)"
+   }
+  ],
+  "math": [
+   {
+    "id": "c09m6",
+    "sourceLine": 258,
+    "appearsAt": 1499.47,
+    "raw": "R code visual: `glm(outcome ~ predictor, data = ..., family = binomial)`"
+   },
+   {
+    "id": "c09m3",
+    "sourceLine": 255,
+    "appearsAt": 1522.93,
+    "raw": "`P(Y=\\mathrm{other})=1-p`"
+   },
+   {
+    "id": "c09m5",
+    "sourceLine": 257,
+    "appearsAt": 1557.6,
+    "raw": "`\\mathrm{odds}=p/(1-p)`; one-unit odds ratio `\\mathrm{OR}=e^{b_1}`"
+   }
+  ],
+  "estimatedDurationSeconds": 70.07
+ },
+ {
+  "id": "c09-history",
+  "chapter": 9,
+  "paragraphs": [
+   "c09p6"
+  ],
+  "tag": "professor",
+  "description": "Salary-and-gender lecture logistic example: historical dataset, not causal.",
+  "renderRange": [
+   1569.23,
+   1595.8
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 1569.23,
+    "title": "Lecture: logistic regression on a salary dataset"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 1578.87,
+    "title": "Historical data — not proof of causal effects"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 1583.77,
+    "title": "What we practice"
+   },
+   {
+    "sentence": "p6.4",
+    "at": 1591.03,
+    "title": "Same idea in the Final Review R code"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 26.57
+ },
+ {
+  "id": "c10-matrix",
+  "chapter": 10,
+  "paragraphs": [
+   "c10p1",
+   "c10p2"
+  ],
+  "tag": "concept",
+  "description": "0.5 cutoff; confusion matrix; diagonal = correct; accuracy and misclassification.",
+  "renderRange": [
+   1597.4,
+   1651.27
+  ],
+  "beats": [
+   {
+    "sentence": "p1.1",
+    "at": 1597.4,
+    "title": "Probability → predicted category"
+   },
+   {
+    "sentence": "p1.2",
+    "at": 1602.47,
+    "title": "Cutoff 0.5: p ≥ 0.5 → predict the target"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 1618.2,
+    "title": "Confusion matrix"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 1623.23,
+    "title": "Rows: actual · columns: predicted"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 1629.67,
+    "title": "Diagonal = correct"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 1634.8,
+    "title": "Off-diagonal = mistakes"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 1637.2,
+    "title": "Accuracy = diagonal ÷ total"
+   },
+   {
+    "sentence": "p2.7",
+    "at": 1643.73,
+    "title": "Misclassification = 1 − accuracy"
+   }
+  ],
+  "math": [
+   {
+    "id": "c10m5",
+    "sourceLine": 286,
+    "appearsAt": 1602.73,
+    "raw": "Classify target if `p\\ge0.5` (for the supplied cutoff)"
+   },
+   {
+    "id": "c10m1",
+    "sourceLine": 282,
+    "appearsAt": 1637.47,
+    "raw": "`\\mathrm{Accuracy}=\\frac{TP+TN}{TP+TN+FP+FN}`"
+   },
+   {
+    "id": "c10m2",
+    "sourceLine": 283,
+    "appearsAt": 1644,
+    "raw": "`\\mathrm{Misclassification}=1-\\mathrm{Accuracy}=\\frac{FP+FN}{N}`"
+   }
+  ],
+  "estimatedDurationSeconds": 53.87
+ },
+ {
+  "id": "c10-course",
+  "chapter": 10,
+  "paragraphs": [
+   "c10p3"
+  ],
+  "tag": "review",
+  "description": "Course R review counts: (51+15)/93 = 70.97% accuracy; 27/93 = 29.03%; naïve 61/93 = 65.59%.",
+  "renderRange": [
+   1651.27,
+   1696.33
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 1651.27,
+    "title": "Course R review: logistic classification"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 1655.33,
+    "title": "51 + 15 = 66 correct of 93"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 1665.1,
+    "title": "Accuracy 66/93 ≈ 70.97%"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 1672.57,
+    "title": "Misclassification 27/93 ≈ 29.03%"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 1679.73,
+    "title": "Naïve: always the majority class → 61/93 ≈ 65.59%"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 1689.63,
+    "title": "Model beats the majority-class guess here"
+   }
+  ],
+  "math": [
+   {
+    "id": "c10m3",
+    "sourceLine": 284,
+    "appearsAt": 1665.37,
+    "raw": "Course R review: `\\frac{51+15}{93}=\\frac{66}{93}\\approx70.97\\%`"
+   },
+   {
+    "id": "c10m4",
+    "sourceLine": 285,
+    "appearsAt": 1672.83,
+    "raw": "`\\frac{27}{93}\\approx29.03\\%`; naïve baseline `\\frac{61}{93}\\approx65.59\\%`"
+   }
+  ],
+  "estimatedDurationSeconds": 45.07
+ },
+ {
+  "id": "c10-traps",
+  "chapter": 10,
+  "paragraphs": [
+   "c10p4",
+   "c10p5"
+  ],
+  "tag": "exam",
+  "description": "Accuracy ≠ R²; rare-class warning (95 misses / 5 saves).",
+  "renderRange": [
+   1696.33,
+   1746.17
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 1696.33,
+    "title": "Accuracy is not R-squared"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 1698.27,
+    "title": "Accuracy: how often was the category right?"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 1705.8,
+    "title": "R²: how much numerical variation is accounted for?"
+   },
+   {
+    "sentence": "p5.1",
+    "at": 1716.63,
+    "title": "Accuracy misleads when a class is rare"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 1719.93,
+    "title": "95 misses, 5 saves: “always miss” = 95% accurate"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 1730.3,
+    "title": "Look at which group is being missed"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 1734.53,
+    "title": "Know: accuracy · misclassification · other-category probability"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 49.83
+ },
+ {
+  "id": "c11-design",
+  "chapter": 11,
+  "paragraphs": [
+   "c11p1",
+   "c11p2"
+  ],
+  "tag": "soccer",
+  "description": "Three-method soccer experiment: factor, levels, response; one-way ANOVA hypotheses.",
+  "renderRange": [
+   1747.77,
+   1802.17
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 1747.77,
+    "title": "Random assignment to three training methods"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 1769.67,
+    "title": "Factor = training method"
+   },
+   {
+    "sentence": "p1.5",
+    "at": 1771.43,
+    "title": "Levels = the three methods"
+   },
+   {
+    "sentence": "p1.6",
+    "at": 1773.6,
+    "title": "Response = reaction time"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 1780.4,
+    "title": "Many separate tests get messy"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 1785.47,
+    "title": "One-way ANOVA: are all means equal?"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 1793.13,
+    "title": "$H_0$: all equal · $H_a$: at least one differs"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 1797.53,
+    "title": "It does NOT claim every pair differs"
+   }
+  ],
+  "math": [
+   {
+    "id": "c11m1",
+    "sourceLine": 312,
+    "appearsAt": 1793.4,
+    "raw": "`H_0:\\mu_1=\\mu_2=\\cdots=\\mu_k`; `H_a:\\text{at least one mean differs}`"
+   }
+  ],
+  "estimatedDurationSeconds": 54.4
+ },
+ {
+  "id": "c11-variation",
+  "chapter": 11,
+  "paragraphs": [
+   "c11p3"
+  ],
+  "tag": "soccer",
+  "description": "Between-group vs within-group variation; F = MSG/MSE.",
+  "renderRange": [
+   1802.17,
+   1835.8
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 1802.17,
+    "title": "Two kinds of variation"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 1805.33,
+    "title": "Between groups: how far apart are the means?"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 1809.9,
+    "title": "Within groups: spread inside each group"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 1814.77,
+    "title": "Means far apart + tight groups → the factor matters"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 1821.23,
+    "title": "F = MSG ÷ MSE"
+   },
+   {
+    "sentence": "p3.7",
+    "at": 1829.6,
+    "title": "Big F → small p → evidence against equal means"
+   }
+  ],
+  "math": [
+   {
+    "id": "c11m2",
+    "sourceLine": 313,
+    "appearsAt": 1821.5,
+    "raw": "`F=\\frac{\\mathrm{MSG}}{\\mathrm{MSE}}` (large F → evidence against equal group means)"
+   }
+  ],
+  "estimatedDurationSeconds": 33.63
+ },
+ {
+  "id": "c11-concrete",
+  "chapter": 11,
+  "paragraphs": [
+   "c11p4",
+   "c11p5"
+  ],
+  "tag": "professor",
+  "description": "Professor's concrete-strength example: means 49/41/33; SSG 384, MSG 192, SSE 6, MSE 1, F 192, df (2,6), p ≈ 3.64e-6.",
+  "renderRange": [
+   1835.8,
+   1918.03
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 1835.8,
+    "title": "Professor's concrete-strength example (for understanding)"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 1847.27,
+    "title": "Ratio A: 48, 50, 49 → mean 49"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 1852.9,
+    "title": "Ratio B: 41, 40, 42 → mean 41"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 1857.13,
+    "title": "Ratio C: 32, 34, 33 → mean 33"
+   },
+   {
+    "sentence": "p4.6",
+    "at": 1861.9,
+    "title": "Tight groups, far-apart means"
+   },
+   {
+    "sentence": "p4.7",
+    "at": 1870.53,
+    "title": "Grand mean 41"
+   },
+   {
+    "sentence": "p5.1",
+    "at": 1872.67,
+    "title": "SSG = 384, MSG = 192"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 1882.4,
+    "title": "SSE = 6, MSE = 1"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 1887.07,
+    "title": "F = 192 / 1 = 192"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 1893.3,
+    "title": "df = (2, 6)"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 1896.63,
+    "title": "p ≈ 0.00000364"
+   },
+   {
+    "sentence": "p5.6",
+    "at": 1903.03,
+    "title": "Reject equal means at α = 0.05"
+   },
+   {
+    "sentence": "p5.8",
+    "at": 1913.3,
+    "title": "ANOVA alone does not say which pair differs"
+   }
+  ],
+  "math": [
+   {
+    "id": "c11m3",
+    "sourceLine": 314,
+    "appearsAt": 1862.17,
+    "raw": "Professor: `\\bar y_A=49,\\quad\\bar y_B=41,\\quad\\bar y_C=33,\\quad\\bar y_{\\cdot\\cdot}=41`"
+   },
+   {
+    "id": "c11m4",
+    "sourceLine": 315,
+    "appearsAt": 1882.67,
+    "raw": "`\\mathrm{SSG}=384`; `\\mathrm{MSG}=192`; `\\mathrm{SSE}=6`; `\\mathrm{MSE}=1`"
+   },
+   {
+    "id": "c11m5",
+    "sourceLine": 316,
+    "appearsAt": 1896.9,
+    "raw": "`F=192,\\quad(df_1,df_2)=(2,6),\\quad p\\approx3.64133\\times10^{-6}`"
+   }
+  ],
+  "estimatedDurationSeconds": 82.23
+ },
+ {
+  "id": "c11-output",
+  "chapter": 11,
+  "paragraphs": [
+   "c11p6"
+  ],
+  "tag": "exam",
+  "description": "Exam emphasis: read the ANOVA factor row, F and Pr(>F); no hand arithmetic on the final.",
+  "renderRange": [
+   1918.03,
+   1940.73
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 1918.03,
+    "title": "Professor: ANOVA calculations are NOT required on the final"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 1925.83,
+    "title": "Read the factor row: F and Pr(>F) → compare with α → conclude in context"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 1936.63,
+    "title": "The arithmetic was only to understand the logic"
+   }
+  ],
+  "math": [
+   {
+    "id": "c11m6",
+    "sourceLine": 317,
+    "appearsAt": 1918.33,
+    "raw": "Exam emphasis banner: `\\text{ANOVA: interpret R output; no hand arithmetic on the final}`"
+   }
+  ],
+  "estimatedDurationSeconds": 22.7
+ },
+ {
+  "id": "c12-tukey",
+  "chapter": 12,
+  "paragraphs": [
+   "c12p1",
+   "c12p2"
+  ],
+  "tag": "soccer",
+  "description": "Tukey HSD intervals (hypothetical): diff, lwr, upr, p adj; interval excluding 0 → pair differs; sign follows order.",
+  "renderRange": [
+   1942.33,
+   2001.7
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 1942.33,
+    "title": "Which methods differ?"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 1951.77,
+    "title": "Tukey HSD: pairwise comparisons, adjusted"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 1962.2,
+    "title": "Columns: diff · lwr · upr · p adj"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 1967.23,
+    "title": "diff = signed difference, in the order shown"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 1972.63,
+    "title": "lwr / upr = interval for that difference"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 1981.6,
+    "title": "p adj < α → that pair differs"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 1986.5,
+    "title": "Interval excludes 0 → pair differs"
+   },
+   {
+    "sentence": "p2.7",
+    "at": 1995.27,
+    "title": "Sign tells which mean is higher"
+   }
+  ],
+  "math": [
+   {
+    "id": "c12m1",
+    "sourceLine": 343,
+    "appearsAt": 1967.5,
+    "raw": "Tukey: `\\mathrm{diff}=\\bar y_A-\\bar y_B`; pair significant if `p_{\\mathrm{adj}}<\\alpha` or CI excludes 0"
+   }
+  ],
+  "estimatedDurationSeconds": 59.37
+ },
+ {
+  "id": "c12-twoway",
+  "chapter": 12,
+  "paragraphs": [
+   "c12p3",
+   "c12p4"
+  ],
+  "tag": "soccer",
+  "description": "Two-way factorial design: three questions; interaction plot parallel then nonparallel.",
+  "renderRange": [
+   2001.7,
+   2051.83
+  ],
+  "beats": [
+   {
+    "sentence": "p3.2",
+    "at": 2001.7,
+    "title": "Method AND experience"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 2009.4,
+    "title": "Two categorical factors: two-way ANOVA"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 2017.93,
+    "title": "Q1: does method matter?"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 2020.5,
+    "title": "Q2: does experience matter?"
+   },
+   {
+    "sentence": "p3.7",
+    "at": 2023.2,
+    "title": "Q3: does the method effect DEPEND on experience?"
+   },
+   {
+    "sentence": "p4.1",
+    "at": 2027.53,
+    "title": "Q3 is the interaction"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 2038.73,
+    "title": "Interaction → lines not parallel"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 2042.47,
+    "title": "Parallel ≈ stable difference · crossing / diverging → possible interaction"
+   }
+  ],
+  "math": [
+   {
+    "id": "c12m3",
+    "sourceLine": 345,
+    "appearsAt": 2016.33,
+    "raw": "Three tests: Factor A, Factor B, Interaction A×B"
+   },
+   {
+    "id": "c12m4",
+    "sourceLine": 346,
+    "appearsAt": 2042.73,
+    "raw": "Interaction cues: parallel ≈ little interaction; crossing/nonparallel → possible interaction, assess p-value"
+   }
+  ],
+  "estimatedDurationSeconds": 50.13
+ },
+ {
+  "id": "c12-output",
+  "chapter": 12,
+  "paragraphs": [
+   "c12p5",
+   "c12p6"
+  ],
+  "tag": "exam",
+  "description": "Two-way ANOVA output (hypothetical): read factor A, factor B and the A:B interaction rows separately.",
+  "renderRange": [
+   2051.83,
+   2110.67
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 2051.83,
+    "title": "Lecture factors: gender, year in school · review: GPA, birth order, loans"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 2061.53,
+    "title": "Read each row separately"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 2069.13,
+    "title": "One significant p doesn't make the others significant"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 2074.23,
+    "title": "Significant interaction → effect of one factor varies"
+   },
+   {
+    "sentence": "p6.1",
+    "at": 2082.97,
+    "title": "Two-way calculations: outside the scope"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 2095.53,
+    "title": "Colon “:” = interaction term"
+   },
+   {
+    "sentence": "p6.4",
+    "at": 2103.13,
+    "title": "A term can be insignificant while others are significant"
+   },
+   {
+    "sentence": "p6.5",
+    "at": 2108.7,
+    "title": "Work one row at a time"
+   }
+  ],
+  "math": [
+   {
+    "id": "c12m2",
+    "sourceLine": 344,
+    "appearsAt": 2095.8,
+    "raw": "Two-way terms: `\\mathrm{Response}\\sim A+B+A:B` (equivalent to `A*B`)"
+   }
+  ],
+  "estimatedDurationSeconds": 58.83
+ },
+ {
+  "id": "c13-intro",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p1",
+   "c13p2"
+  ],
+  "tag": "soccer",
+  "description": "Process monitored over time; control chart with center line and ±1/2/3σ zones; control vs spec limits.",
+  "renderRange": [
+   2112.27,
+   2171.93
+  ],
+  "beats": [
+   {
+    "sentence": "p1.3",
+    "at": 2112.27,
+    "title": "Daily average reaction time (hypothetical)"
+   },
+   {
+    "sentence": "p1.4",
+    "at": 2123.63,
+    "title": "Small fluctuations are normal"
+   },
+   {
+    "sentence": "p1.7",
+    "at": 2136.27,
+    "title": "Statistical process control"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 2139.43,
+    "title": "Control chart: results in time order"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 2142.17,
+    "title": "Center line = expected process mean"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 2145.47,
+    "title": "Bands at 1, 2, 3 standard deviations"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 2151.73,
+    "title": "±3σ = upper / lower control limits"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 2156.47,
+    "title": "Control limits ≠ specification limits"
+   },
+   {
+    "sentence": "p2.6",
+    "at": 2162.77,
+    "title": "Inside 3σ is not automatically “in control”"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 59.67
+ },
+ {
+  "id": "c13-setup",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p3"
+  ],
+  "tag": "soccer",
+  "description": "Teaching chart: CL 0.40, σ 0.02; zone boundaries; apply rules in time order.",
+  "renderRange": [
+   2171.93,
+   2205.43
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 2171.93,
+    "title": "The four Western Electric rules"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 2177.27,
+    "title": "CL 0.40 s · σ 0.02 s (teaching analogy)"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 2187.9,
+    "title": "±1σ: 0.38 and 0.42"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 2192.3,
+    "title": "±2σ: 0.36 and 0.44"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 2196.9,
+    "title": "±3σ: 0.34 and 0.46"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 2201.2,
+    "title": "Apply the rules IN TIME ORDER"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m3",
+    "sourceLine": 381,
+    "appearsAt": 2177.53,
+    "raw": "Soccer analogy: `\\mathrm{CL}=0.40`, `\\sigma=0.02`; zones `\\pm1\\sigma=0.38,0.42`; `\\pm2\\sigma=0.36,0.44`; `\\pm3\\sigma=0.34,0.46`"
+   }
+  ],
+  "estimatedDurationSeconds": 33.5
+ },
+ {
+  "id": "c13-rule1",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p4"
+  ],
+  "tag": "soccer",
+  "description": "Rule 1: one point (0.47) beyond 3σ (0.46).",
+  "renderRange": [
+   2205.43,
+   2219
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 2205.43,
+    "title": "Rule 1: any single point beyond 3σ"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 2209.37,
+    "title": "0.47 > 0.46 (upper limit)"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 2217.3,
+    "title": "One point is enough"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m4",
+    "sourceLine": 382,
+    "appearsAt": 2205.73,
+    "raw": "WE1: `1\\text{ point beyond }3\\sigma`"
+   }
+  ],
+  "estimatedDurationSeconds": 13.57
+ },
+ {
+  "id": "c13-rule2",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p5"
+  ],
+  "tag": "soccer",
+  "description": "Rule 2: 2 of 3 consecutive beyond 2σ on the same side (0.445, 0.415, 0.451); opposite sides do not count.",
+  "renderRange": [
+   2219,
+   2247.43
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 2219,
+    "title": "Rule 2: 2 of any 3 consecutive beyond 2σ, SAME side"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 2226.47,
+    "title": "0.445, 0.415, 0.451"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 2235.27,
+    "title": "1st and 3rd beyond 0.44 · middle isn't"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 2240.63,
+    "title": "→ Rule 2"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 2242.2,
+    "title": "Opposite sides do NOT count"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m5",
+    "sourceLine": 383,
+    "appearsAt": 2219.3,
+    "raw": "WE2: `2\\text{ of }3\\text{ beyond }2\\sigma\\text{ on same side}`"
+   }
+  ],
+  "estimatedDurationSeconds": 28.43
+ },
+ {
+  "id": "c13-rule3",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p6"
+  ],
+  "tag": "soccer",
+  "description": "Rule 3: 4 of 5 consecutive beyond 1σ on the same side (0.425, 0.429, 0.416, 0.431, 0.427).",
+  "renderRange": [
+   2247.43,
+   2272.33
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 2247.43,
+    "title": "Rule 3: 4 of any 5 consecutive beyond 1σ, SAME side"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 2254.33,
+    "title": "0.425, 0.429, 0.416, 0.431, 0.427"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 2265.63,
+    "title": "Four exceed 0.42"
+   },
+   {
+    "sentence": "p6.4",
+    "at": 2270.37,
+    "title": "→ Rule 3"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m6",
+    "sourceLine": 384,
+    "appearsAt": 2247.73,
+    "raw": "WE3: `4\\text{ of }5\\text{ beyond }1\\sigma\\text{ on same side}`"
+   }
+  ],
+  "estimatedDurationSeconds": 24.9
+ },
+ {
+  "id": "c13-rule4",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p7"
+  ],
+  "tag": "soccer",
+  "description": "Rule 4: eight consecutive on the same side of the center, all within limits; mirror below.",
+  "renderRange": [
+   2272.33,
+   2293.87
+  ],
+  "beats": [
+   {
+    "sentence": "p7.1",
+    "at": 2272.33,
+    "title": "Rule 4: 8 consecutive on the SAME side of CL"
+   },
+   {
+    "sentence": "p7.2",
+    "at": 2277.73,
+    "title": "Just above 0.40 — none outside 3σ"
+   },
+   {
+    "sentence": "p7.3",
+    "at": 2283.9,
+    "title": "A long one-sided run is unusual for a stable process"
+   },
+   {
+    "sentence": "p7.4",
+    "at": 2290.8,
+    "title": "Same idea below the center line"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m7",
+    "sourceLine": 385,
+    "appearsAt": 2272.63,
+    "raw": "WE4: `8\\text{ consecutive on same side of CL}`"
+   }
+  ],
+  "estimatedDurationSeconds": 21.53
+ },
+ {
+  "id": "c13-order",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p8"
+  ],
+  "tag": "concept",
+  "description": "Consecutive windows; strictly beyond; a signal means investigate.",
+  "renderRange": [
+   2293.87,
+   2321.8
+  ],
+  "beats": [
+   {
+    "sentence": "p8.1",
+    "at": 2293.87,
+    "title": "Order matters"
+   },
+   {
+    "sentence": "p8.2",
+    "at": 2296.1,
+    "title": "Consecutive windows in time — not any points you pick"
+   },
+   {
+    "sentence": "p8.3",
+    "at": 2304.17,
+    "title": "Strictly beyond: exactly on a boundary doesn't count"
+   },
+   {
+    "sentence": "p8.4",
+    "at": 2311.23,
+    "title": "Signal = investigate a nonrandom change, not proof of defects"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 27.93
+ },
+ {
+  "id": "c13-mr",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p9"
+  ],
+  "tag": "soccer",
+  "description": "Moving ranges; σ̂ = MR̄/1.128; CL = mean; limits = mean ± 3σ̂ (small hypothetical example).",
+  "renderRange": [
+   2321.8,
+   2359.23
+  ],
+  "beats": [
+   {
+    "sentence": "p9.1",
+    "at": 2321.8,
+    "title": "Where do the limits come from?"
+   },
+   {
+    "sentence": "p9.2",
+    "at": 2323.83,
+    "title": "Mean of all observations · sigma from moving ranges"
+   },
+   {
+    "sentence": "p9.3",
+    "at": 2331.27,
+    "title": "Moving range = |this − previous|"
+   },
+   {
+    "sentence": "p9.4",
+    "at": 2337.07,
+    "title": "σ̂ = average moving range ÷ 1.128"
+   },
+   {
+    "sentence": "p9.5",
+    "at": 2348.9,
+    "title": "Limits = mean ± 3σ̂ (plus 1σ, 2σ zones)"
+   }
+  ],
+  "math": [
+   {
+    "id": "c13m2",
+    "sourceLine": 380,
+    "appearsAt": 2331.53,
+    "raw": "`\\mathrm{MR}_i=|x_i-x_{i-1}|`, `\\hat\\sigma\\approx\\overline{\\mathrm{MR}}/1.128`"
+   },
+   {
+    "id": "c13m1",
+    "sourceLine": 379,
+    "appearsAt": 2349.17,
+    "raw": "`\\mathrm{CL}=\\bar x`, `\\mathrm{UCL}=\\bar x+3\\hat\\sigma`, `\\mathrm{LCL}=\\bar x-3\\hat\\sigma`"
+   }
+  ],
+  "estimatedDurationSeconds": 37.43
+ },
+ {
+  "id": "c13-checklist",
+  "chapter": 13,
+  "paragraphs": [
+   "c13p10"
+  ],
+  "tag": "exam",
+  "description": "Ordered four-question checklist for naming the violated rule.",
+  "renderRange": [
+   2359.23,
+   2382.37
+  ],
+  "beats": [
+   {
+    "sentence": "p10.1",
+    "at": 2359.23,
+    "title": "Exam: inspect a chart, name the rule"
+   },
+   {
+    "sentence": "p10.2",
+    "at": 2364.33,
+    "title": null
+   },
+   {
+    "sentence": "p10.3",
+    "at": 2370.03,
+    "title": null
+   },
+   {
+    "sentence": "p10.4",
+    "at": 2373.53,
+    "title": null
+   },
+   {
+    "sentence": "p10.5",
+    "at": 2377.1,
+    "title": null
+   },
+   {
+    "sentence": "p10.6",
+    "at": 2379.8,
+    "title": "Make the sequence automatic"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 23.13
+ },
+ {
+  "id": "c14-slr",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p1",
+   "c14p2"
+  ],
+  "tag": "exam",
+  "description": "Name the method first; simple linear regression cues.",
+  "renderRange": [
+   2383.97,
+   2422.7
+  ],
+  "beats": [
+   {
+    "sentence": "p1.2",
+    "at": 2383.97,
+    "title": "Name the method before calculating"
+   },
+   {
+    "sentence": "p2.1",
+    "at": 2395.63,
+    "title": "“Predict numerical college GPA from HSGPA”"
+   },
+   {
+    "sentence": "p2.2",
+    "at": 2401.7,
+    "title": "→ simple linear regression"
+   },
+   {
+    "sentence": "p2.3",
+    "at": 2403.7,
+    "title": "intercept & slope → ŷ → residual"
+   },
+   {
+    "sentence": "p2.4",
+    "at": 2411.83,
+    "title": "“% of variation accounted for?” → R²"
+   },
+   {
+    "sentence": "p2.5",
+    "at": 2416.37,
+    "title": "“Slope differs from zero?” → coefficient p-value"
+   }
+  ],
+  "math": [
+   {
+    "id": "c14m1",
+    "sourceLine": 417,
+    "appearsAt": 2403.97,
+    "raw": "Regression numerical response: `\\hat y=\\beta_0+\\sum_j\\beta_jx_j`"
+   },
+   {
+    "id": "c14m2",
+    "sourceLine": 418,
+    "appearsAt": 2412.1,
+    "raw": "Residual: `e=y-\\hat y`; explained variation: `R^2=1-\\mathrm{SSE}/\\mathrm{SST}`"
+   }
+  ],
+  "estimatedDurationSeconds": 38.73
+ },
+ {
+  "id": "c14-mlr",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p3"
+  ],
+  "tag": "exam",
+  "description": "Multiple regression with categories and interactions: exam steps.",
+  "renderRange": [
+   2422.7,
+   2449.63
+  ],
+  "beats": [
+   {
+    "sentence": "p3.1",
+    "at": 2422.7,
+    "title": "“Price from reviews, location, room type”"
+   },
+   {
+    "sentence": "p3.2",
+    "at": 2427.87,
+    "title": "→ multiple linear regression"
+   },
+   {
+    "sentence": "p3.3",
+    "at": 2430.1,
+    "title": "Translate R coefficients into an equation"
+   },
+   {
+    "sentence": "p3.4",
+    "at": 2433.1,
+    "title": "Categories: reference level, 0/1 indicators"
+   },
+   {
+    "sentence": "p3.5",
+    "at": 2437.87,
+    "title": "“Holding the other predictors fixed”"
+   },
+   {
+    "sentence": "p3.6",
+    "at": 2441.97,
+    "title": "Interaction: slope for the specified group"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 26.93
+ },
+ {
+  "id": "c14-logistic",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p4"
+  ],
+  "tag": "exam",
+  "description": "Binary response: logistic steps, 1 − p, accuracy from the diagonal.",
+  "renderRange": [
+   2449.63,
+   2479.2
+  ],
+  "beats": [
+   {
+    "sentence": "p4.1",
+    "at": 2449.63,
+    "title": "“Was the penalty saved: yes or no?”"
+   },
+   {
+    "sentence": "p4.2",
+    "at": 2453.5,
+    "title": "→ binary logistic regression"
+   },
+   {
+    "sentence": "p4.3",
+    "at": 2455.93,
+    "title": "Target level → η → logistic → compare with 0.5"
+   },
+   {
+    "sentence": "p4.4",
+    "at": 2468.9,
+    "title": "Opposite category: 1 − p"
+   },
+   {
+    "sentence": "p4.5",
+    "at": 2473,
+    "title": "Accuracy: diagonal ÷ total"
+   }
+  ],
+  "math": [
+   {
+    "id": "c14m3",
+    "sourceLine": 419,
+    "appearsAt": 2456.2,
+    "raw": "Logistic: `p=1/(1+e^{-\\eta})`; complementary category: `1-p`"
+   },
+   {
+    "id": "c14m4",
+    "sourceLine": 420,
+    "appearsAt": 2473.27,
+    "raw": "Accuracy: `\\frac{\\text{correct diagonal counts}}{N}`"
+   }
+  ],
+  "estimatedDurationSeconds": 29.57
+ },
+ {
+  "id": "c14-anova",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p5"
+  ],
+  "tag": "exam",
+  "description": "Group means: one-way ANOVA output, Tukey for pairs, two-way interaction row.",
+  "renderRange": [
+   2479.2,
+   2508.27
+  ],
+  "beats": [
+   {
+    "sentence": "p5.1",
+    "at": 2479.2,
+    "title": "“Average reaction time across three groups?”"
+   },
+   {
+    "sentence": "p5.2",
+    "at": 2483.83,
+    "title": "→ one-way ANOVA"
+   },
+   {
+    "sentence": "p5.3",
+    "at": 2485.13,
+    "title": "Interpret F and its p-value (no hand sums of squares)"
+   },
+   {
+    "sentence": "p5.4",
+    "at": 2492.33,
+    "title": "Which pairs differ? → Tukey"
+   },
+   {
+    "sentence": "p5.5",
+    "at": 2496.77,
+    "title": "Second factor? → interaction row + plot"
+   }
+  ],
+  "math": [
+   {
+    "id": "c14m5",
+    "sourceLine": 421,
+    "appearsAt": 2485.4,
+    "raw": "One-way ANOVA: `F=\\mathrm{MSG}/\\mathrm{MSE}`; interpret output only"
+   }
+  ],
+  "estimatedDurationSeconds": 29.07
+ },
+ {
+  "id": "c14-control",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p6"
+  ],
+  "tag": "exam",
+  "description": "Process control recognition and the four rules.",
+  "renderRange": [
+   2508.27,
+   2526.37
+  ],
+  "beats": [
+   {
+    "sentence": "p6.1",
+    "at": 2508.27,
+    "title": "Timeline + center line + σ zones → process control"
+   },
+   {
+    "sentence": "p6.2",
+    "at": 2515.9,
+    "title": "Go through the four rules"
+   },
+   {
+    "sentence": "p6.3",
+    "at": 2519.03,
+    "title": "1 extreme · 2 of 3 · 4 of 5 · 8 same side"
+   }
+  ],
+  "math": [
+   {
+    "id": "c14m6",
+    "sourceLine": 422,
+    "appearsAt": 2516.17,
+    "raw": "Western Electric: `1/3\\sigma`, `2\\text{ of }3/2\\sigma`, `4\\text{ of }5/1\\sigma`, `8\\text{ same side}`"
+   }
+  ],
+  "estimatedDurationSeconds": 18.1
+ },
+ {
+  "id": "c14-questions",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p7"
+  ],
+  "tag": "exam",
+  "description": "Match the measurement to the question asked.",
+  "renderRange": [
+   2526.37,
+   2549.77
+  ],
+  "beats": [
+   {
+    "sentence": "p7.1",
+    "at": 2526.37,
+    "title": "Answer the question that was asked"
+   },
+   {
+    "sentence": "p7.2",
+    "at": 2545.63,
+    "title": "Don't answer one question with another's measure"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 23.4
+ },
+ {
+  "id": "c14-close",
+  "chapter": 14,
+  "paragraphs": [
+   "c14p8",
+   "c14p9"
+  ],
+  "tag": "concept",
+  "description": "Revision habit and the final pipeline: question wording → model → equation/output → interpretation.",
+  "renderRange": [
+   2549.77,
+   2582.27
+  ],
+  "beats": [
+   {
+    "sentence": "p8.1",
+    "at": 2549.77,
+    "title": "Revise: hide the explanation, talk through the output"
+   },
+   {
+    "sentence": "p8.3",
+    "at": 2560.8,
+    "title": "Response · predictors · interpretation · conclusion"
+   },
+   {
+    "sentence": "p9.1",
+    "at": 2571,
+    "title": "STAT 251 Exam 3 review"
+   },
+   {
+    "sentence": "p9.2",
+    "at": 2574.43,
+    "title": "A mental map for Modules 7 and 8"
+   }
+  ],
+  "math": [],
+  "estimatedDurationSeconds": 32.5
+ }
+]

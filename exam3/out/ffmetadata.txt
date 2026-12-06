@@ -1,0 +1,92 @@
+;FFMETADATA1
+title=STAT 251 Exam 3 — From Zero to Exam-Ready
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4000
+title=Title
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=4000
+END=127333
+title=Ch 01 — The entire course unit in one idea
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=127333
+END=307133
+title=Ch 02 — Response, predictors, and the basic regression line
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=307133
+END=470067
+title=Ch 03 — Residuals, the least-squares line, and R-squared
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=470067
+END=663800
+title=Ch 04 — Reading the R summary: significance versus useful prediction
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=663800
+END=840467
+title=Ch 05 — Professor's final-exam GPA example, worked slowly
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=840467
+END=1031667
+title=Ch 06 — Multiple linear regression: holding everything else constant
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1031667
+END=1211033
+title=Ch 07 — Categorical predictors and how to build an equation from R
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1211033
+END=1396067
+title=Ch 08 — Interactions: when two predictors work together
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1396067
+END=1595800
+title=Ch 09 — Logistic regression: from a formula to a probability
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1595800
+END=1746167
+title=Ch 10 — Confusion matrices, accuracy, and the naïve classifier
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1746167
+END=1940733
+title=Ch 11 — One-way ANOVA: are the group averages different?
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=1940733
+END=2110667
+title=Ch 12 — Tukey comparisons and two-way ANOVA
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2110667
+END=2382367
+title=Ch 13 — Statistical process control and the Western Electric rules
+
+[CHAPTER]
+TIMEBASE=1/1000
+START=2382367
+END=2584267
+title=Ch 14 — Final-exam practice: identify the tool before touching a formula
