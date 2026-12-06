@@ -297,7 +297,7 @@ export const STORYBOARD: SceneDef[] = [
     props: {
       titles: ["Save % vs drills completed (hypothetical)", "Huge sample: tiny p-value, low R²", "Small sample: informative, but uncertain coefficients", "Read p-value AND R² together"],
       blocks: [
-        { kind: "linear", at: 1, cfg: [{ points: bigWeak, xd: [0, 10], yd: [30, 80], xt: [0, 5, 10], yt: [30, 55, 80], xl: "drills", yl: "save %", b0: 50, b1: 0.6, color: C.soccer, caption: "n = 120: p tiny, R² low" }] },
+        { kind: "linear", at: 0, cfg: [{ points: bigWeak, xd: [0, 10], yd: [30, 80], xt: [0, 5, 10], yt: [30, 55, 80], xl: "drills", yl: "save %", b0: 50, b1: 0.6, color: C.soccer, caption: "n = 120: p tiny, R² low" }] },
         { kind: "linear", at: 2, cfg: [{ points: smallStrong, xd: [0, 10], yd: [30, 80], xt: [0, 5, 10], yt: [30, 55, 80], xl: "drills", yl: "save %", b0: 48, b1: 2.2, color: C.professor, caption: "n = 7: wide standard errors" }] },
       ],
     },
@@ -378,7 +378,7 @@ export const STORYBOARD: SceneDef[] = [
     props: {
       titles: ["Professor's lecture: HSGPA and ACT", "Fitted multiple regression", "Holding ACT fixed: +1 HSGPA → +0.4155", "Holding HSGPA fixed: +1 ACT → +0.0236", "Predict one student", "HSGPA 4, ACT 28: plug in both", "= 3.4356", "Both predictors enter the prediction"],
       blocks: [{ kind: "equation", cfg: [{ size: 42, lines: [
-        T("\\widehat{\\mathrm{GPA}}=1.1128+0.4155(\\mathrm{HSGPA})+0.0236(\\mathrm{ACT})", 1, undefined, C.professor),
+        T("\\widehat{\\mathrm{GPA}}=1.1128+0.4155(\\mathrm{HSGPA})+0.0236(\\mathrm{ACT})", 0, undefined, C.professor),
         T("\\text{ACT fixed: }+1\\;\\mathrm{HSGPA}\\to+0.4155", 2),
         T("\\text{HSGPA fixed: }+1\\;\\mathrm{ACT}\\to+0.0236", 3),
         T("1.1128+0.4155(4)+0.0236(28)", 5),
@@ -510,7 +510,7 @@ export const STORYBOARD: SceneDef[] = [
     beats: ["p1.2", "p1.4", "p1.5", "p2.1", "p2.3", "p2.4", "p2.5", "p2.6"], math: [["c09m1", "p2.1"], ["c09m2", "p2.4"]],
     props: {
       titles: ["Save or no save: a category", "A straight line can give −20% or 130%", "Logistic regression fixes that", "Start with a linear expression: eta (η)", "η is on the log-odds scale", "Transform: $p = e^{\\eta}/(1+e^{\\eta})$", "The S-shaped curve stays between 0 and 1", "Positive coefficient → probability rises with x (others fixed)"],
-      blocks: [{ kind: "logistic", cfg: [{ b0: -2, b1: 0.5, xd: [0, 12], showLine: false, t: 0, xl: "x (predictor)", target: "save" }, { showLine: true }, { t: 1 }, undefined, undefined, undefined, { showLine: false }] }],
+      blocks: [{ kind: "logistic", cfg: [{ b0: -2, b1: 0.5, xd: [0, 12], showLine: true, t: 0, xl: "x (predictor)", target: "save" }, undefined, { t: 1 }, undefined, undefined, undefined, { showLine: false }] }],
     },
   },
   {
@@ -542,7 +542,7 @@ export const STORYBOARD: SceneDef[] = [
     beats: ["p6.1", "p6.2", "p6.3", "p6.4"], math: [],
     props: {
       titles: ["Lecture: logistic regression on a salary dataset", "Historical data — not proof of causal effects", "What we practice", "Same idea in the Final Review R code"],
-      blocks: [{ kind: "list", cfg: [{ size: 30, items: [{ text: "Identify the target factor level", at: 2 }, { text: "Write η from the coefficients", at: 2 }, { text: "Convert: $p = 1/(1+e^{-\\eta})$", at: 2 }, { text: "Other category: $1 - p$", at: 2 }, { text: "Course R review uses the same steps", at: 3, color: C.review }] }] }],
+      blocks: [{ kind: "list", cfg: [{ size: 30, items: [{ text: "Historical salary dataset — interpret, don't infer causation", at: 0, color: C.professor }, { text: "Identify the target factor level", at: 2 }, { text: "Write η from the coefficients", at: 2 }, { text: "Convert: $p = 1/(1+e^{-\\eta})$", at: 2 }, { text: "Other category: $1 - p$", at: 2 }, { text: "Course R review uses the same steps", at: 3, color: C.review }] }] }],
     },
   },
 
@@ -580,7 +580,7 @@ export const STORYBOARD: SceneDef[] = [
       layout: "col",
       blocks: [
         { kind: "cards", flex: 0.7, until: 3, cfg: [{ cols: 2, minH: 130, items: [{ title: "Logistic accuracy", body: "classification question", at: 1, hi: [1], color: C.review }, { title: "Linear-regression R²", body: "explained-variation question", at: 2, hi: [2], color: C.accent }] }] },
-        { kind: "illustration", flex: 1, at: 4, cfg: [{ name: "rareClass" }] },
+        { kind: "illustration", flex: 1, at: 3, cfg: [{ name: "rareClass" }] },
       ],
     },
   },
@@ -634,6 +634,7 @@ export const STORYBOARD: SceneDef[] = [
       titles: ["Which methods differ?", "Tukey HSD: pairwise comparisons, adjusted", "Columns: diff · lwr · upr · p adj", "diff = signed difference, in the order shown", "lwr / upr = interval for that difference", "p adj < α → that pair differs", "Interval excludes 0 → pair differs", "Sign tells which mean is higher"],
       layout: "col",
       blocks: [
+        { kind: "cards", flex: 0.6, until: 2, cfg: [{ cols: 2, minH: 150, items: [{ title: "ANOVA: “at least one mean differs”", body: "…but not which pairs", at: 0, hi: [0], color: C.accent }, { title: "Tukey HSD", body: "every pair, adjusted for many comparisons", at: 1, hi: [1], color: C.soccer }] }] },
         { kind: "r", flex: 0.75, at: 2, cfg: [{ title: "TukeyHSD() — hypothetical goalkeeper data (illustration)", lines: [{ text: "                 diff     lwr     upr  p adj", id: "head" }, { text: "close-rebound  -0.028  -0.041  -0.015 0.0001", id: "r1" }, { text: "light-rebound  -0.012  -0.025   0.001 0.0720", id: "r2" }, { text: "light-close     0.016   0.003   0.029 0.0130", id: "r3" }], highlight: ["head"] }, { highlight: ["r1"], notes: { r1: "close − rebound" } }, { highlight: ["r1", "r2", "r3"] }, { highlight: ["r1", "r3"], notes: { r1: "p < .05", r3: "p < .05" } }, { highlight: ["r2"], notes: { r2: "contains 0" } }, { highlight: ["r1"], notes: { r1: "negative: close-range faster" } }] },
         { kind: "tukey", flex: 1, at: 4, cfg: [{ rows: [{ pair: "close-rebound", diff: -0.028, lwr: -0.041, upr: -0.015, padj: "0.0001" }, { pair: "light-rebound", diff: -0.012, lwr: -0.025, upr: 0.001, padj: "0.0720" }, { pair: "light-close", diff: 0.016, lwr: 0.003, upr: 0.029, padj: "0.0130" }], xd: [-0.05, 0.04] }] },
       ],
