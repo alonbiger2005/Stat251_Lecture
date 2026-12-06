@@ -1,13 +1,13 @@
 # QA REPORT — STAT 251 Exam 3 final-review video
 
-Generated 2026-12-06T23:21:35.908Z by `npm run qa`. Every value below is measured from files on disk.
+Generated 2026-12-06T23:45:29.373Z by `npm run qa`. Every value below is measured from files on disk.
 
 ## 1. Final media (ffprobe + EBU R128)
 
 | File | Path | Size | Duration | Video | Audio | Chapters | Subtitles | Loudness |
 |---|---|---|---|---|---|---|---|---|
-| Full video | `out/STAT251_Exam3_Complete_Explainer.mp4` | 142.0 MB (148913937 B) | **43:04** (2584.27 s) | h264 (High) 1920×1080, 30/1 fps, yuvj420p, 16:9 | aac 48000 Hz, 1 ch, 158 kb/s | 15 | none | -16.1 LUFS / -1.3 dBTP |
-| Mobile 720p | `out/STAT251_Exam3_Mobile_720p.mp4` | 57.6 MB (60391016 B) | **43:04** (2584.27 s) | h264 (High) 1280×720, 30/1 fps, yuv420p, 16:9 | aac 44100 Hz, 1 ch, 80 kb/s | 15 | mov_text | -16.2 LUFS / -0.9 dBTP |
+| Full video | `out/STAT251_Exam3_Complete_Explainer.mp4` | 142.4 MB (149271109 B) | **43:04** (2584.27 s) | h264 (High) 1920×1080, 30/1 fps, yuvj420p, 16:9 | aac 48000 Hz, 1 ch, 158 kb/s | 15 | none | -16.1 LUFS / -1.3 dBTP |
+| Mobile 720p | `out/STAT251_Exam3_Mobile_720p.mp4` | 57.7 MB (60488056 B) | **43:04** (2584.27 s) | h264 (High) 1280×720, 30/1 fps, yuv420p, 16:9 | aac 44100 Hz, 1 ch, 80 kb/s | 15 | mov_text | -16.2 LUFS / -0.9 dBTP |
 | Narrated sample | `out/STAT251_Exam3_Narrated_Sample.mp4` | 4.0 MB (4216809 B) | **1:13** (73.43 s) | h264 (High) 1920×1080, 30/1 fps, yuvj420p, 16:9 | aac 48000 Hz, 1 ch, 156 kb/s | 0 | none | -16.1 LUFS / -1.4 dBTP |
 
 * **Runtime requirement 30:00 ≤ duration ≤ 45:00:** ✅ PASS (43:04).
