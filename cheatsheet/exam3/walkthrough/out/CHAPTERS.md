@@ -1,0 +1,28 @@
+# Cheat-sheet walkthrough — chapters
+
+- 0:00 — Side 1: Your Exam 3 cheat sheet — A map of where to look for each kind of question
+- 0:32 — Side 1: Header chips — Table of contents for both sides
+- 0:42 — Side 1: A · Which tool? — ANY question: start here
+- 1:28 — Side 1: Symbol key — A letter or R word you don't recognize
+- 2:17 — Side 1: §1 Simple linear regression — Interpret a slope or intercept · CI vs PI
+- 2:44 — Side 1: §2 Residuals · R² · r — Residual sign · what R² means · r from R²
+- 3:09 — Side 1: §3 Reading summary(lm()) — The question shows R regression output
+- 3:36 — Side 1: §4 Professor's GPA example — Predict ŷ, then find the residual
+- 3:59 — Side 1: §5 Conditions & diagnostics — Residual plot · Q-Q plot · assumptions
+- 4:17 — Side 1: §6 Multiple regression — 2+ predictors · overall F vs one predictor
+- 4:39 — Side 1: §7 Categorical predictors — Reference level · 0/1 indicators
+- 4:56 — Side 1: §8 Interactions — Colon row · slope depends on the group
+- 5:16 — Side 2: Side 2 — Logistic · ANOVA · control charts · MC toolkit
+- 5:25 — Side 2: §9 Logistic regression — Yes/no outcome · probability from η
+- 5:51 — Side 2: §10 Confusion matrix — Accuracy · misclassification · naïve model
+- 6:10 — Side 2: §11 Design words — Factor, level, randomization vocabulary
+- 6:25 — Side 2: §12 One-way ANOVA — Compare 3+ group means from R output
+- 6:49 — Side 2: §13 Tukey HSD — Which pairs of groups differ?
+- 7:05 — Side 2: §14 Two-way ANOVA — Two factors · the A:B interaction row
+- 7:22 — Side 2: §15 Western Electric rules — Control chart in time order
+- 7:48 — Side 2: §16 MC traps — Before you lock in an MC answer
+- 8:04 — Side 2: §17 Which number answers it? — Which output value to report
+- 8:20 — Side 2: §18 Sentence bank — Written interpretations
+- 8:34 — Side 2: §19 Quick MC drills — Practice before the exam
+- 8:42 — Side 2: §20 Routine — Every single question
+- 8:57 — Side 1: Recap — Table A → section → §16 traps

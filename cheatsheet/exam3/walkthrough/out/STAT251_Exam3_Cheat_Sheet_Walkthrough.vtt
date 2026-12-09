@@ -1,0 +1,242 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:06.850
+This is a quick tour of your Exam 3 cheat sheet, so you know exactly where to look when a question shows up.
+
+00:00:06.850 --> 00:00:13.990
+Side one is all regression: the line, R output, multiple regression, categories, and interactions.
+
+00:00:13.990 --> 00:00:20.610
+Side two covers logistic regression, ANOVA, process control, and the multiple-choice toolkit.
+
+00:00:20.610 --> 00:00:31.930
+The colors stay consistent: blue, teal, and purple for regression, green for logistic, orange for ANOVA, pink for control charts, and red for multiple-choice help.
+
+00:00:33.180 --> 00:00:36.890
+The colored chips across the top are the table of contents.
+
+00:00:36.890 --> 00:00:41.530
+Every section has a number, and the chips tell you which side of the paper it's on.
+
+00:00:42.780 --> 00:00:47.230
+Whenever you're not sure what kind of question you're looking at, start with table A.
+
+00:00:47.230 --> 00:00:50.260
+The left column paraphrases the question wording.
+
+00:00:50.260 --> 00:00:56.460
+If it predicts a number from one variable, that's simple linear regression, sections one through five.
+
+00:00:56.460 --> 00:01:03.030
+Two or more predictors is section six, and a category, like borough or room type, is section seven.
+
+00:01:03.030 --> 00:01:09.670
+The words "depends on", or a row with a colon in the R output, mean an interaction, which is section eight.
+
+00:01:09.670 --> 00:01:14.390
+A yes or no outcome sends you to logistic regression on side two.
+
+00:01:14.390 --> 00:01:22.520
+Comparing the averages of three or more groups is ANOVA, and points plotted in time order with zones is a control chart.
+
+00:01:22.520 --> 00:01:27.590
+Each row also gives you the R command to look for and the one formula you'll need.
+
+00:01:28.840 --> 00:01:30.940
+Right below it is the symbol key.
+
+00:01:30.940 --> 00:01:36.110
+If a formula or an answer choice uses a letter you don't recognize, look here.
+
+00:01:36.110 --> 00:01:45.230
+The first box defines the line: y-hat is the predicted value, e is the residual, and b zero and b one are the intercept and slope.
+
+00:01:45.230 --> 00:01:51.270
+The second box translates R output words, like Std. Error and Residual standard error.
+
+00:01:51.270 --> 00:01:56.300
+The third box covers indicators, interactions, and the logistic symbols.
+
+00:01:56.300 --> 00:02:04.270
+Watch two traps here: the letter p means the number of predictors in regression, but a probability in logistic regression.
+
+00:02:04.270 --> 00:02:09.700
+And the e in e to the eta is the number two point seven one eight, not a residual.
+
+00:02:09.700 --> 00:02:16.840
+The last box decodes the example letters, like E for education and X for experience in the salary model.
+
+00:02:18.090 --> 00:02:23.470
+Section one is for questions that give you a fitted line and ask you to interpret it.
+
+00:02:23.470 --> 00:02:29.910
+It has fill-in templates for the slope and the intercept, plus the warnings about extrapolation and causation.
+
+00:02:29.910 --> 00:02:39.920
+It also explains the difference between a confidence interval for a mean and a prediction interval for one individual. The prediction interval is always wider.
+
+00:02:39.920 --> 00:02:44.170
+The professor's mother and father age example is worked at the bottom.
+
+00:02:45.420 --> 00:02:49.030
+Section two is where you go for residuals and R-squared.
+
+00:02:49.030 --> 00:02:55.700
+A residual is actual minus predicted, so a positive residual means the point sits above the line.
+
+00:02:55.700 --> 00:03:00.600
+The R-squared sentence is written out for you, along with what R-squared does not mean.
+
+00:03:00.600 --> 00:03:08.730
+To get r from R-squared, take the square root and give it the slope's sign. The practice box at the bottom runs both calculations.
+
+00:03:09.980 --> 00:03:14.300
+When a question shows regression output from R, go to section three.
+
+00:03:14.300 --> 00:03:26.230
+The highlighted words in the mock output match the real thing: the estimate, the standard error, the t value, the p-value column, the residual standard error, R-squared, and the F-statistic.
+
+00:03:26.780 --> 00:03:36.300
+Underneath are the slope hypotheses, how to decide with the p-value, and the reminder that significant does not mean strong, important, or causal.
+
+00:03:37.550 --> 00:03:42.770
+Section four is the professor's study-guide GPA example, worked step by step.
+
+00:03:42.770 --> 00:03:53.120
+If you're asked to predict a value and then find a residual, copy this pattern: plug in, multiply, add, then subtract the prediction from the actual value.
+
+00:03:53.120 --> 00:03:59.330
+It also explains the R-squared of point one four one four, and the comparison with the naive model.
+
+00:04:00.580 --> 00:04:07.120
+If a question shows a residual plot or a Q-Q plot, or asks about assumptions, use section five.
+
+00:04:07.120 --> 00:04:16.830
+The three small pictures show a good random band, a curve, which means the relationship isn't linear, and a funnel, which means the spread isn't equal.
+
+00:04:18.080 --> 00:04:21.010
+Section six handles multiple regression.
+
+00:04:21.560 --> 00:04:27.650
+The key phrase is "holding the other predictors constant", and the template sentence already includes it.
+
+00:04:27.650 --> 00:04:39.030
+This section also explains why the overall F-test can be significant while one predictor isn't, and why you compare models with adjusted R-squared instead of plain R-squared.
+
+00:04:40.280 --> 00:04:43.730
+For any categorical predictor, go to section seven.
+
+00:04:43.730 --> 00:04:48.160
+First find the reference level, which is the one with no row in the output.
+
+00:04:48.160 --> 00:04:56.210
+Then switch the right indicator to one and leave the rest at zero. The Airbnb equation is worked out for three different listings.
+
+00:04:57.460 --> 00:04:59.530
+Section eight is interactions.
+
+00:04:59.530 --> 00:05:04.730
+When the effect of one variable depends on another, the slope changes from group to group.
+
+00:05:04.730 --> 00:05:08.910
+The two short equations give the line for group zero and for group one.
+
+00:05:08.910 --> 00:05:16.310
+The salary example shows a full prediction, a residual, and how to get the slope at a specific experience level.
+
+00:05:17.560 --> 00:05:25.290
+Now flip the sheet over. Side two starts with logistic regression and ends with the multiple-choice toolkit in red.
+
+00:05:26.540 --> 00:05:30.630
+If the response is a yes or no category, go to section nine.
+
+00:05:30.630 --> 00:05:40.790
+Follow the numbered steps in the box: compute eta, take e to the eta, then divide by one plus e to the eta. One minus that is the other category.
+
+00:05:40.790 --> 00:05:47.990
+Remember that R models the last factor level, and that the coefficients are in log odds, not percentage points.
+
+00:05:47.990 --> 00:05:51.070
+The soccer example shows the whole calculation.
+
+00:05:52.320 --> 00:05:56.870
+Questions about accuracy or misclassification go to section ten.
+
+00:05:56.870 --> 00:06:03.490
+Accuracy is the diagonal divided by the total, and misclassification is one minus accuracy.
+
+00:06:03.490 --> 00:06:10.060
+The course example, sixty-six out of ninety-three, is worked out and compared with the naive classifier.
+
+00:06:11.310 --> 00:06:21.320
+Section eleven is the vocabulary for multiple-choice questions about experiments: factor, level, treatment, randomization, replication, and blocking.
+
+00:06:21.320 --> 00:06:24.880
+Only a randomized experiment supports cause and effect.
+
+00:06:26.130 --> 00:06:30.880
+When a question compares the averages of three or more groups, use section twelve.
+
+00:06:30.880 --> 00:06:42.750
+You won't compute ANOVA by hand on this final. Read the R table instead: find the factor row, its F value, and the p-value in the last column, then compare it with alpha.
+
+00:06:43.300 --> 00:06:49.140
+The conclusion sentence is written out below. Rejecting only means at least one mean differs.
+
+00:06:50.390 --> 00:06:54.300
+If the question asks which groups differ, go to section thirteen.
+
+00:06:54.300 --> 00:07:04.840
+A pair is significant when its adjusted p-value is below alpha, which is the same as its interval leaving out zero. The sign of diff tells you which group is higher.
+
+00:07:06.090 --> 00:07:08.350
+Two factors means section fourteen.
+
+00:07:08.350 --> 00:07:16.050
+There are three separate tests, one per row: factor A, factor B, and the interaction, which is the row with the colon.
+
+00:07:16.050 --> 00:07:21.600
+The pictures show parallel lines for no interaction, and crossing lines for an interaction.
+
+00:07:22.850 --> 00:07:27.500
+Any chart with a center line and sigma zones goes to section fifteen.
+
+00:07:27.500 --> 00:07:34.300
+The chart marks where each of the four Western Electric rules would fire, and the table lists them with examples.
+
+00:07:34.300 --> 00:07:43.580
+Always check them in order, one through four. The windows must be consecutive and on the same side, and a point exactly on a line doesn't count.
+
+00:07:43.580 --> 00:07:47.680
+The practice box shows how to compute the limits from moving ranges.
+
+00:07:48.930 --> 00:07:53.980
+Before you lock in a multiple-choice answer, scan the trap list in section sixteen.
+
+00:07:53.980 --> 00:08:03.850
+These are the distinctions the exam likes to test, like R-squared versus accuracy, or rejecting in ANOVA versus every mean being different.
+
+00:08:05.100 --> 00:08:13.240
+When you know the topic but not which number to report, use section seventeen. Match the question on the left to the output on the right.
+
+00:08:13.240 --> 00:08:20.380
+The small table underneath compares linear regression, logistic regression, and ANOVA side by side.
+
+00:08:21.630 --> 00:08:33.790
+For any written interpretation, section eighteen gives you sentences to fill in, for slopes, R-squared, residuals, logistic probabilities, ANOVA, Tukey, and control charts.
+
+00:08:35.040 --> 00:08:42.480
+Section nineteen is for practice before the exam. Cover the right column and try to give each conclusion yourself.
+
+00:08:43.730 --> 00:08:47.460
+Finally, section twenty is the routine for every question.
+
+00:08:47.460 --> 00:08:57.200
+Identify the response, check for categories or interactions, find the exact output number, compute, compare with alpha, and answer in context.
+
+00:08:58.450 --> 00:09:06.230
+So during the exam: start with table A, go to the section number it gives you, and check the trap list before you answer.
+
+00:09:06.230 --> 00:09:07.640
+Good luck on the final.
+
