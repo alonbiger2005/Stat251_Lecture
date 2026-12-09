@@ -1,0 +1,548 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>STAT 251 Exam 3 — Two-Sided Final Sheet</title>
+<link rel="stylesheet" href="{{KATEX_CSS}}" />
+<style>
+@font-face { font-family: "Inter"; font-weight: 400; src: url("{{INTER}}/inter-latin-400-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: url("{{INTER}}/inter-latin-600-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("{{INTER}}/inter-latin-700-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("{{INTER}}/inter-latin-800-normal.woff2"); }
+@page { size: letter; margin: 0; }
+:root {
+  --lr: #1f5fbf;  --lrl: #e8f0fc;
+  --ro: #0f7c7c;  --rol: #e3f4f3;
+  --mr: #5b3cc4;  --mrl: #efeafc;
+  --lg: #2e7d32;  --lgl: #e8f5e9;
+  --an: #b26a00;  --anl: #fff4e0;
+  --sp: #ad1457;  --spl: #fce8f1;
+  --mc: #c62828;  --mcl: #fdecec;
+  --ink: #15191d; --mut: #555f69; --rule: #c9d1d9;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Inter", Arial, sans-serif; color: var(--ink); font-size: {{FS}}pt; line-height: 1.22;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; padding: 0.22in 0.24in 0.2in; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+.top { display: flex; align-items: center; gap: 6px; border-bottom: 1.6px solid var(--ink); padding-bottom: 3px; margin-bottom: 4px; }
+.top h1 { font-size: 1.62em; margin: 0; font-weight: 800; letter-spacing: -0.2px; white-space: nowrap; }
+.top .side { background: var(--ink); color: #fff; font-weight: 800; border-radius: 3px; padding: 1px 5px; font-size: 1.15em; }
+.nav { display: flex; gap: 3px; flex-wrap: wrap; margin-left: auto; justify-content: flex-end; }
+.chip { font-size: 0.92em; font-weight: 700; border-radius: 3px; padding: 1px 4px; color: #fff; white-space: nowrap; }
+.cols { flex: 1 1 0; min-height: 0; column-count: 3; column-gap: 0.13in; column-fill: auto; column-rule: 0.6px solid var(--rule); }
+.full { margin-bottom: 4px; }
+section { margin: 0 0 3.5px; }
+h2 { margin: 0 0 2px; font-size: 1.14em; font-weight: 800; color: #fff; padding: 1.2px 4px; border-radius: 2.5px; break-after: avoid; display: flex; align-items: center; gap: 4px; }
+h2 .n { background: #fff; border-radius: 50%; width: 1.25em; height: 1.25em; display: inline-flex; align-items: center; justify-content: center; font-size: 0.92em; flex: none; }
+h3 { margin: 2.5px 0 1px; font-size: 1.02em; font-weight: 800; break-after: avoid; }
+p { margin: 1px 0; }
+ul, ol { margin: 1px 0; padding-left: 9px; }
+ol { padding-left: 11px; }
+li { margin: 0.4px 0; }
+.box { border-left: 2.4px solid; border-radius: 2px; padding: 1.5px 4px; margin: 2px 0; break-inside: avoid; }
+.if { font-weight: 800; }
+.k { font-weight: 700; }
+.mut { color: var(--mut); }
+.eq { text-align: center; margin: 1.5px 0; break-inside: avoid; white-space: nowrap; overflow: visible; }
+.two { display: flex; justify-content: space-around; gap: 4px; flex-wrap: wrap; margin: 1.5px 0; break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; break-inside: avoid; margin: 1.5px 0; }
+th, td { border: 0.5px solid var(--rule); padding: 0.8px 2.5px; vertical-align: middle; text-align: left; }
+th { font-weight: 800; }
+.ans { font-weight: 800; }
+.tag { font-size: 0.8em; font-weight: 800; border-radius: 2px; padding: 0 2.5px; color: #fff; vertical-align: 1px; white-space: nowrap; }
+.prof { background: #b26a00; } .rev { background: #7b1fa2; } .socc { background: #2e7d32; } .gen { background: #546e7a; }
+.lr h2 { background: var(--lr); } .lr h2 .n { color: var(--lr); } .lr .box { border-color: var(--lr); background: var(--lrl); } .lr h3 { color: var(--lr); }
+.ro h2 { background: var(--ro); } .ro h2 .n { color: var(--ro); } .ro .box { border-color: var(--ro); background: var(--rol); } .ro h3 { color: var(--ro); }
+.mr h2 { background: var(--mr); } .mr h2 .n { color: var(--mr); } .mr .box { border-color: var(--mr); background: var(--mrl); } .mr h3 { color: var(--mr); }
+.lg h2 { background: var(--lg); } .lg h2 .n { color: var(--lg); } .lg .box { border-color: var(--lg); background: var(--lgl); } .lg h3 { color: var(--lg); }
+.an h2 { background: var(--an); } .an h2 .n { color: var(--an); } .an .box { border-color: var(--an); background: var(--anl); } .an h3 { color: var(--an); }
+.sp h2 { background: var(--sp); } .sp h2 .n { color: var(--sp); } .sp .box { border-color: var(--sp); background: var(--spl); } .sp h3 { color: var(--sp); }
+.mc h2 { background: var(--mc); } .mc h2 .n { color: var(--mc); } .mc .box { border-color: var(--mc); background: var(--mcl); } .mc h3 { color: var(--mc); }
+.master th { background: var(--ink); color: #fff; font-size: 0.95em; }
+.master td { font-size: 0.97em; }
+.master td:first-child { font-weight: 700; }
+.master tr:nth-child(even) td { background: #f5f7f9; }
+.katex { font-size: 1.06em; }
+.eq .katex, .two .katex { font-size: 1.1em; }
+.master .katex { font-size: 1.0em; }
+.key { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 6px; border: 1px solid var(--ink); border-radius: 3px; padding: 2px 4px; margin-top: 3px; }
+.key .col h4 { margin: 0 0 1px; font-size: 0.98em; font-weight: 800; color: #fff; background: var(--ink); padding: 0.5px 3px; border-radius: 2px; }
+.key .it { margin: 0.6px 0; line-height: 1.17; }
+.key .it .katex { font-weight: 700; }
+.key .w { color: var(--mut); font-style: italic; }
+.where { color: var(--mut); margin: 1px 0; }
+.where b { color: var(--ink); }
+pre.r { font-family: "DejaVu Sans Mono", "Courier New", monospace; font-size: 0.86em; line-height: 1.18; background: #f6f8fa; border: 0.6px solid var(--rule); border-radius: 2px; padding: 2px 3px; margin: 2px 0; white-space: pre; overflow: hidden; break-inside: avoid; }
+pre.r .c { font-family: "Inter", Arial, sans-serif; font-weight: 800; font-size: 1.02em; }
+pre.r .hl { background: #fff3b0; }
+.rules td:first-child { font-weight: 800; white-space: nowrap; }
+.ok { color: var(--lg); font-weight: 800; } .no { color: var(--mc); font-weight: 800; }
+svg { display: block; width: 100%; break-inside: avoid; margin: 2px 0; }
+.pair { display: flex; gap: 4px; break-inside: avoid; }
+.pair > div { flex: 1; }
+.trap li { margin: 0.8px 0; }
+.trap b { color: var(--mc); }
+</style>
+</head>
+<body>
+
+<!-- =========================== SIDE 1 =========================== -->
+<div class="page">
+  <div class="top">
+    <span class="side">SIDE 1</span>
+    <h1>STAT 251 · EXAM 3 (FINAL) — Regression</h1>
+    <div class="nav">
+      <span class="chip" style="background:var(--ink)">A Which tool? · Symbol key</span>
+      <span class="chip" style="background:var(--lr)">1–2 Line · residual · R²</span>
+      <span class="chip" style="background:var(--ro)">3–5 R output · GPA · checks</span>
+      <span class="chip" style="background:var(--mr)">6–8 Multiple · dummy · interaction</span>
+      <span class="chip" style="background:var(--lg)">9–10 Logistic (side 2)</span>
+      <span class="chip" style="background:var(--an)">11–14 Design · ANOVA (side 2)</span>
+      <span class="chip" style="background:var(--sp)">15 SPC (side 2)</span>
+      <span class="chip" style="background:var(--mc)">16–20 MC (side 2)</span>
+    </div>
+  </div>
+
+  <div class="full">
+    <table class="master">
+      <tr><th style="width:24%">A · If the question…</th><th style="width:23%">Tool · R code</th><th style="width:35%">Read / compute</th><th style="width:18%">Formula</th></tr>
+      <tr><td>predicts a <b>number</b> from <b>one</b> $x$</td><td>Simple linear §1–5 · <code>lm(y ~ x)</code></td><td>$b_0,b_1$ → $\hat y$; residual $y-\hat y$; R²; slope p-value</td><td>$\hat y=b_0+b_1x$</td></tr>
+      <tr><td>predicts a number from <b>2+</b> predictors</td><td>Multiple §6 · <code>lm(y ~ x1 + x2)</code></td><td>slopes “<b>holding others constant</b>”; overall F p-value; adj. R²</td><td>$\hat y=b_0+\sum b_jx_j$</td></tr>
+      <tr><td>a predictor is a <b>category</b> (borough, room)</td><td>Indicators §7</td><td>reference level = all indicators 0; $k$ levels → $k-1$ rows</td><td>add $b_D$ when $D=1$</td></tr>
+      <tr><td>“effect <b>depends on</b>…”, <code>x*D</code>, colon row <code>x:D</code></td><td>Interaction §8 · <code>lm(y ~ x*D)</code></td><td>slope for the group $=b_1+b_3D$; interaction p-value</td><td>$b_0+b_1x+b_2D+b_3xD$</td></tr>
+      <tr><td>outcome is <b>yes/no</b> (save/miss, M/F)</td><td>Logistic §9–10 · <code>glm(…, family=binomial)</code></td><td>$\eta$ → $p$; other level $1-p$; classify if $p\ge.5$; accuracy = diagonal ÷ $N$</td><td>$p=e^{\eta}/(1+e^{\eta})$</td></tr>
+      <tr><td>compares <b>means</b> of <b>3+ groups</b></td><td>One-way ANOVA §12 · <code>aov(y ~ g)</code></td><td><code>Pr(&gt;F)</code> vs α; then <b>Tukey</b> §13 for <i>which</i> pairs</td><td>$F=MSG/MSE$</td></tr>
+      <tr><td><b>two</b> factors; “does A’s effect depend on B?”</td><td>Two-way ANOVA §14 · <code>aov(y ~ A*B)</code></td><td>three rows/tests: A, B, <b>A:B</b> (interaction)</td><td>$y\sim A+B+A{:}B$</td></tr>
+      <tr><td>points in <b>time order</b> with center line &amp; zones</td><td>Control chart (SPC) §15</td><td>Western Electric rules, check <b>1 → 4</b></td><td>CL $\pm3\hat\sigma$</td></tr>
+    </table>
+    <div class="key">
+      <div class="col"><h4>THE LINE</h4>
+        <div class="it">$y$ = <b>response</b> (outcome) — what is predicted.</div>
+        <div class="it">$\hat y$ “y-hat” = <b>predicted</b> (fitted) value.</div>
+        <div class="it">$x,x_j$ = <b>predictor</b> (explanatory variable).</div>
+        <div class="it">$b_0$ = <b>intercept</b>: $\hat y$ when all $x=0$.</div>
+        <div class="it">$b_1,b_j$ = <b>slope</b>: change in $\hat y$ per +1 in $x_j$.</div>
+        <div class="it">$\beta_0,\beta_1$ = <b>true population</b> coefficients ($b$’s estimate them).</div>
+        <div class="it">$e_i$ = <b>residual</b> $=y_i-\hat y_i$ (actual − predicted).</div>
+        <div class="it">$\bar y,\bar x$ = means ($\bar y$ = naïve guess); $s_y,s_x$ = SDs; $n$ = # rows.</div>
+        <div class="it">$p$ (regression) = # of <b>predictors</b>, not a probability.</div>
+      </div>
+      <div class="col"><h4>FIT &amp; R-OUTPUT WORDS</h4>
+        <div class="it">SSE $=\sum e_i^2$, squared errors (least squares <b>minimizes</b> it).</div>
+        <div class="it">SST $=\sum(y_i-\bar y)^2$ = total variation (naïve model’s error).</div>
+        <div class="it">$R^2$ = <b>Multiple R-squared</b> = share of $y$’s variation explained.</div>
+        <div class="it">$R^2_{adj}$ = <b>Adjusted R-squared</b> (penalizes extra $x$’s).</div>
+        <div class="it">$r$ = correlation, $-1$ to $1$ (sign = direction).</div>
+        <div class="it">$SE(b_j)$ = <b>Std. Error</b> of that coefficient.</div>
+        <div class="it">$t$ = <b>t value</b> = Estimate ÷ SE; <b>Pr(&gt;|t|)</b> = its p-value.</div>
+        <div class="it">RSE ≈ RMSE = <b>Residual standard error</b> = typical miss (y units).</div>
+        <div class="it">$F$ = <b>F-statistic</b> (whole model); $df$ = degrees of freedom; $\alpha$ = significance level.</div>
+      </div>
+      <div class="col"><h4>DUMMY · INTERACTION · LOGISTIC</h4>
+        <div class="it">$D$ = <b>indicator</b>: 1 = named level, 0 = reference.</div>
+        <div class="it">$k$ = # levels of a categorical variable.</div>
+        <div class="it">$xD$ = <b>interaction</b> term (R row <code>x:D</code>); $b_3$ = slope change when $D=1$.</div>
+        <div class="it">$\eta$ “eta” = linear part $b_0+b_1x+\cdots$ = <b>log-odds</b>.</div>
+        <div class="it">$p$ (logistic) = <b>probability</b> of the target level; $1-p$ = other level.</div>
+        <div class="it">odds $=p/(1-p)$; OR $=e^{b_1}$ = <b>odds ratio</b>.</div>
+        <div class="it">$e$ in $e^{\eta}$ = 2.71828 (calculator e<sup>x</sup>).</div>
+        <div class="it">TP, TN = correct (diagonal); FP, FN = wrong; $N$ = total.</div>
+      </div>
+      <div class="col"><h4>ANOVA · SPC · EXAMPLE LETTERS</h4>
+        <div class="it"><b>factor</b> = categorical variable; <b>level</b> = a group; $k$ = # groups; $N$ = total obs.</div>
+        <div class="it">$\mu_i$ = true mean of group $i$; $\bar y_i$ = its sample mean.</div>
+        <div class="it">MSG = <b>between</b>-group, MSE = <b>within</b>-group mean square; <b>Pr(&gt;F)</b> = p-value.</div>
+        <div class="it">CL, UCL, LCL = center line, upper/lower <b>control limits</b>; $\hat\sigma$ = est. process SD; $MR$ = moving range.</div>
+        <div class="it"><span class="tag rev">Salary</span> $E$ = <b>education</b>, $X$ = <b>experience</b>.</div>
+        <div class="it"><span class="tag rev">Airbnb</span> $B,M,Q,S$ = Brooklyn, Manhattan, Queens, Staten Is.; $P,H$ = private, shared room; $R$ = # reviews; $A$ = availability.</div>
+        <div class="it"><span class="tag socc">Soccer</span> $h$ = training hours/sessions.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <section class="lr">
+      <h2><span class="n">1</span>Simple linear regression</h2>
+      <div class="eq">$\hat y=b_0+b_1x\qquad b_1=r\,\dfrac{s_y}{s_x}\qquad b_0=\bar y-b_1\bar x$</div>
+      <ul>
+        <li><b>Slope:</b> “each +1 [unit of x] → <b>predicted</b> [y] changes by $b_1$ [units].” Sign = up/down.</li>
+        <li><b>Intercept:</b> predicted y at $x=0$ — may be meaningless (GPA 0, age 0).</li>
+        <li><b>Simple</b> = 1 predictor, <b>multiple</b> = 2+. Line passes through $(\bar x,\bar y)$.</li>
+        <li><b>Extrapolation</b> (x outside the data) is risky. <b>Association ≠ causation.</b></li>
+        <li><b>CI</b> = for the <b>mean</b> y at that x; <b>PI</b> = for <b>one individual</b> → <b>PI always wider</b> (same center $\hat y$).</li>
+      </ul>
+      <div class="box"><span class="tag prof">Professor</span> $\widehat{\text{father}}=7.3669+0.8837(\text{mother})$. Mother 50 → <b>51.5519</b>; mother 40 → <b>42.7149</b>. +1 yr mother ↔ +0.884 yr predicted father. $R^2=.6859$, $r=+\sqrt{.6859}\approx+.828$.</div>
+    </section>
+
+    <section class="lr">
+      <h2><span class="n">2</span>Residuals · least squares · R² · r</h2>
+      <div class="two"><span>$e_i=y_i-\hat y_i$</span><span>$R^2=1-\dfrac{SSE}{SST}$</span><span>$R^2=r^2$ (simple)</span></div>
+      <ul>
+        <li><b>Residual = actual − predicted.</b> <span class="ok">+</span> = point <b>above</b> line (under-predicted); <span class="no">−</span> = <b>below</b> (over-predicted).</li>
+        <li><b>Least squares</b> chooses $b_0,b_1$ to make <b>SSE smallest</b> (squares stop ± cancelling; big misses count more). Residuals sum to 0.</li>
+        <li><b>Naïve model</b> = always predict $\bar y$ (no predictors); its error is SST.</li>
+        <li><b>R²:</b> “__% of the <b>variation in y</b> is explained by the model.” Not “% correct”, not causation, no direction → $r=\pm\sqrt{R^2}$ with the <b>slope’s sign</b>.</li>
+        <li>$r$: no units, linear only; $r\approx0$ can hide a curve; sensitive to outliers.</li>
+      </ul>
+      <div class="box"><span class="tag gen">Practice</span> $\hat y=12+3x$, $x=5$ → $\hat y=27$; actual 25 → $e=-2$ (below, over-predicted). Another fit: SSE = 30, SST = 100 → $R^2=.70$; if its slope is negative, $r=-\sqrt{.70}=-.837$.</div>
+    </section>
+
+    <section class="ro">
+      <h2><span class="n">3</span>Reading <code style="color:#fff">summary(lm())</code></h2>
+<pre class="r">Coefficients:
+            <span class="hl">Estimate</span> <span class="hl">Std. Error</span> <span class="hl">t value</span> <span class="hl">Pr(&gt;|t|)</span>
+(Intercept)    <span class="c" style="color:var(--lr)">b₀</span>     SE(b₀)     b₀/SE      p
+x              <span class="c" style="color:var(--lr)">b₁</span>     SE(b₁)     b₁/SE      p ***
+--- codes: *** &lt;.001  ** &lt;.01  * &lt;.05  . &lt;.1
+<span class="hl">Residual standard error</span>: RSE on n−p−1 DF
+<span class="hl">Multiple R-squared</span>: R²  <span class="hl">Adjusted R-squared</span>: R²adj
+<span class="hl">F-statistic</span>: F on p, n−p−1 DF, <span class="hl">p-value</span></pre>
+      <p class="mut">Row names: indicator = variable + level (<code>neighbourhoodManhattan</code>, <code>room_typePrivate room</code>); interaction = colon (<code>Education:Experience</code>).</p>
+      <div class="two"><span>$t=\dfrac{b_j}{SE(b_j)}$</span><span>$H_0:\beta_j=0$ vs $H_a:\beta_j\neq0$</span><span>$RSE=\sqrt{\dfrac{SSE}{n-p-1}}$</span></div>
+      <ul>
+        <li>Slope <b>p &lt; α</b> → reject $\beta_j=0$: significant relationship, <b>after accounting for the other predictors</b>. p ≥ α → not enough evidence.</li>
+        <li><b>F-test</b> ($H_0$: all slopes 0): is the whole model better than the naïve mean? In simple regression, F p = slope p ($F=t^2$).</li>
+        <li>Slope CI: $b_1\pm t^*_{df}\,SE(b_1)$; CI excludes 0 ⇔ p &lt; α (two-sided).</li>
+        <li><b>Significant ≠ strong ≠ important ≠ causal.</b> Huge $n$ → tiny p with low R². Read p <b>and</b> R² together.</li>
+      </ul>
+    </section>
+
+    <section class="ro">
+      <h2><span class="n">4</span>Professor’s GPA example <span class="tag prof" style="background:#fff;color:#b26a00">STUDY GUIDE</span></h2>
+      <div class="eq">$\widehat{\text{CGPA}}=1.53399+0.46841(\text{HSGPA})$</div>
+      <p class="where"><b>CGPA</b> = college GPA ($y$) · <b>HSGPA</b> = high-school GPA ($x$). Intercept 1.53399 = prediction at HSGPA 0 (math only). Slope: 1 HS point higher → predicted CGPA 0.46841 higher.</p>
+      <div class="eq">HSGPA 4: $1.53399+0.46841(4)=1.53399+1.87364=\mathbf{3.40763}$</div>
+      <div class="eq">actual 3.50: $e=3.50-3.40763=\mathbf{+0.09237}$ (above the line)</div>
+      <ul>
+        <li>$R^2=.1414$ → HSGPA explains only <b>14.14%</b> of CGPA variation.</li>
+        <li>Naïve: always guess $\bar y=3.271$, SD ≈ <b>0.4476</b>; model RMSE ≈ <b>0.4151</b> → only a little better.</li>
+        <li><span class="no">Don’t mix</span> with the other slide’s fit $2.2996+0.2916(\text{HSGPA})$ — use the output in the question.</li>
+      </ul>
+    </section>
+
+    <section class="ro">
+      <h2><span class="n">5</span>Conditions &amp; diagnostic plots</h2>
+      <table>
+        <tr><th>Condition</th><th>Plot</th><th>Problem looks like</th></tr>
+        <tr><td><b>Linear</b></td><td>residuals vs fitted</td><td><b>curve</b></td></tr>
+        <tr><td><b>Equal spread</b> (homoscedasticity)</td><td>residuals vs fitted</td><td><b>funnel / fan</b></td></tr>
+        <tr><td><b>Normal</b> residuals</td><td>Normal <b>Q-Q</b></td><td>points leave the line</td></tr>
+        <tr><td><b>Independent</b></td><td>data collection</td><td>time trend, repeats</td></tr>
+      </table>
+      <svg viewBox="0 0 260 46" font-family="Inter, Arial" font-size="7">
+        <g stroke="#c9d1d9" fill="#fff"><rect x="0.5" y="0.5" width="84" height="45"/><rect x="87.5" y="0.5" width="84" height="45"/><rect x="174.5" y="0.5" width="85" height="45"/></g>
+        <g stroke="#15191d" stroke-width="0.5" stroke-dasharray="2 2"><line x1="4" y1="27" x2="81" y2="27"/><line x1="91" y1="27" x2="168" y2="27"/><line x1="178" y1="27" x2="256" y2="27"/></g>
+        <text x="42" y="9" text-anchor="middle" font-weight="800" fill="#2e7d32">Random band ✓</text>
+        <text x="129" y="9" text-anchor="middle" font-weight="800" fill="#c62828">Curve → not linear</text>
+        <text x="217" y="9" text-anchor="middle" font-weight="800" fill="#c62828">Funnel → unequal spread</text>
+        <g fill="#1f5fbf"><circle cx="8" cy="24" r="1.3"/><circle cx="14" cy="31" r="1.3"/><circle cx="20" cy="22" r="1.3"/><circle cx="26" cy="30" r="1.3"/><circle cx="32" cy="25" r="1.3"/><circle cx="38" cy="33" r="1.3"/><circle cx="44" cy="21" r="1.3"/><circle cx="50" cy="28" r="1.3"/><circle cx="56" cy="23" r="1.3"/><circle cx="62" cy="32" r="1.3"/><circle cx="68" cy="26" r="1.3"/><circle cx="74" cy="21" r="1.3"/><circle cx="79" cy="30" r="1.3"/>
+        <circle cx="95" cy="16" r="1.3"/><circle cx="101" cy="22" r="1.3"/><circle cx="107" cy="28" r="1.3"/><circle cx="113" cy="33" r="1.3"/><circle cx="119" cy="36" r="1.3"/><circle cx="125" cy="38" r="1.3"/><circle cx="131" cy="37" r="1.3"/><circle cx="137" cy="35" r="1.3"/><circle cx="143" cy="31" r="1.3"/><circle cx="149" cy="26" r="1.3"/><circle cx="155" cy="21" r="1.3"/><circle cx="161" cy="15" r="1.3"/><circle cx="166" cy="13" r="1.3"/>
+        <circle cx="182" cy="26" r="1.3"/><circle cx="188" cy="28" r="1.3"/><circle cx="194" cy="25" r="1.3"/><circle cx="200" cy="30" r="1.3"/><circle cx="206" cy="22" r="1.3"/><circle cx="212" cy="33" r="1.3"/><circle cx="218" cy="19" r="1.3"/><circle cx="224" cy="36" r="1.3"/><circle cx="230" cy="16" r="1.3"/><circle cx="236" cy="39" r="1.3"/><circle cx="242" cy="14" r="1.3"/><circle cx="248" cy="41" r="1.3"/><circle cx="253" cy="13" r="1.3"/></g>
+      </svg>
+      <p>Good = random band around 0. <b>Outlier</b> = big residual; <b>leverage</b> = extreme x; <b>influential</b> = moves the line.</p>
+      <div class="box"><span class="tag prof">Lecture</span> <code>check_regression()</code>: linearity p ≈ .475, equal spread p ≈ .0676, Normality p ≈ <b>.0181</b> (flag → inspect Q-Q). Small diagnostic p = <b>warning to look</b>, not auto-discard.</div>
+    </section>
+
+    <section class="mr">
+      <h2><span class="n">6</span>Multiple regression</h2>
+      <div class="eq">$\hat y=b_0+b_1x_1+b_2x_2+\cdots+b_px_p$</div>
+      <div class="box"><span class="if">Template:</span> “<b>Holding [the other predictors] constant</b>, +1 in $x_j$ → predicted y changes by $b_j$.” Without “holding constant” the answer is incomplete.</div>
+      <div class="box"><span class="tag prof">Professor</span> $\widehat{\text{CGPA}}=1.1128+0.4155(\text{HSGPA})+0.0236(\text{ACT})$
+        <div class="eq">HSGPA 4, ACT 28: $1.1128+1.6620+0.6608=\mathbf{3.4356}$</div></div>
+      <ul>
+        <li><b>Overall F</b> can be significant while some <b>individual</b> predictors are not.</li>
+        <li>Individual t-test = does $x_j$ add info <b>on top of the others</b>? Changes if other (correlated) predictors are added/removed.</li>
+        <li>Correlated predictors (multicollinearity) → big SEs, a predictor can look insignificant though useful alone.</li>
+        <li><b>R² never drops</b> when adding a predictor; <b>adjusted R²</b> penalizes. <span class="tag prof">Lecture</span> R² ≈ .2438 vs adj ≈ .2167.</li>
+      </ul>
+      <div class="eq">$R^2_{adj}=1-(1-R^2)\dfrac{n-1}{n-p-1}$</div>
+    </section>
+
+    <section class="mr">
+      <h2><span class="n">7</span>Categorical predictors (indicators)</h2>
+      <ul>
+        <li>$k$ levels → $k-1$ indicators. <b>Reference</b> = level with <b>no row</b> (default: alphabetically first). All 0 ⇒ reference.</li>
+        <li>Coefficient = predicted difference <b>vs the reference</b> (others fixed), not that group’s mean. Never switch on 2 levels of one variable.</li>
+      </ul>
+      <div class="box"><span class="tag rev">Course R review</span> <b>Airbnb</b> (reference: Bronx, entire home)
+        <div class="eq">$\widehat{\text{price}}=139.63+32.84B+87.45M+13.23Q+7.88S$</div>
+        <div class="eq">$-110.80P-143.89H-0.3057R+0.18A$</div>
+        Bronx entire home: $139.63-0.3057R+0.18A$ · Manhattan entire: $\mathbf{227.08}-0.3057R+0.18A$ · Manhattan private: $139.63+87.45-110.80=\mathbf{116.28}$, same slopes.</div>
+      <p><b>Routine:</b> find reference → full equation → set indicators 0/1 → plug in → add → answer in y units.</p>
+    </section>
+
+    <section class="mr">
+      <h2><span class="n">8</span>Interactions</h2>
+      <div class="eq">$\hat y=b_0+b_1x+b_2D+b_3(xD)$</div>
+      <div class="two"><span>$D=0:\ b_0+b_1x$</span><span>$D=1:\ (b_0+b_2)+(b_1+b_3)x$</span></div>
+      <p><code>y ~ x + D</code> = parallel lines; <code>y ~ x * D</code> = <code>x + D + x:D</code> (slopes differ). $b_3$ = <b>change in slope</b> for $D=1$.</p>
+      <div class="box"><span class="tag socc">Soccer</span> $0.50-0.02h+0.04D+0.015hD$: beginner slope $-0.02$; experienced $-0.02+0.015=\mathbf{-0.005}$ s/hr.</div>
+      <div class="box"><span class="tag rev">Course R review</span> $\widehat{\text{Salary}}=2841.525+149.52E+38.234X-6.175EX$
+        <div class="eq">$E=4,X=2$: $2841.525+598.08+76.468-49.40=\mathbf{3466.673}$</div>
+        Actual 3500 → $e=\mathbf{+33.327}$. Slope of $E$ $=149.52-6.175X$ (at $X=2$: 137.17); slope of $X$ $=38.234-6.175E$ (at $E=4$: 13.534). So 149.52 is <b>not</b> the effect at every $X$.</div>
+      <p>Interaction plot: <b>parallel</b> ≈ none; <b>crossing/converging</b> → possible — confirm with the interaction <b>p-value</b>.</p>
+    </section>
+
+  </div>
+</div>
+
+<!-- =========================== SIDE 2 =========================== -->
+<div class="page">
+  <div class="top">
+    <span class="side">SIDE 2</span>
+    <h1>Logistic · ANOVA · Process Control · MC</h1>
+    <div class="nav">
+      <span class="chip" style="background:var(--lg)">9 Logistic</span>
+      <span class="chip" style="background:var(--lg)">10 Confusion matrix</span>
+      <span class="chip" style="background:var(--an)">11 Design words</span>
+      <span class="chip" style="background:var(--an)">12 One-way ANOVA</span>
+      <span class="chip" style="background:var(--an)">13 Tukey</span>
+      <span class="chip" style="background:var(--an)">14 Two-way</span>
+      <span class="chip" style="background:var(--sp)">15 Western Electric</span>
+      <span class="chip" style="background:var(--mc)">16 Traps</span>
+      <span class="chip" style="background:var(--mc)">17 Which number?</span>
+      <span class="chip" style="background:var(--mc)">18 Sentences</span>
+      <span class="chip" style="background:var(--mc)">19 Drills · 20 Routine</span>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <section class="lg">
+      <h2><span class="n">9</span>Logistic regression (yes/no outcome)</h2>
+      <div class="eq">$\eta=b_0+b_1x_1+\cdots+b_px_p\qquad p=\dfrac{e^{\eta}}{1+e^{\eta}}=\dfrac{1}{1+e^{-\eta}}$</div>
+      <div class="two"><span>other level: $1-p$</span><span>odds $=\dfrac{p}{1-p}=e^{\eta}$</span><span>$\eta=\ln\dfrac{p}{1-p}$</span><span>OR $=e^{b_1}$</span></div>
+      <ul>
+        <li>A straight line could give −20% or 130%; the S-curve keeps $p$ between 0 and 1.</li>
+        <li><code>glm(y ~ x, family = binomial)</code>; output shows <b>z value</b>, <b>Pr(&gt;|z|)</b>, and <b>no R²</b>.</li>
+        <li><b>Target</b> = <b>last factor level</b> (default: alphabetically last) unless releveled — check what “success” is.</li>
+        <li>$b_j>0$ → P(target) <b>rises</b> with $x_j$; $b_j<0$ → falls (others fixed).</li>
+        <li>Coefficients are <b>log-odds, NOT percentage points</b> ($b=0.5$ ≠ “+50 points”). Exact change → plug both x’s into $p$. $e^{b}$ = odds <b>multiplier</b>.</li>
+      </ul>
+      <div class="two"><span>from odds: $p=\dfrac{\text{odds}}{1+\text{odds}}$</span><span>odds 3 → $p=.75$</span><span>$p=.2$ → odds $=.25$</span></div>
+      <div class="box"><span class="if">Steps:</span> ① $\eta$ ② $e^{\eta}$ ③ $p=e^{\eta}/(1+e^{\eta})$ ④ other: $1-p$ ⑤ predict target if $p\ge0.5$ (⇔ $\eta\ge0$).</div>
+      <div class="box"><span class="tag socc">Soccer</span> $\eta=-2+0.5h$, target = save: $h=0$: $p=.119$ · $h=4$: $\eta=0$, $p=\mathbf{0.5}$ · $h=6$: $\eta=1$, $p=e/(1+e)\approx\mathbf{.7311}$, no save $=.2689$. OR $=e^{0.5}\approx1.65$ (odds ×1.65 per session). From $h=4$ to $6$: $p$ goes .5 → .731 (+23.1 points), <b>not</b> +100 points ($2\times0.5$).</div>
+      <p class="mut"><span class="tag prof">Lecture</span> salary-and-gender logistic = historical classification example, not proof of causal gender effects.</p>
+    </section>
+
+    <section class="lg">
+      <h2><span class="n">10</span>Confusion matrix · accuracy · naïve</h2>
+      <table style="text-align:center">
+        <tr><th></th><th>Pred. target</th><th>Pred. other</th></tr>
+        <tr><th>Actual target</th><td style="background:var(--lgl)"><b>TP</b> ✓</td><td>FN ✗</td></tr>
+        <tr><th>Actual other</th><td>FP ✗</td><td style="background:var(--lgl)"><b>TN</b> ✓</td></tr>
+      </table>
+      <div class="eq">$\text{Acc}=\dfrac{TP+TN}{N}=\dfrac{\text{diagonal}}{\text{total}}\qquad\text{Misclass}=\dfrac{FP+FN}{N}=1-\text{Acc}$</div>
+      <ul>
+        <li>R may swap rows/columns — read labels; cells where labels <b>match</b> are correct.</li>
+        <li><b>Naïve classifier</b> = always guess the <b>most common</b> category. Model must beat it.</li>
+        <li><b>Rare class:</b> 95 misses/5 saves → “always miss” = 95% accurate but finds 0 saves.</li>
+        <li>Cutoff .5 is the class rule; other cutoffs change the matrix. <span class="mut">If asked: sensitivity = TP/(TP+FN), specificity = TN/(TN+FP).</span></li>
+      </ul>
+      <div class="box"><span class="tag rev">Course R review</span> $51+15=66$ correct of 93: Acc $=\frac{66}{93}\approx\mathbf{70.97\%}$; Misclass $=\frac{27}{93}\approx\mathbf{29.03\%}$; naïve $=\frac{61}{93}\approx\mathbf{65.59\%}$ → model wins.</div>
+    </section>
+
+    <section class="an">
+      <h2><span class="n">11</span>Experimental design words</h2>
+      <p><b>Response</b> = measured outcome · <b>factor</b> = categorical variable set by the experimenter · <b>levels</b> = its values · <b>treatment</b> = level (combo) applied · <b>unit</b> = who gets it. <b>Randomized experiment</b> → can show <b>cause</b>; <b>observational</b> → association only (confounding). Principles: <b>control, randomization, replication, blocking</b>. <b>Factorial</b> = all combos of 2+ factors.</p>
+      <ul>
+        <li><b>Randomization</b> spreads unknown/lurking variables evenly across groups → fair comparison.</li>
+        <li><b>Replication</b> = several units per treatment → estimates within-group variation (needed for MSE).</li>
+        <li><b>Blocking</b> = group similar units (e.g. by experience) then randomize inside each block → removes that source of variation.</li>
+      </ul>
+      <p class="mut"><span class="tag socc">Soccer</span> factor = training method (3 levels), response = reaction time.</p>
+    </section>
+
+    <section class="an">
+      <h2><span class="n">12</span>One-way ANOVA (3+ means)</h2>
+      <div class="two"><span>$H_0:\mu_1=\mu_2=\cdots=\mu_k$</span><span>$H_a$: <b>at least one</b> differs</span></div>
+      <div class="eq">$F=\dfrac{MSG}{MSE}=\dfrac{SSG/(k-1)}{SSE/(N-k)}=\dfrac{\text{between groups}}{\text{within groups}}$</div>
+      <ul>
+        <li>Means far apart + tight groups → <b>big F, small p</b> → reject.</li>
+        <li>Reject ≠ every pair differs; doesn’t say <b>which</b> → Tukey.</li>
+        <li>Conditions: random/independent groups, roughly Normal within groups, similar SDs.</li>
+        <li><b>Final: no ANOVA hand math</b> — find the factor row, F, <code>Pr(&gt;F)</code>, compare to α, conclude in context.</li>
+      </ul>
+<pre class="r">            Df Sum Sq Mean Sq F value   <span class="hl">Pr(&gt;F)</span>
+ratio        2    384     192     192 <span class="hl">3.64e-06</span> ***
+Residuals    6      6       1
+<span class="c" style="color:var(--an)">  k−1, N−k  SSG,SSE  MSG,MSE    F    p-value</span></pre>
+      <div class="box"><span class="tag prof">Professor</span> concrete strength: A 48, 50, 49 (49); B 41, 40, 42 (41); C 32, 34, 33 (33); grand mean 41 → F = 192, p ≈ 3.64×10⁻⁶ → <b>reject</b>: at least one ratio’s mean strength differs.</div>
+      <p><b>Write:</b> “p &lt; α, reject $H_0$; evidence mean [y] differs for at least one [level].” p ≥ α: “fail to reject” (never “proves equal”).</p>
+    </section>
+
+    <section class="an">
+      <h2><span class="n">13</span>Tukey HSD: which pairs?</h2>
+<pre class="r">&#36;ratio      <span class="hl">diff</span>     <span class="hl">lwr</span>     <span class="hl">upr</span>   <span class="hl">p adj</span>
+B-A          -8  -10.51   -5.49  0.0002
+C-A         -16  -18.51  -13.49  0.0000
+C-B          -8  -10.51   -5.49  0.0002</pre>
+      <ul>
+        <li><b>diff</b> = first − second (“B-A” = B − A); negative → first group lower.</li>
+        <li>Pair differs ⇔ <b>p adj &lt; α</b> ⇔ (lwr, upr) <b>excludes 0</b>.</li>
+      </ul>
+      <p class="mut">(computed from the professor’s concrete data)</p>
+    </section>
+
+    <section class="an">
+      <h2><span class="n">14</span>Two-way ANOVA</h2>
+      <p><code>aov(y ~ A * B)</code> = <code>A + B + A:B</code> → <b>three separate tests</b>: main effect A, main effect B, <b>interaction A:B</b> (colon). Read one row at a time; one significant row says nothing about the others. Significant A:B → A’s effect <b>depends on</b> B. Two-way arithmetic is <b>out of scope</b>.</p>
+<pre class="r">            Df Sum Sq Mean Sq F value Pr(&gt;F)
+A          a−1      …       …       …   <span class="hl">p_A</span>
+B          b−1      …       …       …   <span class="hl">p_B</span>
+A:B  (a−1)(b−1)     …       …       …   <span class="hl">p_AB</span>
+Residuals N−ab      …       …</pre>
+      <svg viewBox="0 0 260 44" font-family="Inter, Arial" font-size="7.2">
+        <rect x="0.5" y="0.5" width="124" height="43" fill="#fff" stroke="#c9d1d9"/>
+        <text x="62" y="9" text-anchor="middle" font-weight="800">Parallel → no interaction</text>
+        <line x1="14" y1="34" x2="114" y2="16" stroke="#1f5fbf" stroke-width="2"/>
+        <line x1="14" y1="40" x2="114" y2="22" stroke="#b26a00" stroke-width="2"/>
+        <rect x="135.5" y="0.5" width="124" height="43" fill="#fff" stroke="#c9d1d9"/>
+        <text x="197" y="9" text-anchor="middle" font-weight="800">Crossing → interaction</text>
+        <line x1="149" y1="38" x2="249" y2="14" stroke="#1f5fbf" stroke-width="2"/>
+        <line x1="149" y1="14" x2="249" y2="38" stroke="#b26a00" stroke-width="2"/>
+      </svg>
+    </section>
+
+    <section class="sp">
+      <h2><span class="n">15</span>Process control · Western Electric rules</h2>
+      <div class="two"><span>$CL=\bar x$</span><span>$UCL,LCL=\bar x\pm3\hat\sigma$</span><span>$MR_i=|x_i-x_{i-1}|$</span><span>$\hat\sigma=\overline{MR}/1.128$</span></div>
+      <svg viewBox="0 0 260 74" font-family="Inter, Arial" font-size="6.4">
+        <rect x="30" y="4" width="226" height="66" fill="#fdecec"/>
+        <rect x="30" y="15" width="226" height="44" fill="#fff4e0"/>
+        <rect x="30" y="26" width="226" height="22" fill="#e8f5e9"/>
+        <line x1="30" y1="4" x2="256" y2="4" stroke="#c62828" stroke-width="1.2"/>
+        <line x1="30" y1="70" x2="256" y2="70" stroke="#c62828" stroke-width="1.2"/>
+        <line x1="30" y1="37" x2="256" y2="37" stroke="#15191d" stroke-width="1.2"/>
+        <text x="28" y="6" text-anchor="end" font-weight="800" fill="#c62828">UCL .46</text>
+        <text x="28" y="17" text-anchor="end">+2σ .44</text>
+        <text x="28" y="28" text-anchor="end">+1σ .42</text>
+        <text x="28" y="39" text-anchor="end" font-weight="800">CL .40</text>
+        <text x="28" y="50" text-anchor="end">−1σ .38</text>
+        <text x="28" y="61" text-anchor="end">−2σ .36</text>
+        <text x="28" y="72" text-anchor="end" font-weight="800" fill="#c62828">LCL .34</text>
+        <polyline fill="none" stroke="#15191d" stroke-width="0.6" points="38,40 48,33 58,1 68,38 78,13 88,30 98,12 108,32 118,23 128,22 138,29 148,22 158,24 168,36 177,35 186,34 195,35 204,36 213,34 222,35 231,36 240,33 249,45"/>
+        <g fill="#15191d"><circle cx="38" cy="40" r="1.4"/><circle cx="48" cy="33" r="1.4"/><circle cx="68" cy="38" r="1.4"/><circle cx="88" cy="30" r="1.4"/><circle cx="108" cy="32" r="1.4"/><circle cx="138" cy="29" r="1.4"/><circle cx="249" cy="45" r="1.4"/></g>
+        <circle cx="58" cy="1.8" r="1.9" fill="#c62828"/><text x="61" y="7" fill="#c62828" font-weight="800">1</text>
+        <g fill="#b26a00"><circle cx="78" cy="13" r="1.9"/><circle cx="98" cy="12" r="1.9"/></g><text x="82" y="10" fill="#b26a00" font-weight="800">2</text>
+        <g fill="#2e7d32"><circle cx="118" cy="23" r="1.9"/><circle cx="128" cy="22" r="1.9"/><circle cx="148" cy="22" r="1.9"/><circle cx="158" cy="24" r="1.9"/></g><text x="135" y="19" fill="#2e7d32" font-weight="800">3</text>
+        <g fill="#5b3cc4"><circle cx="168" cy="36" r="1.7"/><circle cx="177" cy="35" r="1.7"/><circle cx="186" cy="34" r="1.7"/><circle cx="195" cy="35" r="1.7"/><circle cx="204" cy="36" r="1.7"/><circle cx="213" cy="34" r="1.7"/><circle cx="222" cy="35" r="1.7"/><circle cx="231" cy="36" r="1.7"/></g><text x="190" y="30" fill="#5b3cc4" font-weight="800">4: 8 in a row above CL</text>
+      </svg>
+      <table class="rules">
+        <tr><th>Rule</th><th>Signal (consecutive, time order)</th><th><span class="tag socc">Soccer</span> CL .40, σ .02</th></tr>
+        <tr><td>1</td><td><b>1</b> point beyond <b>3σ</b></td><td>.47 &gt; UCL .46</td></tr>
+        <tr><td>2</td><td><b>2 of 3</b> beyond <b>2σ</b>, <b>same side</b></td><td>.445, .415, .451</td></tr>
+        <tr><td>3</td><td><b>4 of 5</b> beyond <b>1σ</b>, <b>same side</b></td><td>.425, .429, .416, .431, .427</td></tr>
+        <tr><td>4</td><td><b>8 in a row</b> same side of CL</td><td>8 just above .40</td></tr>
+      </table>
+      <ul>
+        <li>Check <b>1 → 4</b>; windows are <b>consecutive</b>; “beyond” is <b>strict</b> (on the line ≠ beyond); opposite sides don’t count.</li>
+        <li>All inside ±3σ ≠ in control (rules 2–4). Signal = <b>special cause → investigate</b>, not proof of defects; otherwise just common-cause noise.</li>
+        <li><b>Control limits</b> (from data) <b>≠ spec limits</b> (requirements).</li>
+      </ul>
+      <div class="box"><span class="tag gen">Practice</span> 10, 12, 11, 15 → MR 2, 1, 4 ($n-1=3$ ranges) → $\overline{MR}=7/3=2.333$ → $\hat\sigma=2.333/1.128=2.069$; $\bar x=12$ → UCL $=12+3(2.069)=18.21$, LCL 5.79; ±1σ: 9.93, 14.07; ±2σ: 7.86, 16.14.</div>
+      <p><b>Common cause</b> = normal noise of a stable process. <b>Special cause</b> = something changed → WE signal.</p>
+    </section>
+
+    <section class="mc">
+      <h2><span class="n">16</span>MC traps — don’t confuse</h2>
+      <ol class="trap">
+        <li><b>R² ≠ accuracy</b> (variation explained vs % classified right).</li>
+        <li><b>Std. Error ≠ Residual std. error</b> (coef. uncertainty vs typical miss).</li>
+        <li><b>Logistic coef ≠ % points</b> — it’s log-odds; $e^b$ = odds ×.</li>
+        <li><b>Residual = actual − predicted</b>; negative = below the line.</li>
+        <li><b>Overall F significant ≠ every predictor significant.</b></li>
+        <li><b>ANOVA reject ≠ all means differ</b> (at least one) → Tukey.</li>
+        <li><b>Non-parallel lines ≠ proof</b> — check interaction p-value.</li>
+        <li><b>Significant ≠ causal ≠ important</b>; cause needs a randomized experiment.</li>
+        <li><b>R² always rises</b> with more $x$’s → use adjusted R².</li>
+        <li>Multiple-regression slopes need <b>“holding others constant”</b>.</li>
+        <li>Indicator coef = difference <b>from the reference</b>, not a group mean.</li>
+        <li>With interaction, a main-effect coef is the slope only when the other variable = 0.</li>
+        <li>Logistic predicts the <b>last factor level</b>; other = $1-p$.</li>
+        <li><b>PI wider than CI</b>; don’t extrapolate; intercept may be meaningless.</li>
+        <li><b>Fail to reject ≠ prove</b> $H_0$.</li>
+        <li><b>Control ≠ spec limits</b>; WE rules: same side + consecutive + strictly beyond.</li>
+        <li><b>Don’t mix fitted equations</b> from different slides — use the given output.</li>
+      </ol>
+    </section>
+
+    <section class="mc">
+      <h2><span class="n">17</span>Which number answers it?</h2>
+      <table>
+        <tr><td>“is $x$ a significant predictor?”</td><td>that row’s <b>Pr(&gt;|t|)</b></td></tr>
+        <tr><td>“is the model useful overall?”</td><td><b>F-statistic p-value</b></td></tr>
+        <tr><td>“% of variation explained?”</td><td><b>Multiple R-squared</b></td></tr>
+        <tr><td>“compare models, different # of x”</td><td><b>Adjusted R-squared</b></td></tr>
+        <tr><td>“typical prediction error?”</td><td><b>Residual standard error</b></td></tr>
+        <tr><td>“how far off for this case?”</td><td>residual $y-\hat y$</td></tr>
+        <tr><td>“probability of target / other?”</td><td>$p$ / $1-p$</td></tr>
+        <tr><td>“how often right / wrong?”</td><td>accuracy / misclassification</td></tr>
+        <tr><td>“do group means differ?”</td><td>ANOVA <b>Pr(&gt;F)</b></td></tr>
+        <tr><td>“which pairs differ?”</td><td>Tukey <b>p adj</b> / CI excludes 0</td></tr>
+        <tr><td>“does effect depend on group?”</td><td><b>interaction</b> row (<code>A:B</code>, <code>x:D</code>)</td></tr>
+        <tr><td>“process out of control?”</td><td>Western Electric rules 1–4</td></tr>
+      </table>
+      <table>
+        <tr><th></th><th>Linear</th><th>Logistic</th><th>ANOVA</th></tr>
+        <tr><td><b>y</b></td><td>number</td><td>2 categories</td><td>number</td></tr>
+        <tr><td><b>test stat</b></td><td>t, F</td><td>z</td><td>F</td></tr>
+        <tr><td><b>fit</b></td><td>R², RSE</td><td>accuracy</td><td>Pr(&gt;F), Tukey</td></tr>
+      </table>
+    </section>
+
+    <section class="mc">
+      <h2><span class="n">18</span>Sentence bank</h2>
+      <ul>
+        <li><b>Slope:</b> “Each extra __ is associated with a __ change in predicted __ [, holding __ constant].”</li>
+        <li><b>R²:</b> “__% of the variation in __ is explained by the model.”</li>
+        <li><b>Residual:</b> “The actual __ was __ above/below the prediction.”</li>
+        <li><b>Indicator:</b> “Compared with [reference], [level] is predicted __ higher/lower, others constant.”</li>
+        <li><b>Logistic:</b> “P([target]) = __, so P([other]) = 1 − __.”</li>
+        <li><b>ANOVA:</b> “p __ α → [reject / fail to reject]: [is / is not] evidence at least one mean differs.”</li>
+        <li><b>Interaction:</b> “The effect of __ on __ depends on __; for [group] the slope is __.”</li>
+        <li><b>Tukey:</b> “[A] and [B] differ (p adj __ &lt; α; CI excludes 0); [A] is about __ higher.”</li>
+        <li><b>SPC:</b> “Rule __ is violated at points __ → nonrandom signal to investigate.”</li>
+      </ul>
+    </section>
+
+    <section class="mc">
+      <h2><span class="n">19</span>Quick MC drills (cover the answer)</h2>
+      <table>
+        <tr><th>If you read…</th><th>Correct conclusion</th></tr>
+        <tr><td>R² = 0.62</td><td>62% of the variation in y is explained by the model (not 62% of predictions right)</td></tr>
+        <tr><td>residual = −3</td><td>actual is 3 units <b>below</b> the prediction (over-predicted)</td></tr>
+        <tr><td>overall F p &lt; .001, but $x_2$ p = .40</td><td>model is useful; $x_2$ adds little <b>given the others</b></td></tr>
+        <tr><td>R² .40 → .41 after adding $x$, adj. R² fell</td><td>new predictor not worth it</td></tr>
+        <tr><td>factor with 4 levels in <code>lm</code></td><td>3 indicator rows; missing level = reference</td></tr>
+        <tr><td>logistic coef +0.8</td><td>P(target) rises with $x$; odds × $e^{0.8}\approx2.23$; <b>not</b> +80 points</td></tr>
+        <tr><td>outcome levels “No”, “Yes”</td><td><code>glm</code> models P(“Yes”) (last level)</td></tr>
+        <tr><td>$p=0.38$ for target</td><td>classify as the <b>other</b> level (&lt; .5); P(other) = .62</td></tr>
+        <tr><td>ANOVA p = .003</td><td>at least one mean differs — <b>not</b> all, not which</td></tr>
+        <tr><td>Tukey C-A: (−2.1, 4.3)</td><td>contains 0 → C and A <b>not</b> significantly different</td></tr>
+        <tr><td>A:B row p = .02</td><td>significant interaction: A’s effect depends on B</td></tr>
+        <tr><td>CL .40, σ .02: .445, .43, .452</td><td>2 of 3 beyond .44 same side → <b>Rule 2</b></td></tr>
+        <tr><td>point exactly = .46 (UCL)</td><td><b>not</b> beyond → no Rule 1 from that point</td></tr>
+      </table>
+    </section>
+
+    <section class="mc">
+      <h2><span class="n">20</span>Routine for every question</h2>
+      <ol>
+        <li>What is $y$? number → linear · yes/no → logistic · group means → ANOVA · time chart → SPC.</li>
+        <li>Predictors: any <b>category</b> (reference?) or <b>interaction</b> (colon row)?</li>
+        <li>Find the exact output number the question asks for (§17).</li>
+        <li>Write the equation from <b>Estimate</b>; plug in; keep 4–5 decimals until the end.</li>
+        <li>Compare p with the α <b>given</b>; answer in context and units.</li>
+        <li>MC: cross out choices with “proves”, “causes”, “all means differ”, or R² as “% correct”.</li>
+      </ol>
+    </section>
+
+  </div>
+</div>
+
+</body>
+</html>
